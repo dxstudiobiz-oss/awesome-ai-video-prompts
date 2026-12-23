@@ -1,0 +1,312 @@
+<div align="center">
+
+# Awesome AI 動画プロンプト
+
+**著作権セーフな AI 動画プロンプトエンジニアリングのキュレーションガイド — 26モデル、チートシート1枚、無断転載ゼロ。**
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Models](https://img.shields.io/badge/models-26-4f46e5.svg)](#モデル比較マトリクス)
+[![Prompts](https://img.shields.io/badge/prompts-21%2C234-f97316.svg)](https://dxstudio.dev/prompts/)
+[![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
+[![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
+
+[ライブギャラリー](https://dxstudio.dev/prompts/) · [トレンドレーダー](https://dxstudio.dev/radar/) · [モデルガイド](https://dxstudio.dev/prompts/models/) · [デザインスタイル](https://dxstudio.dev/styles/) · [English](README.md) · [한국어](README.ko.md)
+
+</div>
+
+---
+
+## スポンサー
+
+> **Founding Sponsor — 1枠のみ、月額 $49。**
+> [MotionPrompt](https://dxstudio.dev/prompts/)（動画プロンプト 21,234 件）と [Styles](https://dxstudio.dev/styles/)（DESIGN.md 752 件）の単独バナーに、あなたの AI ツール・モデル API・クリエイター向けプロダクトを掲載。期間は自由、いつでも解約可能。
+> **→ [Founding Sponsor に申し込む — 月額 $49](https://dxstudio.dev/sponsor/?lang=ja)**
+
+---
+
+## これは何？
+
+手仕事でキュレーションしたリストであり、**プロンプトの転載集ではありません**。プロンプトの権利はすべて原作者に帰属します。本リポジトリは他者の成果物を転載せず、公式ドキュメント・オープンライセンスのコレクション・ライブ検索へリンクします。
+
+- **26モデル比較マトリクス**（ライブのプロンプト件数つき）
+- **プロンプト構造チートシート**と、モデルを問わず通用する8つの原則
+- **トピックコレクション**（ワンクリックフィルター：Fashion Close-Up、Selfie Vlog、Cinematic Story、Dance、Documentary、Transitions、Anime …）
+- **厳選した公式プロンプティングガイド** — OpenAI、Google、Kuaishou、ByteDance、Meta、MiniMax、Alibaba、Vidu、LTX、OpenMOSS、Character.AI、xAI
+- **コミュニティの MIT / CC ライセンス・オープンコレクション**（クレジットとリンクつき）
+- **依存ゼロの MCP サーバー** — コーディングエージェントから 21,234 件のプロンプトを1回のツール呼び出しで検索
+
+### 目次
+
+- [ライブギャラリー](#ライブギャラリー)
+- [トピックコレクション](#トピックコレクション)
+- [プロンプト構造チートシート](#プロンプト構造チートシート)
+- [プロンプティングの8原則](#プロンプティングの8原則)
+- [モデル比較マトリクス](#モデル比較マトリクス)
+- [カテゴリー別プロンプトレシピ](#カテゴリー別プロンプトレシピ)
+- [公式プロンプティングガイド](#公式プロンプティングガイド)
+- [コミュニティの MIT ライセンス・オープンコレクション](#コミュニティの-mit-ライセンスオープンコレクション)
+- [MCP サーバー](#mcp-サーバー)
+- [コントリビュート](#コントリビュート)
+- [ライセンスと著作権](#ライセンスと著作権)
+
+---
+
+## ライブギャラリー
+
+**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **26モデル・26カテゴリー、21,234 件の AI 動画と元のプロンプト**。無料・ログイン不要。
+
+- **モデル・長さ・アスペクト比・解像度・生成方式**（テキスト→動画 / 画像→動画）・**出典**で絞り込み
+- 同じプロンプトを別モデルで生成した結果を**比較**
+- プロンプトを**リミックス** — 被写体・カメラワーク・照明・アスペクト比・雰囲気を差し替えてからコピー
+- モデル別ガイド：[モデルガイド一覧](https://dxstudio.dev/prompts/models/) — [Seedance 2.0](https://dxstudio.dev/prompts/models/seedance-2-0/) · [Kling 3.0 Omni](https://dxstudio.dev/prompts/models/kling-3-0-omni/) · [Veo 3.1](https://dxstudio.dev/prompts/models/veo-3-1/) · [Sora 2](https://dxstudio.dev/prompts/models/sora-2/) · [Grok Imagine Video](https://dxstudio.dev/prompts/models/grok-imagine-video/) · [Muse Video](https://dxstudio.dev/prompts/models/muse-video/) · [Muse Video 2](https://dxstudio.dev/prompts/models/muse-video-2/)
+- いま伸びているモデルを確認：**[Prompt Trend Radar → dxstudio.dev/radar/](https://dxstudio.dev/radar/)**
+- 動画と合わせてページも作るなら：**[Styles → dxstudio.dev/styles/](https://dxstudio.dev/styles/)** — 実在するウェブデザイン 752 種の `DESIGN.md`（ライト 535・ダーク 217）を Cursor・Claude Code・Codex に貼るだけ
+
+> **データのスナップショット：** 下記のプロンプト件数は MotionPrompt の公開カタログマニフェスト（`https://dxstudio.dev/prompts/data/manifest.json`、バージョン `20261221a`）を **2026-12-23 KST** 時点で確認した値です。カタログは [コミュニティの MIT ライセンス・オープンコレクション](#コミュニティの-mit-ライセンスオープンコレクション) に挙げたオープンライセンスの出典のみで構成されています。
+
+---
+
+## トピックコレクション
+
+ワンクリックで MotionPrompt が該当フィルター適用済みで開きます。Radar 列から今日伸びているモデルを確認できます。
+
+| トピックコレクション | こんなものが見つかります | MotionPrompt（ワンクリックフィルター） | ライブトレンド |
+|---|---|---|---|
+| **Fashion Close-Up** | ビューティー・スキンケア・エディトリアルな顔アップ | [顔アップ · 36](https://dxstudio.dev/prompts/?collection=face-closeup) · [人物 · 297](https://dxstudio.dev/prompts/?category=portrait) · [実写女性 · 59](https://dxstudio.dev/prompts/?collection=realistic-women) | [Radar →](https://dxstudio.dev/radar/) |
+| **Selfie Vlog** | スマホ手持ち自撮り、POV ブイログ、彼女 POV | [スマホ撮影 · 76](https://dxstudio.dev/prompts/?collection=smartphone) · [ブイログ · 270](https://dxstudio.dev/prompts/?category=vlog) · [彼女POV · 31](https://dxstudio.dev/prompts/?collection=girlfriend-pov) | [Radar →](https://dxstudio.dev/radar/) |
+| **Cinematic Story** | フィルムルック、ワンテイク、予告編 | [シネマティック · 5,953](https://dxstudio.dev/prompts/?category=cinematic) · [映画予告編 · 260](https://dxstudio.dev/prompts/?category=movie_trailer) · [ワンテイク · 74](https://dxstudio.dev/prompts/?collection=one-take) | [Radar →](https://dxstudio.dev/radar/) |
+| **Dance** | 振付、身体の動き、ビート同期カット | [ダンス · 293](https://dxstudio.dev/prompts/?category=dance) · [ミュージックビデオ · 147](https://dxstudio.dev/prompts/?category=music) | [Radar →](https://dxstudio.dev/radar/) |
+| **Documentary** | 自然で観察的なドキュメンタリー映像 | [ドキュメンタリー · 79](https://dxstudio.dev/prompts/?category=documentary) · [ニュース · 258](https://dxstudio.dev/prompts/?category=news) | [Radar →](https://dxstudio.dev/radar/) |
+| **Transitions** | マッチカット、モーフィング、VFX トランジション | [トランジション · 225](https://dxstudio.dev/prompts/?category=effects) | [Radar →](https://dxstudio.dev/radar/) |
+| **Anime** | アニメ、2D セル、3D アニメーション、様式化された動き | [アニメーション · 3,875](https://dxstudio.dev/prompts/?category=animation) | [Radar →](https://dxstudio.dev/radar/) |
+| **Action** | チェイス、スタント、物理に基づく衝撃 | [アクション · 1,905](https://dxstudio.dev/prompts/?category=action) | [Radar →](https://dxstudio.dev/radar/) |
+| **Fantasy** | クリーチャー、魔法、異世界 | [ファンタジー · 2,265](https://dxstudio.dev/prompts/?category=fantasy) | [Radar →](https://dxstudio.dev/radar/) |
+| **ASMR** | マクロの質感と重ねた音 | [ASMR · 304](https://dxstudio.dev/prompts/?category=asmr) | [Radar →](https://dxstudio.dev/radar/) |
+| **Ads & Products** | 商品ヒーローショット、ブランドスポット | [広告・商品 · 1,101](https://dxstudio.dev/prompts/?category=ads) | [Radar →](https://dxstudio.dev/radar/) |
+| **Animals** | 野生動物、ペット、微細な仕草 | [動物 · 619](https://dxstudio.dev/prompts/?category=animals) | [Radar →](https://dxstudio.dev/radar/) |
+
+ヒント：フィルターは URL に載っています（`?category=…`、`?collection=…`、`?model=…`）。ブックマークや共有が可能です。キーワード検索はギャラリー内の検索ボックスを使ってください。
+
+---
+
+## プロンプト構造チートシート
+
+2026年の強いプロンプトは、ほぼ同じ9つのスロットから組み立てられています。上から順に埋めましょう — 冒頭の語句ほどモデルへの影響が大きくなります。
+
+```
+[Shot + angle], [camera move]: [subject + details] [action] in [setting], [lighting], [look]. [Timing]. Audio: [SFX / ambience / dialogue / music]. No text, no watermark.
+```
+
+| スロット | 書く内容 | 例 |
+|---|---|---|
+| **Shot + angle** | フレームサイズと角度 | `low-angle wide shot`、`over-the-shoulder medium close-up`、`macro` |
+| **Camera move** | 1ショット1ムーブ | `slow dolly-in`、`handheld tracking`、`orbit right`、`static tripod` |
+| **Subject** | 誰・何 + 具体的なディテール2〜3 | `a ceramicist in a clay-stained apron` |
+| **Action** | はっきりした物理的な動作を1つ | `steadies a wobbly clay bowl on the wheel` |
+| **Setting** | 場所・時間帯・天気 | `sunlit studio, early morning, dust in the air` |
+| **Light** | 光源と質感 | `soft window light from camera left` |
+| **Look** | レンズ、フィルム / レンダリングの質感 | `50 mm, shallow depth of field, fine 35 mm grain` |
+| **Timing** | 長さとテンポ | `4 seconds, slow push-in, one continuous take` |
+| **Audio** | セリフ・効果音・環境音・音楽（または `no music`） | `Audio: soft wheel hum, wet clay slaps, no music` |
+| **Constraints** | 入れてはいけないもの・守るべき条件 | `no on-screen text, no watermark, no morphing` |
+
+**テキスト→動画の例**
+
+```text
+Close-up, 50 mm lens, shallow depth of field: a ceramicist's hands steady a wobbly clay bowl on a spinning wheel in a sunlit studio, fine dust drifting through the light. Slow push-in, 4 seconds, one continuous take. Audio: soft wheel hum, wet clay slaps, no music. No text, no watermark.
+```
+
+**セリフの例**（話す台詞は引用符で囲み、話者ごとに1行）
+
+```text
+Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate noodles side by side. One says "More broth." The other shakes her head and slides the bowl away. Hard cut to a close-up of steam. Audio: bubbling pot, metallic clatter, quiet rain outside. No subtitles, no text.
+```
+
+---
+
+## プロンプティングの8原則
+
+1. **最初に「被写体 + 動作」。**「a beautiful epic ocean video」より「a lone surfer paddling into a grey dawn swell」。モデルは冒頭の語を最も重く扱います。
+2. **1プロンプト1ショット。** プロンプトは脚本ではなくショットリストの1項目。長い物語は 4〜8 秒のショットに分けて繋ぐか、マルチショット記法のあるモデル（例：Kling 3.0 Omni の `shot 1, 3, …; shot 2, 5, …;` ストーリーボード、Muse Video 2 のタイムドカット）を使いましょう。
+3. **カメラを演出する。** フレームサイズ、角度、1ショットにつき1つのカメラムーブ。「Camera: slow dolly-in from a low angle」は形容詞10個分の価値があります。
+4. **欲しい音を書く。** ネイティブ音声対応モデルではセリフを引用符で書き、効果音を動作のタイミングに合わせて名指しし、スコアが不要なら `no music` と明記します。
+5. **コンテナの値は UI / API で指定。** 長さ・解像度・アスペクト比は 2026 年の多くのモデルではパラメーターです。プロンプトは内容の説明に徹します。
+6. **同一性はリファレンスで。** 顔・商品・セットを一貫させるには、毎回説明し直すのではなく参照画像や要素（Wan reference-to-video、Kling Elements、Seedance のマルチモーダル参照、Veo の「ingredients」）を渡します。
+7. **制約を明記する。** `no on-screen text`、`no logo`、`single continuous take`、`no morphing hands` — 明確な否定形は「願う」より効きます。
+8. **一度に1変数ずつ試す。** カメラ → 照明 → 動作の順に変え、他は固定して何が結果を動かしたかを学びます。Remix・比較機能が役立ちます。
+
+---
+
+## モデル比較マトリクス
+
+プロンプト件数は **2026-12-23** 時点の MotionPrompt 公開カタログ（マニフェスト `20261221a`）のスナップショットです。モデル名は出典データセットの表記に従います。
+
+| モデル | 開発元 | プロンプト数 | 特徴 | 公式 |
+|---|---|---:|---|---|
+| **Seedance 2.0** | ByteDance | 7,845 | 統合マルチモーダル音声映像モデル。最大15秒のマルチショット、テキスト＋最大9枚の画像・3本の動画・3本の音声を参照、2チャンネル音声 | [seed.bytedance.com](https://seed.bytedance.com/en/seedance2_0) |
+| **HappyHorse 1.0** | Alibaba | 1,840 | T2V / I2V / reference-to-video、3〜15秒、720p・1080p | [happyhorse.com](https://www.happyhorse.com/) |
+| **Seedance 1.0** | ByteDance | 1,543 | 初代 Seedance。短尺のシネマティック映像 | [Dreamina](https://dreamina.capcut.com/tools/seedance-2-0) |
+| **Grok Imagine Video** | xAI | 1,242 | テキスト・画像から動画、ネイティブ音声、1〜15秒、grok-imagine-video-1.5 は最大1080p | [grok.com/imagine](https://grok.com/imagine) |
+| **Veo 3.1** | Google DeepMind | 1,169 | 4 / 6 / 8 秒、720p・1080p・4K、ネイティブ音声とセリフ、一貫性のための参照「ingredients」 | [deepmind.google/models/veo](https://deepmind.google/models/veo/) |
+| **Kling 3.0 Omni** | Kuaishou | 1,169 | 1回の生成で最大15秒、ネイティブ音声、マルチショット・ストーリーボード、要素と音声リファレンス | [Kling 3.0 Omni ガイド](https://kling.ai/quickstart/klingai-video-3-omni-model-user-guide) |
+| **HappyHorse 1.1** | Alibaba | 1,169 | 1.0 から動き・キャラクター一貫性・音声同期を強化、3〜15秒、720p / 1080p | [Alibaba Cloud](https://www.alibabacloud.com/blog/happyhorse-gets-stronger-motion-expressiveness-higher-generation-consistency-and-enhanced-visual-quality_603293) |
+| **Vidu Q2 Pro** | Shengshu | 654 | Reference-to-video とスタイライズドなストーリーテリング | [vidu.com](https://www.vidu.com/) |
+| **Kling 3.0** | Kuaishou | 515 | 15秒、ストーリーボードのマルチショット、ネイティブ音声（標準ティア） | [kling.ai](https://kling.ai/) |
+| **Vidu Q3 Pro** | Shengshu | 515 | 1〜16秒、音声同期、インテリジェントなショット切り替え、最大1080p | [Vidu モデルマップ](https://platform.vidu.com/docs/model-map) |
+| **Hailuo 2.3** | MiniMax | 515 | 768p で 6 / 10 秒、1080p で 6 秒、`[camera]` コマンド記法、表情の微細な表現に強い | [MiniMax](https://www.minimax.io/news/minimax-hailuo-23) |
+| **Ovi 11** | Character.AI（オープンソース） | 235 | 映像＋音声の同時生成、960×960 で10秒、Apache-2.0 ウェイト | [github.com/Character-AI/Ovi](https://github.com/Character-AI/Ovi) |
+| **Wan 2.2 + Foley** | Alibaba | 235 | Wan のクリップにモデル生成のフォーリー効果音を付与 | [wan.video](https://wan.video/) |
+| **LTX-2.3** | Lightricks | 235 | オープンウェイト、最大4K、6〜20秒（fast ティア）、ネイティブ縦型・音声 | [docs.ltx.io](https://docs.ltx.io/models/ltx-2-3/) |
+| **MOVA 360p (Emu3.5)** | OpenMOSS / MOSS AI | 235 | オープンソースの映像＋音声同期モデル、360p、8秒 | [github.com/OpenMOSS/MOVA](https://github.com/OpenMOSS/MOVA) |
+| **LTX-2** | Lightricks | 235 | 前世代 LTX、アーカイブ用プロンプト | [ltx.io](https://ltx.io/) |
+| **MOVA 360p (NanoBanana 2)** | OpenMOSS / MOSS AI | 235 | 出典データセット内の2つめの 360p MOVA バリアント | [github.com/OpenMOSS/MOVA](https://github.com/OpenMOSS/MOVA) |
+| **Veo 3.1 Fast** | Google DeepMind | 234 | 高速・低コストの Veo 3.1 ティア | [Google Flow](https://flow.google.com/) |
+| **Veo 3.1 Quality** | Google DeepMind | 234 | 高忠実度の Veo 3.1 ティア | [deepmind.google/models/veo](https://deepmind.google/models/veo/) |
+| **Seedance 1.5 Pro** | ByteDance | 232 | 1080p、マルチショット、音声 | [Dreamina](https://dreamina.capcut.com/tools/seedance-2-0) |
+| **Kling 2.6** | Kuaishou | 227 | 前世代 Kling。Kling 3.0 へ進化 | [kling.ai](https://kling.ai/) |
+| **Sora 2** | OpenAI | 219 | 同期セリフと効果音、物理表現に強み。⚠️ **サービス終了** — アプリ 2026-04-26、API 2026-09-24。プロンプトは参考資料として有用 | [OpenAI Sora 2](https://openai.com/index/sora-2/) |
+| **Wan 2.6** | Alibaba | 218 | マルチショットのストーリーテリング、最大15秒、音声付き reference-to-video | [Alibaba Cloud](https://www.alibabacloud.com/en/press-room/alibaba-unveils-wan2-6-series-enabling-everyone) |
+| **Muse Video** | Meta | 207 | Meta Superintelligence Labs のネイティブ音声つき動画モデル。9:16 の実写手持ち風の作例が多い | [Meta AI](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/) · [fal.ai](https://fal.ai/muse-video-2) |
+| **Gemini Omni 1.0** | Google | 66 | Gemini Omni Flash：動画生成＋会話形式の動画編集。Gemini アプリの Veo を置き換え | [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/) |
+| **Muse Image** | Meta | 11 | Muse Video の静止画モデル（ファーストフレーム、参照画像向け） | [fal.ai/muse-image](https://fal.ai/muse-image) |
+
+<sub>合計 **26** モデル・**21,234** 件。件数はカタログの更新に伴って変わります — 最新の数値はライブのマニフェストまたはギャラリーで確認してください。</sub>
+
+---
+
+## カテゴリー別プロンプトレシピ
+
+MotionPrompt の各カテゴリーで、強いプロンプトが共通してどう書かれているか（カテゴリー件数は同じ 2026-12-23 時点）。
+
+| カテゴリー | 件数 | レシピ |
+|---|---:|---|
+| **シネマティック** | 5,953 | フォーマットとレンズから始める（`anamorphic 2.39:1, 24 mm wide`）。カメラの動きは動機のある1つだけ、実用的な光源を名指しし、最後に `no text, no watermark`。 |
+| **アニメーション** | 3,875 | 媒体を明示（2D セル、3D レンダー、ストップモーション、アニメ）。全ショットで同じキャラクター描写を繰り返し、誇張したタイミングを求める。 |
+| **ファンタジー** | 2,265 | クリーチャーや素材の物理を描写（`translucent wings catch rim light`）、身近な物を基準にスケールを与える。 |
+| **アクション** | 1,905 | 1クリップに1拍：溜め → 衝撃 → フォロースルー。破片・砂塵・リアクションのカットで重みを出す。 |
+| **広告・商品** | 1,101 | ヒーローショット、3点照明、マクロのディテール。画面内テキストは生成に任せず（文字が崩れる）、後で合成。 |
+| **コメディ** | 743 | デッドパンな演技＋リアクションのアップ。セリフは話者つきで引用符に入れ、オチのタイミングを指定。 |
+| **動物** | 619 | 種＋毛並み＋具体的な微細動作（`ears flick, paws knead`）。望遠のネイチャードキュメンタリー風。 |
+| **スポーツ** | 603 | 連続アクションのショット。身体の力学と用具の接触を描写し、インパクトでスローモーションを指定。 |
+| **料理** | 396 | 質感と音を重ねる（`wet sizzle, crust crack`）。真上または45°のマクロに暖かい実用照明。 |
+| **ASMR** | 304 | 超接写マクロ、質感重視の動作を1つ、すべての音のレイヤーを明示的に列挙。 |
+| **ホラー・スリラー** | 302 | 余白と明滅する実用灯りを使い、明かす瞬間を最後の1秒まで引っ張る。 |
+| **人物** | 297 | 顔のアップ。肌の質感と微細な表情を指定（`no beauty filter, no soft focus`）、柔らかいキーライト。 |
+
+---
+
+## 公式プロンプティングガイド
+
+モデル開発元による一次資料です。最新の制限はモデルページで必ず再確認してください。
+
+**OpenAI — Sora 2**（アーカイブ。Sora アプリは 2026-04-26、API は 2026-09-24 に終了）
+- [Sora 2 Prompting Guide](https://developers.openai.com/cookbook/examples/sora/sora2_prompting_guide) — プロンプト構造、セリフのブロック、キャラクター参照
+- [Sora 2 発表](https://openai.com/index/sora-2/)
+
+**Google — Veo 3.1 & Gemini Omni**
+- [The ultimate prompting guide for Veo 3.1（Google Cloud）](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1)
+- [Veo モデルページ（Google DeepMind）](https://deepmind.google/models/veo/)
+- [Introducing Gemini Omni（Google Blog）](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/)
+
+**Kuaishou — Kling**
+- [Kling VIDEO 3.0 Omni モデルユーザーガイド](https://kling.ai/quickstart/klingai-video-3-omni-model-user-guide)
+
+**ByteDance — Seedance**
+- [Seedance 2.0 公式ローンチ](https://seed.bytedance.com/en/blog/seedance-2-0-official-launch)
+- [Seedance 2.0 モデルページ](https://seed.bytedance.com/en/seedance2_0)
+
+**Meta — Muse Video & Muse Image**
+- [Introducing Muse Image and Muse Video](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/)
+- [Introducing Muse Video 2 and Muse Image 2](https://research.meta.ai/blog/muse-video2-and-image2)
+- [Muse Video 2（fal.ai）](https://fal.ai/muse-video-2)
+
+**Alibaba — Wan & HappyHorse**
+- [Alibaba unveils Wan2.6 series](https://www.alibabacloud.com/en/press-room/alibaba-unveils-wan2-6-series-enabling-everyone)
+- [HappyHorse 1.1 リリースノート](https://www.alibabacloud.com/blog/happyhorse-gets-stronger-motion-expressiveness-higher-generation-consistency-and-enhanced-visual-quality_603293)
+
+**MiniMax — Hailuo**
+- [MiniMax Hailuo 2.3](https://www.minimax.io/news/minimax-hailuo-23)
+
+**Shengshu — Vidu**
+- [Vidu モデルマップ / API リファレンス](https://platform.vidu.com/docs/model-map)
+
+**Lightricks — LTX**
+- [LTX-2.3 ドキュメント](https://docs.ltx.io/models/ltx-2-3/)
+
+**xAI — Grok Imagine**
+- [Grok 動画 API 概要](https://docs.grok.com/developers/model-capabilities/video/overview)
+
+**オープンソースモデル**
+- [OpenMOSS / MOVA](https://github.com/OpenMOSS/MOVA) — 映像＋音声の同期生成、Apache-2.0
+- [Character.AI / Ovi](https://github.com/Character-AI/Ovi) — デュアルバックボーンの音声映像モデル、Apache-2.0
+
+---
+
+## コミュニティの MIT ライセンス・オープンコレクション
+
+> **注目の MIT コレクション — [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · ⭐ 1,474 · **MIT License**
+> ビジュアルプレビュー、出典、構造化 JSON データ、オンライン生成ワンクリック付きの Muse Image & Muse Video プロンプト集。Muse AI Generator が運営。本リポジトリは公式出典としてリンクするだけで、内容は転載しません。
+
+本リストが参照するその他のオープンコレクション。ライセンスは**キュレーション／データセットのメタデータ**に適用され、各プロンプトと動画の権利は原作者に残ります。商用利用の前に出典の条件を確認してください。
+
+| コレクション | ライセンス | クレジット | リンク |
+|---|---|---|---|
+| **awesome-muse-prompts** | MIT | Muse AI Generator | [github.com/museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) |
+| **awesome-seedance-2-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) |
+| **awesome-grok-imagine-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-grok-imagine-prompts](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) |
+| **awesome-muse-video-2-videos** | MIT（キュレーション。メディアの権利は留保） | mofa-si | [github.com/mofa-si/awesome-muse-video-2-videos](https://github.com/mofa-si/awesome-muse-video-2-videos) |
+| **APIModels Muse Prompts** | CC BY 4.0（キュレーションデータ） | apimodels.app | [github.com/apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) |
+| **Microsoft AVGen-Bench** | MIT | Microsoft AVGen-Bench contributors | [huggingface.co/datasets/microsoft/AVGen-Bench](https://huggingface.co/datasets/microsoft/AVGen-Bench) |
+| **Goku OpenLab Seedance 2 prompts** | CC BY 4.0 | Goku OpenLab | [huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets](https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets) |
+| **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
+
+MotionPrompt の 21,234 件のカタログは、これらオープンライセンスの出典のみで構成され、クレジットとライセンスファイルをデータと一緒に保持しています。
+
+---
+
+## MCP サーバー
+
+[`mcp/server.mjs`](mcp/server.mjs) は依存ゼロ・読み取り専用の **MCP サーバー**（Node 18+）です。Claude Code、Cursor、Codex などの MCP クライアントから MotionPrompt の公開カタログにアクセスできます。
+
+| ツール | 内容 |
+|---|---|
+| `search_prompts` | 21,234 件のプロンプトをモデル・カテゴリー・アスペクト比・長さ・キーワードで絞り込み |
+| `get_prompt` | 1件の元のプロンプトテキストと出典リンクを返す |
+| `list_models` | モデル名とプロンプト件数 |
+| `catalog_stats` | カタログの合計とスナップショットのバージョン |
+
+```json
+{
+  "mcpServers": {
+    "motionprompt": {
+      "command": "node",
+      "args": ["/absolute/path/to/awesome-ai-video-prompts/mcp/server.mjs"]
+    }
+  }
+}
+```
+
+ツールのパラメーターと参照する公開 JSON エンドポイントは [mcp/README.md](mcp/README.md) を参照してください。
+
+---
+
+## コントリビュート
+
+Pull Request と提案を歓迎します — **[プロンプトを投稿する](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/issues/new?template=submit-prompt.yml)** Issue を作成するか、先に [CONTRIBUTING.md](CONTRIBUTING.md) をお読みください。要点は3つ：自分で書いたプロンプトか MIT / CC / パブリックドメインの出典（クレジット必須）のみ共有すること、権利のない第三者テキストや画像を貼らないこと、公式リンクのみを載せること（アフィリエイトのスパムは不可）。
+
+---
+
+## ライセンスと著作権
+
+- 本リポジトリのオリジナルの文章・表・コードは **MIT License** で公開しています — [LICENSE](LICENSE) を参照。
+- 本リポジトリは第三者のプロンプトや画像をホスト・転載**しません**。リンクは公式ドキュメントとオープンライセンスの出典を指し、プロンプトとメディアの権利はすべて原作者に帰属します。
+- モデル名・ロゴ・商標は各所有者に帰属します。本リストは独立したもので、OpenAI、Google、Kuaishou、ByteDance、Meta、MiniMax、Alibaba、Vidu、Lightricks、Character.AI、xAI、MOSS とは提携していません。
+
+---
+
+<div align="center">
+
+Made by [DX STUDIO](https://dxstudio.dev/) · [スポンサー](https://dxstudio.dev/sponsor/?lang=ja) · [English](README.md) · [한국어](README.ko.md)
+
+</div>

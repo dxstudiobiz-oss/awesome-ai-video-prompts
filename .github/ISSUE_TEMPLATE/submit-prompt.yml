@@ -1,0 +1,159 @@
+name: Submit a prompt
+description: Share an AI video prompt (your own or from an open-license source) with the list.
+title: "[Prompt] <model> — <short title>"
+labels: ["prompt-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing! Please read [CONTRIBUTING.md](../blob/main/CONTRIBUTING.md) first.
+
+        **Rules:** share only prompts you wrote yourself or that come from an open-license source
+        (MIT / CC0 / CC BY 4.0 / Apache-2.0 / public domain) with attribution. Do not paste
+        third-party text or images you do not have the right to share. No affiliate links.
+
+  - type: input
+    id: prompt-title
+    attributes:
+      label: Prompt title
+      placeholder: "Golden hour skateboard tracking shot"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: model
+    attributes:
+      label: Model
+      description: The model the prompt was written for (see the comparison matrix in the README).
+      options:
+        - Seedance 2.0
+        - HappyHorse 1.0
+        - Seedance 1.0
+        - Grok Imagine Video
+        - Veo 3.1
+        - Kling 3.0 Omni
+        - HappyHorse 1.1
+        - Vidu Q2 Pro
+        - Kling 3.0
+        - Vidu Q3 Pro
+        - Hailuo 2.3
+        - Ovi 11
+        - Wan 2.2 + Foley
+        - LTX-2.3
+        - MOVA 360p (Emu3.5)
+        - LTX-2
+        - MOVA 360p (NanoBanana 2)
+        - Veo 3.1 Fast
+        - Veo 3.1 Quality
+        - Seedance 1.5 Pro
+        - Kling 2.6
+        - Sora 2
+        - Wan 2.6
+        - Muse Video
+        - Gemini Omni 1.0
+        - Muse Image
+        - Other / not listed
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Cinematic
+        - Animation
+        - Fantasy
+        - Action
+        - Ads & products
+        - Comedy
+        - Animals
+        - Sports
+        - Cooking
+        - ASMR
+        - Horror & thriller
+        - Portrait
+        - Dance
+        - Vlog
+        - Transitions
+        - Film trailers
+        - Music videos
+        - Gaming
+        - Documentary
+        - News
+        - Retro
+        - Educational
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: source-type
+    attributes:
+      label: Where did this prompt come from?
+      options:
+        - I wrote this prompt (original)
+        - Open-license source (MIT / CC0 / CC BY 4.0 / Apache-2.0 / public domain)
+        - Official model documentation / showcase
+        - Other (explain below)
+    validations:
+      required: true
+
+  - type: input
+    id: source-url
+    attributes:
+      label: Source URL
+      description: Link to the original post, dataset, documentation or your portfolio. Required if you did not write it yourself.
+      placeholder: "https://"
+    validations:
+      required: true
+
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt text (English)
+      description: Paste the full prompt text. Keep it as you would use it.
+      render: text
+      placeholder: |
+        Close-up, 50 mm lens, shallow depth of field: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it worth featuring?
+      description: One or two lines — what makes the result good or the technique useful?
+      placeholder: "Uses a single motivated camera move and explicit audio cues; works well for ..."
+    validations:
+      required: false
+
+  - type: input
+    id: video-url
+    attributes:
+      label: Example video URL (optional)
+      description: Link to a clip generated with this prompt, if you have one.
+      placeholder: "https://"
+
+  - type: dropdown
+    id: license
+    attributes:
+      label: License you can share this prompt under
+      options:
+        - CC0 / public domain
+        - CC BY 4.0
+        - MIT
+        - Original — link only (do not reprint)
+        - Not applicable (official docs link only)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I wrote this prompt, or it is licensed for reuse with attribution (MIT / CC0 / CC BY 4.0 / Apache-2.0 / public domain), and I included the source and license above.
+          required: true
+        - label: I did not copy third-party text or images that I do not have the right to share, and this submission contains no affiliate or spam links.
+          required: true
