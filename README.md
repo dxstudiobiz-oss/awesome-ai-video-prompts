@@ -146,6 +146,7 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 Deep-dive guides written in-house, beyond the cheat sheet:
 
 - **[Camera & Physics Prompting](guides/camera-physics-prompting.md)** — how to turn empty praise words ("cinematic", "premium", "ultra-realistic") into lens, light, physics and speed instructions a video model can actually execute. Includes a substitution table, a 4-step replication checklist (measure hard specs → read coordinates and real flaws → shot-type templates → model pitfalls) and EN / KO / JA / ZH summaries. Inspired by Eric ([@LiEvancool](https://x.com/LiEvancool)).
+- **[Cross-Model Prompt Syntax](guides/cross-model-syntax.md)** — how to reshape one idea for eight prompt format families (labeled blocks for Kling, four-block for Wan, prose + audio for Veo, eight-element prose for Seedance, compact prose for HappyHorse, terse prose for Hailuo, instruction for Gemini Omni, edit verbs for Runway). Includes a label vocabulary map, density and audio rules, one scene written in five dialects, a safe transfer workflow and a verified note on the Sora 2 API retirement. Based on the MIT-licensed [manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts), rewritten in our own words with EN / KO / JA / ZH summaries.
 
 ---
 
@@ -276,6 +277,8 @@ Other open collections this list points to. A license covers the **curation / da
 | **visual-skills** · ⭐ 995<br><sub>Two Claude Skills for AI film direction: video and image prompt syntax for Seedance 2.5, Kling 3.0, Veo 3.1, Nano Banana 3 and GPT Image 2.6</sub> | CC BY 4.0 (attribution required) | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
 | **china** · ⭐ 663<br><sub>24-second open-source short film made with a coding agent — code, prompts and work log</sub> | MIT | zahT3 | [github.com/zahT3/china](https://github.com/zahT3/china) |
 | **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Image prompt collection for Nano Banana Pro, with X creator attribution on each prompt</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
+| **awesome-ai-video-prompts** (manallen) · ⭐ 2<br><sub>90 curated prompts comparing 10 scenes across 9 models, plus 2,509 attributed prompts imported from 10 MIT collections, with a zero-dependency prompt translator and linter</sub> | MIT | FreeCreate (manallen) | [github.com/manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts) |
+| **awesome-seedance-prompts** (opensource-works) · ⭐ 1<br><sub>Every Seedance clip people post on X, indexed with its original prompt, creator credit and source link — we link out only and do not copy its entries</sub> | MIT (code and curation only; indexed X posts, prompts and videos stay with their creators) | opensource-works | [github.com/opensource-works/awesome-seedance-prompts](https://github.com/opensource-works/awesome-seedance-prompts) |
 
 MotionPrompt's 21,282-entry catalog is assembled exclusively from these open-license sources, with attribution and license files kept alongside the data.
 

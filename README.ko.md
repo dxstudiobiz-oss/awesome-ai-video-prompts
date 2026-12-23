@@ -145,6 +145,7 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 치트시트 너머로 들어가는 자체 실전 가이드:
 
 - **[카메라·물리 언어로 프롬프트 쓰기](guides/camera-physics-prompting.md)** — "영화 같은", "고급스러운", "초고화질" 같은 빈 수식어를 렌즈·조명·물리·속도 언어로 바꾸는 치환표, 4단계 복제 체크리스트(하드 스펙 측정 → 좌표·실제 결함 읽기 → 샷 타입별 템플릿 → 모델별 함정), EN·KO·JA·ZH 요약을 담았습니다. Inspired by Eric ([@LiEvancool](https://x.com/LiEvancool)).
+- **[모델별 프롬프트 문법: 크로스 모델 신택스](guides/cross-model-syntax.md)** — 한 장면을 8가지 프롬프트 형식 패밀리(Kling 라벨 블록, Wan 4블록, Veo 문단+오디오, Seedance 8요소 문단, HappyHorse 압축 문단, Hailuo 짧은 문장, Gemini Omni 지시문, Runway 편집 동사)로 바꿔 쓰는 방법. 라벨 대응표, 길이·오디오 규칙, 5개 형식으로 쓴 같은 장면 예시, 안전한 변환 절차, 공식 확인을 거친 Sora 2 API 종료 안내, EN·KO·JA·ZH 요약 수록. MIT 라이선스 [manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts)를 바탕으로 자체 문장으로 다시 썼습니다.
 
 ---
 
@@ -275,6 +276,8 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 | **visual-skills** · ⭐ 995<br><sub>AI 영상 연출용 Claude Skill 2종: Seedance 2.5, Kling 3.0, Veo 3.1, Nano Banana 3, GPT Image 2.6의 영상·이미지 프롬프트 문법</sub> | CC BY 4.0(출처 표기 필수) | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
 | **china** · ⭐ 663<br><sub>코딩 에이전트로 만든 24초 오픈소스 단편 영화 — 코드·프롬프트·작업 기록</sub> | MIT | zahT3 | [github.com/zahT3/china](https://github.com/zahT3/china) |
 | **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Nano Banana Pro 이미지 프롬프트 모음. 각 프롬프트에 X 원작자 출처 표기</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
+| **awesome-ai-video-prompts** (manallen) · ⭐ 2<br><sub>10개 장면을 9개 모델로 비교한 큐레이션 프롬프트 90건 + MIT 컬렉션 10곳에서 가져온 출처 표기 프롬프트 2,509건, 의존성 없는 프롬프트 변환·검사 CLI 포함</sub> | MIT | FreeCreate (manallen) | [github.com/manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts) |
+| **awesome-seedance-prompts** (opensource-works) · ⭐ 1<br><sub>X에 올라오는 Seedance 영상을 원본 프롬프트·작성자 출처·원문 링크와 함께 모은 인덱스 — 아웃바운드 링크만 걸며 항목을 복사하지 않습니다</sub> | MIT(코드·큐레이션만, 수록된 X 게시물·프롬프트·영상 권리는 원작자에게) | opensource-works | [github.com/opensource-works/awesome-seedance-prompts](https://github.com/opensource-works/awesome-seedance-prompts) |
 
 MotionPrompt의 21,282건 카탈로그는 이 오픈 라이선스 출처만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
 

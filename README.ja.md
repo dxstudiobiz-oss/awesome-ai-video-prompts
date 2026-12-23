@@ -145,6 +145,7 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 チートシートの先へ踏み込む独自の実践ガイド：
 
 - **[カメラと物理で書くプロンプティング](guides/camera-physics-prompting.md)** — 「映画的」「高級感」「超高画質」のような空っぽの褒め言葉を、レンズ・照明・物理・速度の指令に置き換える方法。置換表、4ステップの再現チェックリスト（ハードスペック実測 → 座標と本物の瑕疵の読み取り → ショット別テンプレート → モデル別の落とし穴）、EN・KO・JA・ZH の要約つき。Inspired by Eric（[@LiEvancool](https://x.com/LiEvancool)）。
+- **[モデル別プロンプト構文：クロスモデル・シンタックス](guides/cross-model-syntax.md)** — 1 つの場面を 8 つのプロンプト形式ファミリー（Kling のラベルブロック、Wan の 4 ブロック、Veo の段落＋音声、Seedance の 8 要素段落、HappyHorse の圧縮散文、Hailuo の短い文、Gemini Omni の指示文、Runway の編集動詞）へ書き直す方法。ラベル対応表、長さと音声のルール、5 つの方言で書いた同一場面の例、安全な移行手順、公式確認済みの Sora 2 API 終了の注記、EN・KO・JA・ZH 要約つき。MIT ライセンスの [manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts) を土台に独自の文章で書き直しました。
 
 ---
 
@@ -275,6 +276,8 @@ MotionPrompt の各カテゴリーで、強いプロンプトが共通してど�
 | **visual-skills** · ⭐ 995<br><sub>AI 映像演出のための Claude Skill 2 種：Seedance 2.5、Kling 3.0、Veo 3.1、Nano Banana 3、GPT Image 2.6 の動画・画像プロンプト構文</sub> | CC BY 4.0（要クレジット表示） | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
 | **china** · ⭐ 663<br><sub>コーディングエージェントで作った 24 秒のオープンソース短編映画 — コード・プロンプト・制作記録</sub> | MIT | zahT3 | [github.com/zahT3/china](https://github.com/zahT3/china) |
 | **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Nano Banana Pro 向け画像プロンプト集。各プロンプトに X の原作者クレジット付き</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
+| **awesome-ai-video-prompts** (manallen) · ⭐ 2<br><sub>10 シーンを 9 モデルで比較した厳選プロンプト 90 件と、MIT コレクション 10 本から取り込んだ出典つきプロンプト 2,509 件。依存ゼロの変換・検証 CLI 付き</sub> | MIT | FreeCreate (manallen) | [github.com/manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts) |
+| **awesome-seedance-prompts** (opensource-works) · ⭐ 1<br><sub>X に投稿される Seedance 動画を、元のプロンプト・作者クレジット・元ポストへのリンクとともに集めたインデックス — リンクのみで、項目は転載しません</sub> | MIT（コードとキュレーションのみ。収録された X 投稿・プロンプト・動画の権利は原作者に帰属） | opensource-works | [github.com/opensource-works/awesome-seedance-prompts](https://github.com/opensource-works/awesome-seedance-prompts) |
 
 MotionPrompt の 21,282 件のカタログは、これらオープンライセンスの出典のみで構成され、クレジットとライセンスファイルをデータと一緒に保持しています。
 
