@@ -22,6 +22,8 @@
 > **Founding Sponsor — 1枠のみ、月額 $49。**
 > [MotionPrompt](https://dxstudio.dev/prompts/)（動画プロンプト 21,282 件）と [Styles](https://dxstudio.dev/styles/)（DESIGN.md 752 件）の単独バナーに、あなたの AI ツール・モデル API・クリエイター向けプロダクトを掲載。期間は自由、いつでも解約可能。
 > **→ [Founding Sponsor に申し込む — 月額 $49](https://dxstudio.dev/sponsor/?lang=ja)**
+>
+> **MCP 実績:** MotionPrompt MCP は **Serverdex の AI & Agents 4,109 件中 #6**、**Official MCP Registry に active で登録済み** — [レジストリ登録](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dxstudiobiz-oss%2Fmotionprompt-mcp)。
 
 ---
 

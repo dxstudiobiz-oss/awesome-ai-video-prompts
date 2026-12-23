@@ -22,6 +22,8 @@
 > **Founding Sponsor — 1자리 한정, 월 $49.**
 > [MotionPrompt](https://dxstudio.dev/prompts/)(영상 프롬프트 21,282건)와 [Styles](https://dxstudio.dev/styles/)(DESIGN.md 752종)의 단독 배너에 AI 툴·모델 API·크리에이터 제품을 노출합니다. 기간 자유, 언제든 해지.
 > **→ [Founding Sponsor 자리 신청 — 월 $49](https://dxstudio.dev/sponsor/?lang=ko)**
+>
+> **MCP 실적:** MotionPrompt MCP는 **Serverdex AI & Agents 4,109개 중 #6**, **Official MCP Registry active 등록** — [레지스트리 항목](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dxstudiobiz-oss%2Fmotionprompt-mcp).
 
 ---
 

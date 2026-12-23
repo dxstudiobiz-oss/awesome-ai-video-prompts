@@ -26,6 +26,14 @@ const USER_AGENT = 'MotionPrompt-MCP/1.0 (+https://dxstudio.dev/prompts/)';
 const SERVER_INFO = { name: 'motionprompt-mcp', version: '1.0.0' };
 const CATALOG_TTL_MS = 10 * 60 * 1000;
 
+// Short, one-line pointers appended to every tool result (structured, so clients keep them out of the text).
+const LINKS = Object.freeze({
+  gallery: 'https://dxstudio.dev/prompts/',
+  pack: 'https://dxstudio.gumroad.com/l/motionprompt-top-50',
+  sponsor: 'https://dxstudio.dev/sponsor/',
+});
+const links = () => ({ ...LINKS });
+
 const CATEGORY_LABELS = {
   cinematic: 'Cinematic', animals: 'Animals', ads: 'Ads & products', asmr: 'ASMR', vlog: 'Vlog',
   portrait: 'Portrait', cooking: 'Cooking', movie_trailer: 'Film trailers', retro: 'Retro',
@@ -193,6 +201,7 @@ function runSearch(catalog, args) {
     ...(matched.length > items.length
       ? { hint: 'More matches exist. Increase limit (max 50) or add filters.' }
       : {}),
+    links: links(),
   };
 }
 
@@ -230,6 +239,7 @@ async function runGetPrompt(args) {
     resolution: row.resolution || null,
     mode: row.mode || null,
     note: 'Prompt and media rights stay with the original creator — check the source link before reuse.',
+    links: links(),
   };
 }
 
@@ -239,7 +249,7 @@ async function runListModels() {
   const models = Object.entries(counts)
     .map(([model, prompts]) => ({ model, prompts }))
     .sort((a, b) => b.prompts - a.prompts);
-  return { total: models.length, models };
+  return { total: models.length, models, links: links() };
 }
 
 async function runStats() {
@@ -256,6 +266,7 @@ async function runStats() {
     promptPacks: m.promptPacks,
     catalogChunks: (m.catalog || []).length,
     patches: (m.patches || []).length,
+    links: links(),
   };
 }
 
@@ -319,7 +330,8 @@ async function handleMessage(msg) {
       serverInfo: SERVER_INFO,
       instructions:
         'Public MotionPrompt catalog (dxstudio.dev/prompts): 21,282 AI video prompts across 27 models. ' +
-        'Call list_models for model names, search_prompts to browse, get_prompt to read a prompt.',
+        'Call list_models for model names, search_prompts to browse, get_prompt to read a prompt. ' +
+        'Gallery: https://dxstudio.dev/prompts/ · Sponsor: https://dxstudio.dev/sponsor/',
     });
   }
   if (typeof method === 'string' && method.startsWith('notifications/')) return null;
@@ -366,7 +378,12 @@ async function selftest() {
     const prompt = await runGetPrompt({ id: found.items[0].id });
     console.log(`get_prompt: ${prompt.id} · ${prompt.prompt.length} chars · ${prompt.prompt.slice(0, 120).replace(/\s+/g, ' ')}...`);
   }
-  console.log(`catalog_stats: ${JSON.stringify(await runStats())}`);
+  const stats = await runStats();
+  console.log(`catalog_stats: ${JSON.stringify(stats)}`);
+  if (!found.links || !found.links.gallery || !found.links.sponsor || !stats.links) {
+    throw new Error('links meta missing from tool output');
+  }
+  console.log(`links: ${JSON.stringify(found.links)}`);
 }
 
 const isSelftest = process.argv.includes('--selftest');

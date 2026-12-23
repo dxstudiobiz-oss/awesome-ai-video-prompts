@@ -24,6 +24,8 @@
 > **Founding sponsor — 1 slot, $49/month.**
 > Your AI tool, model API, or creator product in one exclusive banner on [MotionPrompt](https://dxstudio.dev/prompts/) (21,282 video prompts) and [Styles](https://dxstudio.dev/styles/) (752 DESIGN.md files). Flexible term, cancel anytime.
 > **→ [Claim the founding sponsor slot — $49/month](https://dxstudio.dev/sponsor/?lang=en)**
+>
+> **MCP track record:** MotionPrompt MCP is **#6 of 4,109 in AI & Agents on Serverdex** and **active in the Official MCP Registry** — [registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dxstudiobiz-oss%2Fmotionprompt-mcp).
 
 ---
 
@@ -318,7 +320,7 @@ On the listing you can:
 - browse the server's tools and check its quality score
 - test the server online with [Glama MCP Inspector](https://glama.ai/mcp/inspector) — no install needed
 
-Also listed on Serverdex: **[motionprompt-mcp → serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp](https://serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp?utm_source=readme)**
+Also listed on Serverdex: **[motionprompt-mcp → serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp](https://serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp?utm_source=readme)** — ranked **#6 of 4,109 in AI & Agents** and **active in the Official MCP Registry** (`io.github.dxstudiobiz-oss/motionprompt-mcp`, v1.0.0).
 
 A `Dockerfile` is included at the repository root for container builds (`docker build -t motionprompt-mcp .`).
 

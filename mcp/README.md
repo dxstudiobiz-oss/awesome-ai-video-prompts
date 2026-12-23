@@ -17,6 +17,8 @@ Claude Code, Cursor, Codex and any other MCP client.
 | `list_models` | — | The 27 models with their prompt counts |
 | `catalog_stats` | — | Totals (prompts, unique prompts, models, sources) and the snapshot version |
 
+Every tool result also carries a short `links` object at the end — `gallery` (https://dxstudio.dev/prompts/), `pack` (the $7 Top-50 PDF pack) and `sponsor` (https://dxstudio.dev/sponsor/). Existing fields are unchanged.
+
 **Filter hints** — `model` accepts substrings (`"Seedance 2.0"`, `"Kling"`, `"Veo 3.1"`, `"Muse Video"`).
 `category` accepts keys or labels (`cinematic`, `animation`, `fantasy`, `action`, `ads`, `comedy`, `animals`,
 `sports`, `cooking`, `asmr`, `horror`, `portrait`, `dance`, `vlog`, `effects` = Transitions, `movie_trailer`,
