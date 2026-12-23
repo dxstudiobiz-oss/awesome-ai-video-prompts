@@ -9,7 +9,7 @@
 [![Models](https://img.shields.io/badge/models-26-4f46e5.svg)](#model-comparison-matrix)
 [![Prompts](https://img.shields.io/badge/prompts-21%2C234-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
-[![motionprompt-mcp MCP server](https://glama.ai/mcp/servers/dxstudiobiz-oss/motionprompt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/dxstudiobiz-oss/motionprompt-mcp)
+[![motionprompt-mcp MCP server](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts/badges/score.svg)](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts)
 [![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
 
 [Live gallery](https://dxstudio.dev/prompts/) · [Trend Radar](https://dxstudio.dev/radar/) · [Model guides](https://dxstudio.dev/prompts/models/) · [Design styles](https://dxstudio.dev/styles/) · [日本語](README.ja.md) · [한국어](README.ko.md)
@@ -294,7 +294,7 @@ See [mcp/README.md](mcp/README.md) for the tools' parameters and the public JSON
 
 ### Try it on Glama
 
-The MCP server is listed on Glama: **[motionprompt-mcp → glama.ai/mcp/servers/dxstudiobiz-oss/motionprompt-mcp](https://glama.ai/mcp/servers/dxstudiobiz-oss/motionprompt-mcp)**
+The MCP server is listed on Glama: **[motionprompt-mcp → glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts)**
 
 On the listing you can:
 
