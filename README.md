@@ -260,6 +260,8 @@ Other open collections this list points to. A license covers the **curation / da
 | **Microsoft AVGen-Bench** | MIT | Microsoft AVGen-Bench contributors | [huggingface.co/datasets/microsoft/AVGen-Bench](https://huggingface.co/datasets/microsoft/AVGen-Bench) |
 | **Goku OpenLab Seedance 2 prompts** | CC BY 4.0 | Goku OpenLab | [huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets](https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets) |
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
+| **awesome-muse-video-2-prompts** · ⭐ 47<br><sub>1,530 Muse Video 2 cases from 7 MIT upstream repos (695 with full prompts), JSON + Markdown, synced daily</sub> | MIT (curation; prompts and videos stay with their creators) | xianyu110 | [github.com/xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts) |
+| **visual-skills** · ⭐ 995<br><sub>Two Claude Skills for AI film direction: video and image prompt syntax for Seedance 2.5, Kling 3.0, Veo 3.1, Nano Banana 3 and GPT Image 2.6</sub> | CC BY 4.0 (attribution required) | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
 
 MotionPrompt's 21,234-entry catalog is assembled exclusively from these open-license sources, with attribution and license files kept alongside the data.
 

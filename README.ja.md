@@ -260,6 +260,8 @@ MotionPrompt の各カテゴリーで、強いプロンプトが共通してど�
 | **Microsoft AVGen-Bench** | MIT | Microsoft AVGen-Bench contributors | [huggingface.co/datasets/microsoft/AVGen-Bench](https://huggingface.co/datasets/microsoft/AVGen-Bench) |
 | **Goku OpenLab Seedance 2 prompts** | CC BY 4.0 | Goku OpenLab | [huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets](https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets) |
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
+| **awesome-muse-video-2-prompts** · ⭐ 47<br><sub>MIT 上流リポジトリ 7 本から集めた Muse Video 2 の 1,530 事例（うち完全プロンプト 695 件）、JSON + Markdown、毎日自動同期</sub> | MIT（キュレーション。プロンプトと動画の権利は原作者に帰属） | xianyu110 | [github.com/xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts) |
+| **visual-skills** · ⭐ 995<br><sub>AI 映像演出のための Claude Skill 2 種：Seedance 2.5、Kling 3.0、Veo 3.1、Nano Banana 3、GPT Image 2.6 の動画・画像プロンプト構文</sub> | CC BY 4.0（要クレジット表示） | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
 
 MotionPrompt の 21,234 件のカタログは、これらオープンライセンスの出典のみで構成され、クレジットとライセンスファイルをデータと一緒に保持しています。
 
