@@ -280,6 +280,7 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 | **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Nano Banana Pro 이미지 프롬프트 모음. 각 프롬프트에 X 원작자 출처 표기</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
 | **awesome-ai-video-prompts** (manallen) · ⭐ 2<br><sub>10개 장면을 9개 모델로 비교한 큐레이션 프롬프트 90건 + MIT 컬렉션 10곳에서 가져온 출처 표기 프롬프트 2,509건, 의존성 없는 프롬프트 변환·검사 CLI 포함</sub> | MIT | FreeCreate (manallen) | [github.com/manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts) |
 | **awesome-seedance-prompts** (opensource-works) · ⭐ 1<br><sub>X에 올라오는 Seedance 영상을 원본 프롬프트·작성자 출처·원문 링크와 함께 모은 인덱스 — 아웃바운드 링크만 걸며 항목을 복사하지 않습니다</sub> | MIT(코드·큐레이션만, 수록된 X 게시물·프롬프트·영상 권리는 원작자에게) | opensource-works | [github.com/opensource-works/awesome-seedance-prompts](https://github.com/opensource-works/awesome-seedance-prompts) |
+| **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>three.js 코드로 만든 3D 카메라로 Seedance 2.5 카메라 무빙을 연출하는 137개 시네마틱 카메라 무빙·템플릿 — 템플릿마다 줄무늬 필(pill) 3D 참조 영상(`pill.mp4`), 프롬프트, 결과물을 담고 Tein MCP·API 설정 포함</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
 MotionPrompt의 21,282건 카탈로그는 이 오픈 라이선스 출처만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
 

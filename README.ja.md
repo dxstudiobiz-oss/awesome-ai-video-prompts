@@ -280,6 +280,7 @@ MotionPrompt の各カテゴリーで、強いプロンプトが共通してど�
 | **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Nano Banana Pro 向け画像プロンプト集。各プロンプトに X の原作者クレジット付き</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
 | **awesome-ai-video-prompts** (manallen) · ⭐ 2<br><sub>10 シーンを 9 モデルで比較した厳選プロンプト 90 件と、MIT コレクション 10 本から取り込んだ出典つきプロンプト 2,509 件。依存ゼロの変換・検証 CLI 付き</sub> | MIT | FreeCreate (manallen) | [github.com/manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts) |
 | **awesome-seedance-prompts** (opensource-works) · ⭐ 1<br><sub>X に投稿される Seedance 動画を、元のプロンプト・作者クレジット・元ポストへのリンクとともに集めたインデックス — リンクのみで、項目は転載しません</sub> | MIT（コードとキュレーションのみ。収録された X 投稿・プロンプト・動画の権利は原作者に帰属） | opensource-works | [github.com/opensource-works/awesome-seedance-prompts](https://github.com/opensource-works/awesome-seedance-prompts) |
+| **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>three.js のコードで書いた 3D カメラで Seedance 2.5 のカメラワークを演出する 137 のシネマティック・カメラムーブとテンプレート — テンプレートごとにストライプのピルによる 3D 参照動画（`pill.mp4`）、プロンプト、結果を収録し、Tein MCP・API 設定付き</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
 MotionPrompt の 21,282 件のカタログは、これらオープンライセンスの出典のみで構成され、クレジットとライセンスファイルをデータと一緒に保持しています。
 

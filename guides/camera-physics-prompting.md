@@ -269,5 +269,6 @@ The prompt is only half the job. The other half is the model's engineering limit
 - **yt-dlp** — <https://github.com/yt-dlp/yt-dlp> (command-line downloader for public video platforms).
 - **Meta — Muse Video 2 / Muse Image 2** — <https://research.meta.ai/blog/muse-video2-and-image2> · <https://fal.ai/muse-video-2>
 - **MotionPrompt model guides** — <https://dxstudio.dev/prompts/models/>
+- **AI filmmaking camera control with Seedance 2.5 — the pill pipeline** — [sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) (MIT, ⭐ 840): 137 camera moves and templates for Seedance 2.5, with a 3D camera written in three.js and striped-pill reference videos (`pill.mp4`).
 
 > This document is released under the repository's **MIT License** (see [LICENSE](../LICENSE)). It is an independent write-up: no third-party prompt text, image or video is reproduced here. The original method credit belongs to Eric (@LiEvancool).
