@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dxstudiobiz-oss/motionprompt-mcp",
+  "title": "MotionPrompt — AI Video Prompt Library",
+  "description": "Search 21,282 AI video prompts across 27 models. Read-only, zero-dependency, no API key.",
+  "repository": {
+    "url": "https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/releases/download/v1.0.0/motionprompt-mcp-1.0.0.mcpb",
+      "fileSha256": "cb96ab7469eb6a384ae26d79314760720bd95d7615d4639fbddbfe6b82a2aec5",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
