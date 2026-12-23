@@ -1,7 +1,7 @@
 # MotionPrompt MCP server
 
 A zero-dependency, read-only **Model Context Protocol (MCP)** server that exposes the public
-[MotionPrompt](https://dxstudio.dev/prompts/) catalog — **21,234 AI video prompts across 26 models** — to
+[MotionPrompt](https://dxstudio.dev/prompts/) catalog — **21,282 AI video prompts across 27 models** — to
 Claude Code, Cursor, Codex and any other MCP client.
 
 - **Requires:** Node.js 18 or newer. No `npm install`, no API key, no login.
@@ -14,7 +14,7 @@ Claude Code, Cursor, Codex and any other MCP client.
 |---|---|---|
 | `search_prompts` | `keyword`, `model`, `category`, `ratio`, `mode`, `min_duration`, `max_duration`, `limit` (1–50, default 10) | Matching entries with `id`, `title`, `model`, `category`, `ratio`, `duration`, `mode`, `source`, `date`, a one-click gallery `url` and a short preview |
 | `get_prompt` | `id` | Original English prompt text, source link, gallery link and clip metadata for one entry |
-| `list_models` | — | The 26 models with their prompt counts |
+| `list_models` | — | The 27 models with their prompt counts |
 | `catalog_stats` | — | Totals (prompts, unique prompts, models, sources) and the snapshot version |
 
 **Filter hints** — `model` accepts substrings (`"Seedance 2.0"`, `"Kling"`, `"Veo 3.1"`, `"Muse Video"`).

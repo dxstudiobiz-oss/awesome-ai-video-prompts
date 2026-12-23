@@ -2,12 +2,12 @@
 
 # Awesome AI 動画プロンプト
 
-**著作権セーフな AI 動画プロンプトエンジニアリングのキュレーションガイド — 26モデル、チートシート1枚、無断転載ゼロ。**
+**著作権セーフな AI 動画プロンプトエンジニアリングのキュレーションガイド — 27モデル、チートシート1枚、無断転載ゼロ。**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Models](https://img.shields.io/badge/models-26-4f46e5.svg)](#モデル比較マトリクス)
-[![Prompts](https://img.shields.io/badge/prompts-21%2C234-f97316.svg)](https://dxstudio.dev/prompts/)
+[![Models](https://img.shields.io/badge/models-27-4f46e5.svg)](#モデル比較マトリクス)
+[![Prompts](https://img.shields.io/badge/prompts-21%2C282-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
 [![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
 
@@ -20,7 +20,7 @@
 ## スポンサー
 
 > **Founding Sponsor — 1枠のみ、月額 $49。**
-> [MotionPrompt](https://dxstudio.dev/prompts/)（動画プロンプト 21,234 件）と [Styles](https://dxstudio.dev/styles/)（DESIGN.md 752 件）の単独バナーに、あなたの AI ツール・モデル API・クリエイター向けプロダクトを掲載。期間は自由、いつでも解約可能。
+> [MotionPrompt](https://dxstudio.dev/prompts/)（動画プロンプト 21,282 件）と [Styles](https://dxstudio.dev/styles/)（DESIGN.md 752 件）の単独バナーに、あなたの AI ツール・モデル API・クリエイター向けプロダクトを掲載。期間は自由、いつでも解約可能。
 > **→ [Founding Sponsor に申し込む — 月額 $49](https://dxstudio.dev/sponsor/?lang=ja)**
 
 ---
@@ -29,12 +29,13 @@
 
 手仕事でキュレーションしたリストであり、**プロンプトの転載集ではありません**。プロンプトの権利はすべて原作者に帰属します。本リポジトリは他者の成果物を転載せず、公式ドキュメント・オープンライセンスのコレクション・ライブ検索へリンクします。
 
-- **26モデル比較マトリクス**（ライブのプロンプト件数つき）
+- **27モデル比較マトリクス**（ライブのプロンプト件数つき）
 - **プロンプト構造チートシート**と、モデルを問わず通用する8つの原則
+- **深掘りガイド：[カメラと物理で書くプロンプティング](guides/camera-physics-prompting.md)** — 空っぽの褒め言葉をレンズ・照明・物理・速度の言葉に置き換える
 - **トピックコレクション**（ワンクリックフィルター：Fashion Close-Up、Selfie Vlog、Cinematic Story、Dance、Documentary、Transitions、Anime …）
 - **厳選した公式プロンプティングガイド** — OpenAI、Google、Kuaishou、ByteDance、Meta、MiniMax、Alibaba、Vidu、LTX、OpenMOSS、Character.AI、xAI
 - **コミュニティの MIT / CC ライセンス・オープンコレクション**（クレジットとリンクつき）
-- **依存ゼロの MCP サーバー** — コーディングエージェントから 21,234 件のプロンプトを1回のツール呼び出しで検索
+- **依存ゼロの MCP サーバー** — コーディングエージェントから 21,282 件のプロンプトを1回のツール呼び出しで検索
 
 ### 目次
 
@@ -42,6 +43,7 @@
 - [トピックコレクション](#トピックコレクション)
 - [プロンプト構造チートシート](#プロンプト構造チートシート)
 - [プロンプティングの8原則](#プロンプティングの8原則)
+- [ガイド](#ガイド)
 - [モデル比較マトリクス](#モデル比較マトリクス)
 - [カテゴリー別プロンプトレシピ](#カテゴリー別プロンプトレシピ)
 - [公式プロンプティングガイド](#公式プロンプティングガイド)
@@ -54,7 +56,7 @@
 
 ## ライブギャラリー
 
-**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **26モデル・26カテゴリー、21,234 件の AI 動画と元のプロンプト**。無料・ログイン不要。
+**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **27モデル・26カテゴリー、21,282 件の AI 動画と元のプロンプト**。無料・ログイン不要。
 
 - **モデル・長さ・アスペクト比・解像度・生成方式**（テキスト→動画 / 画像→動画）・**出典**で絞り込み
 - 同じプロンプトを別モデルで生成した結果を**比較**
@@ -63,7 +65,7 @@
 - いま伸びているモデルを確認：**[Prompt Trend Radar → dxstudio.dev/radar/](https://dxstudio.dev/radar/)**
 - 動画と合わせてページも作るなら：**[Styles → dxstudio.dev/styles/](https://dxstudio.dev/styles/)** — 実在するウェブデザイン 752 種の `DESIGN.md`（ライト 535・ダーク 217）を Cursor・Claude Code・Codex に貼るだけ
 
-> **データのスナップショット：** 下記のプロンプト件数は MotionPrompt の公開カタログマニフェスト（`https://dxstudio.dev/prompts/data/manifest.json`、バージョン `20261221a`）を **2026-12-23 KST** 時点で確認した値です。カタログは [コミュニティの MIT ライセンス・オープンコレクション](#コミュニティの-mit-ライセンスオープンコレクション) に挙げたオープンライセンスの出典のみで構成されています。
+> **データのスナップショット：** 下記のプロンプト件数は MotionPrompt の公開カタログマニフェスト（`https://dxstudio.dev/prompts/data/manifest.json`、バージョン `20261223a`）を **2026-12-23 KST** 時点で確認した値です。カタログは [コミュニティの MIT ライセンス・オープンコレクション](#コミュニティの-mit-ライセンスオープンコレクション) に挙げたオープンライセンスの出典のみで構成されています。
 
 ---
 
@@ -138,9 +140,17 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 
 ---
 
+## ガイド
+
+チートシートの先へ踏み込む独自の実践ガイド：
+
+- **[カメラと物理で書くプロンプティング](guides/camera-physics-prompting.md)** — 「映画的」「高級感」「超高画質」のような空っぽの褒め言葉を、レンズ・照明・物理・速度の指令に置き換える方法。置換表、4ステップの再現チェックリスト（ハードスペック実測 → 座標と本物の瑕疵の読み取り → ショット別テンプレート → モデル別の落とし穴）、EN・KO・JA・ZH の要約つき。Inspired by Eric（[@LiEvancool](https://x.com/LiEvancool)）。
+
+---
+
 ## モデル比較マトリクス
 
-プロンプト件数は **2026-12-23** 時点の MotionPrompt 公開カタログ（マニフェスト `20261221a`）のスナップショットです。モデル名は出典データセットの表記に従います。
+プロンプト件数は **2026-12-23** 時点の MotionPrompt 公開カタログ（マニフェスト `20261223a`）のスナップショットです。モデル名は出典データセットの表記に従います。
 
 | モデル | 開発元 | プロンプト数 | 特徴 | 公式 |
 |---|---|---:|---|---|
@@ -169,9 +179,10 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 | **Wan 2.6** | Alibaba | 218 | マルチショットのストーリーテリング、最大15秒、音声付き reference-to-video | [Alibaba Cloud](https://www.alibabacloud.com/en/press-room/alibaba-unveils-wan2-6-series-enabling-everyone) |
 | **Muse Video** | Meta | 207 | Meta Superintelligence Labs のネイティブ音声つき動画モデル。9:16 の実写手持ち風の作例が多い | [Meta AI](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Gemini Omni 1.0** | Google | 66 | Gemini Omni Flash：動画生成＋会話形式の動画編集。Gemini アプリの Veo を置き換え | [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/) |
+| **Muse Video 2** | Meta | 48 | 2026-12-17 公開の第2世代 Muse 動画モデル。タイミング指定のマルチショット切替とネイティブ音声 | [research.meta.ai](https://research.meta.ai/blog/muse-video2-and-image2) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Muse Image** | Meta | 11 | Muse Video の静止画モデル（ファーストフレーム、参照画像向け） | [fal.ai/muse-image](https://fal.ai/muse-image) |
 
-<sub>合計 **26** モデル・**21,234** 件。件数はカタログの更新に伴って変わります — 最新の数値はライブのマニフェストまたはギャラリーで確認してください。</sub>
+<sub>合計 **27** モデル・**21,282** 件。件数はカタログの更新に伴って変わります — 最新の数値はライブのマニフェストまたはギャラリーで確認してください。</sub>
 
 ---
 
@@ -262,8 +273,10 @@ MotionPrompt の各カテゴリーで、強いプロンプトが共通してど�
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
 | **awesome-muse-video-2-prompts** · ⭐ 47<br><sub>MIT 上流リポジトリ 7 本から集めた Muse Video 2 の 1,530 事例（うち完全プロンプト 695 件）、JSON + Markdown、毎日自動同期</sub> | MIT（キュレーション。プロンプトと動画の権利は原作者に帰属） | xianyu110 | [github.com/xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts) |
 | **visual-skills** · ⭐ 995<br><sub>AI 映像演出のための Claude Skill 2 種：Seedance 2.5、Kling 3.0、Veo 3.1、Nano Banana 3、GPT Image 2.6 の動画・画像プロンプト構文</sub> | CC BY 4.0（要クレジット表示） | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
+| **china** · ⭐ 663<br><sub>コーディングエージェントで作った 24 秒のオープンソース短編映画 — コード・プロンプト・制作記録</sub> | MIT | zahT3 | [github.com/zahT3/china](https://github.com/zahT3/china) |
+| **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Nano Banana Pro 向け画像プロンプト集。各プロンプトに X の原作者クレジット付き</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
 
-MotionPrompt の 21,234 件のカタログは、これらオープンライセンスの出典のみで構成され、クレジットとライセンスファイルをデータと一緒に保持しています。
+MotionPrompt の 21,282 件のカタログは、これらオープンライセンスの出典のみで構成され、クレジットとライセンスファイルをデータと一緒に保持しています。
 
 ---
 
@@ -273,7 +286,7 @@ MotionPrompt の 21,234 件のカタログは、これらオープンライセ�
 
 | ツール | 内容 |
 |---|---|
-| `search_prompts` | 21,234 件のプロンプトをモデル・カテゴリー・アスペクト比・長さ・キーワードで絞り込み |
+| `search_prompts` | 21,282 件のプロンプトをモデル・カテゴリー・アスペクト比・長さ・キーワードで絞り込み |
 | `get_prompt` | 1件の元のプロンプトテキストと出典リンクを返す |
 | `list_models` | モデル名とプロンプト件数 |
 | `catalog_stats` | カタログの合計とスナップショットのバージョン |

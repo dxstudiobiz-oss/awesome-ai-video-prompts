@@ -2,12 +2,12 @@
 
 # Awesome AI Video Prompts
 
-**A curated, copyright-safe guide to AI video prompt engineering — 26 models, one cheat sheet, and zero copied prompts.**
+**A curated, copyright-safe guide to AI video prompt engineering — 27 models, one cheat sheet, and zero copied prompts.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Models](https://img.shields.io/badge/models-26-4f46e5.svg)](#model-comparison-matrix)
-[![Prompts](https://img.shields.io/badge/prompts-21%2C234-f97316.svg)](https://dxstudio.dev/prompts/)
+[![Models](https://img.shields.io/badge/models-27-4f46e5.svg)](#model-comparison-matrix)
+[![Prompts](https://img.shields.io/badge/prompts-21%2C282-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
 [![motionprompt-mcp MCP server](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts/badges/score.svg)](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts)
 [![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
@@ -21,7 +21,7 @@
 ## Sponsors
 
 > **Founding sponsor — 1 slot, $49/month.**
-> Your AI tool, model API, or creator product in one exclusive banner on [MotionPrompt](https://dxstudio.dev/prompts/) (21,234 video prompts) and [Styles](https://dxstudio.dev/styles/) (752 DESIGN.md files). Flexible term, cancel anytime.
+> Your AI tool, model API, or creator product in one exclusive banner on [MotionPrompt](https://dxstudio.dev/prompts/) (21,282 video prompts) and [Styles](https://dxstudio.dev/styles/) (752 DESIGN.md files). Flexible term, cancel anytime.
 > **→ [Claim the founding sponsor slot — $49/month](https://dxstudio.dev/sponsor/?lang=en)**
 
 ---
@@ -30,12 +30,13 @@
 
 A hand-curated list — **not a prompt dump**. Every prompt stays with its original author: this repository links to official docs, open-license collections, and live search instead of reprinting other people's work.
 
-- **26-model comparison matrix** with live prompt counts
+- **27-model comparison matrix** with live prompt counts
 - **Prompt anatomy cheat sheet** and 8 prompting rules that hold across models
+- **Deep-dive guide: [Camera & Physics Prompting](guides/camera-physics-prompting.md)** — swap empty praise words for lens, light, physics and speed language
 - **Topic collections** with one-click filters (Fashion close-up, Selfie vlog, Cinematic story, Dance, Documentary, Transitions, Anime …)
 - **Vetted official prompting guides** from OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, LTX, OpenMOSS, Character.AI and xAI
 - **Community MIT / CC-licensed open collections**, credited and linked
-- **A zero-dependency MCP server** so your coding agent can search 21,234 prompts with one tool call
+- **A zero-dependency MCP server** so your coding agent can search 21,282 prompts with one tool call
 
 ### Contents
 
@@ -43,6 +44,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - [Topic collections](#topic-collections)
 - [Prompt anatomy cheat sheet](#prompt-anatomy-cheat-sheet)
 - [Prompting rules](#prompting-rules)
+- [Guides](#guides)
 - [Model comparison matrix](#model-comparison-matrix)
 - [Prompt recipes by category](#prompt-recipes-by-category)
 - [Official prompting guides](#official-prompting-guides)
@@ -55,7 +57,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 
 ## Live gallery
 
-**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **21,234 AI video generations with their original prompts** from **26 models** and 26 categories. Free, no login.
+**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **21,282 AI video generations with their original prompts** from **27 models** and 26 categories. Free, no login.
 
 - Filter by **model, duration, aspect ratio, resolution, generation mode** (text-to-video / image-to-video) and **source**
 - **Compare** the same prompt rendered by different models
@@ -64,7 +66,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - Track what is rising right now: **[Prompt Trend Radar → dxstudio.dev/radar/](https://dxstudio.dev/radar/)**
 - Building the page around the video? **[Styles → dxstudio.dev/styles/](https://dxstudio.dev/styles/)** — 752 real-world web design systems as copy-ready `DESIGN.md` files (535 light, 217 dark) for Cursor, Claude Code and Codex
 
-> **Data snapshot:** prompt counts below come from MotionPrompt's public catalog manifest (`https://dxstudio.dev/prompts/data/manifest.json`, version `20261221a`), checked **2026-12-23 KST**. The catalog is built only from open-license sources listed under [Community MIT-licensed open collections](#community-mit-licensed-open-collections).
+> **Data snapshot:** prompt counts below come from MotionPrompt's public catalog manifest (`https://dxstudio.dev/prompts/data/manifest.json`, version `20261223a`), checked **2026-12-23 KST**. The catalog is built only from open-license sources listed under [Community MIT-licensed open collections](#community-mit-licensed-open-collections).
 
 ---
 
@@ -139,9 +141,17 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 
 ---
 
+## Guides
+
+Deep-dive guides written in-house, beyond the cheat sheet:
+
+- **[Camera & Physics Prompting](guides/camera-physics-prompting.md)** — how to turn empty praise words ("cinematic", "premium", "ultra-realistic") into lens, light, physics and speed instructions a video model can actually execute. Includes a substitution table, a 4-step replication checklist (measure hard specs → read coordinates and real flaws → shot-type templates → model pitfalls) and EN / KO / JA / ZH summaries. Inspired by Eric ([@LiEvancool](https://x.com/LiEvancool)).
+
+---
+
 ## Model comparison matrix
 
-Prompt counts are a snapshot of MotionPrompt's public catalog on **2026-12-23** (manifest `20261221a`). Model names follow the naming used by the source datasets.
+Prompt counts are a snapshot of MotionPrompt's public catalog on **2026-12-23** (manifest `20261223a`). Model names follow the naming used by the source datasets.
 
 | Model | Maker | Prompts | What to know | Official |
 |---|---|---:|---|---|
@@ -170,9 +180,10 @@ Prompt counts are a snapshot of MotionPrompt's public catalog on **2026-12-23** 
 | **Wan 2.6** | Alibaba | 218 | Multi-shot storytelling, up to 15 s, reference-to-video with voice | [Alibaba Cloud](https://www.alibabacloud.com/en/press-room/alibaba-unveils-wan2-6-series-enabling-everyone) |
 | **Muse Video** | Meta | 207 | Meta Superintelligence Labs video model with native audio; plenty of 9:16 realistic handheld examples | [Meta AI](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Gemini Omni 1.0** | Google | 66 | Gemini Omni Flash: video generation plus conversational video editing; replaced Veo in the Gemini app | [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/) |
+| **Muse Video 2** | Meta | 48 | Second-generation Muse video model (unveiled 2026-12-17); timed multi-shot cuts and native audio | [research.meta.ai](https://research.meta.ai/blog/muse-video2-and-image2) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Muse Image** | Meta | 11 | Still-image sibling of Muse Video (first frames, reference images) | [fal.ai/muse-image](https://fal.ai/muse-image) |
 
-<sub>Total: **21,234** published prompts across **26** models. Counts change as the catalog updates — check the live manifest or the gallery for today's numbers.</sub>
+<sub>Total: **21,282** published prompts across **27** models. Counts change as the catalog updates — check the live manifest or the gallery for today's numbers.</sub>
 
 ---
 
@@ -263,8 +274,10 @@ Other open collections this list points to. A license covers the **curation / da
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
 | **awesome-muse-video-2-prompts** · ⭐ 47<br><sub>1,530 Muse Video 2 cases from 7 MIT upstream repos (695 with full prompts), JSON + Markdown, synced daily</sub> | MIT (curation; prompts and videos stay with their creators) | xianyu110 | [github.com/xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts) |
 | **visual-skills** · ⭐ 995<br><sub>Two Claude Skills for AI film direction: video and image prompt syntax for Seedance 2.5, Kling 3.0, Veo 3.1, Nano Banana 3 and GPT Image 2.6</sub> | CC BY 4.0 (attribution required) | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
+| **china** · ⭐ 663<br><sub>24-second open-source short film made with a coding agent — code, prompts and work log</sub> | MIT | zahT3 | [github.com/zahT3/china](https://github.com/zahT3/china) |
+| **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Image prompt collection for Nano Banana Pro, with X creator attribution on each prompt</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
 
-MotionPrompt's 21,234-entry catalog is assembled exclusively from these open-license sources, with attribution and license files kept alongside the data.
+MotionPrompt's 21,282-entry catalog is assembled exclusively from these open-license sources, with attribution and license files kept alongside the data.
 
 ---
 
@@ -274,7 +287,7 @@ MotionPrompt's 21,234-entry catalog is assembled exclusively from these open-lic
 
 | Tool | What it does |
 |---|---|
-| `search_prompts` | Filter 21,234 prompts by model, category, aspect ratio, duration and keyword |
+| `search_prompts` | Filter 21,282 prompts by model, category, aspect ratio, duration and keyword |
 | `get_prompt` | Return the original prompt text and source link for one entry |
 | `list_models` | Model names with prompt counts |
 | `catalog_stats` | Catalog totals and snapshot version |

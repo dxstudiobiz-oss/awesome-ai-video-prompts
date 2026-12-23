@@ -2,12 +2,12 @@
 
 # Awesome AI 영상 프롬프트
 
-**저작권 걱정 없는 AI 영상 프롬프트 엔지니어링 큐레이션 가이드 — 26개 모델, 치트시트 1장, 원문 무단 전재 0건.**
+**저작권 걱정 없는 AI 영상 프롬프트 엔지니어링 큐레이션 가이드 — 27개 모델, 치트시트 1장, 원문 무단 전재 0건.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Models](https://img.shields.io/badge/models-26-4f46e5.svg)](#모델-비교-매트릭스)
-[![Prompts](https://img.shields.io/badge/prompts-21%2C234-f97316.svg)](https://dxstudio.dev/prompts/)
+[![Models](https://img.shields.io/badge/models-27-4f46e5.svg)](#모델-비교-매트릭스)
+[![Prompts](https://img.shields.io/badge/prompts-21%2C282-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
 [![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
 
@@ -20,7 +20,7 @@
 ## 스폰서
 
 > **Founding Sponsor — 1자리 한정, 월 $49.**
-> [MotionPrompt](https://dxstudio.dev/prompts/)(영상 프롬프트 21,234건)와 [Styles](https://dxstudio.dev/styles/)(DESIGN.md 752종)의 단독 배너에 AI 툴·모델 API·크리에이터 제품을 노출합니다. 기간 자유, 언제든 해지.
+> [MotionPrompt](https://dxstudio.dev/prompts/)(영상 프롬프트 21,282건)와 [Styles](https://dxstudio.dev/styles/)(DESIGN.md 752종)의 단독 배너에 AI 툴·모델 API·크리에이터 제품을 노출합니다. 기간 자유, 언제든 해지.
 > **→ [Founding Sponsor 자리 신청 — 월 $49](https://dxstudio.dev/sponsor/?lang=ko)**
 
 ---
@@ -29,12 +29,13 @@
 
 직접 고른 큐레이션 리스트이며, **프롬프트 복사본 모음이 아닙니다**. 모든 프롬프트의 권리는 원작자에게 있습니다. 이 저장소는 타인의 결과물을 전재하지 않고 공식 문서, 오픈 라이선스 컬렉션, 라이브 검색으로 연결합니다.
 
-- **26개 모델 비교 매트릭스** — 실시간 프롬프트 건수 포함
+- **27개 모델 비교 매트릭스** — 실시간 프롬프트 건수 포함
 - **프롬프트 구조 치트시트**와 모델을 가리지 않고 통하는 8가지 원칙
+- **심화 가이드: [카메라·물리 언어로 프롬프트 쓰기](guides/camera-physics-prompting.md)** — 빈 수식어를 렌즈·조명·물리·속도 언어로 바꾸는 방법
 - **토픽 컬렉션** — 원클릭 필터: Fashion Close-Up, Selfie Vlog, Cinematic Story, Dance, Documentary, Transitions, Anime …
 - **공식 프롬프트 가이드 엄선** — OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, LTX, OpenMOSS, Character.AI, xAI
 - **커뮤니티 MIT / CC 라이선스 오픈 컬렉션** — 출처 표기와 링크만
-- **의존성 없는 MCP 서버** — 코딩 에이전트가 도구 호출 1번으로 21,234건을 검색
+- **의존성 없는 MCP 서버** — 코딩 에이전트가 도구 호출 1번으로 21,282건을 검색
 
 ### 목차
 
@@ -42,6 +43,7 @@
 - [토픽 컬렉션](#토픽-컬렉션)
 - [프롬프트 구조 치트시트](#프롬프트-구조-치트시트)
 - [프롬프트 작성 8원칙](#프롬프트-작성-8원칙)
+- [가이드](#가이드)
 - [모델 비교 매트릭스](#모델-비교-매트릭스)
 - [카테고리별 프롬프트 레시피](#카테고리별-프롬프트-레시피)
 - [공식 프롬프트 가이드](#공식-프롬프트-가이드)
@@ -54,7 +56,7 @@
 
 ## 라이브 갤러리
 
-**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **26개 모델, 26개 카테고리, AI 영상과 원본 프롬프트 21,234건**. 무료, 로그인 불필요.
+**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **27개 모델, 26개 카테고리, AI 영상과 원본 프롬프트 21,282건**. 무료, 로그인 불필요.
 
 - **모델·길이·화면비·해상도·생성 방식**(텍스트→영상 / 이미지→영상)·**출처**로 필터
 - 같은 프롬프트를 다른 모델로 만든 결과를 **비교**
@@ -63,7 +65,7 @@
 - 지금 뜨는 모델 확인: **[Prompt Trend Radar → dxstudio.dev/radar/](https://dxstudio.dev/radar/)**
 - 영상과 함께 랜딩도 만든다면: **[Styles → dxstudio.dev/styles/](https://dxstudio.dev/styles/)** — 실제 웹 디자인 752종의 `DESIGN.md`(라이트 535·다크 217)를 Cursor·Claude Code·Codex에 붙여넣기
 
-> **데이터 스냅샷:** 아래 프롬프트 건수는 MotionPrompt 공개 카탈로그 매니페스트(`https://dxstudio.dev/prompts/data/manifest.json`, 버전 `20261221a`)를 **2026-12-23 KST** 기준으로 확인한 값입니다. 카탈로그는 [커뮤니티 MIT 라이선스 오픈 컬렉션](#커뮤니티-mit-라이선스-오픈-컬렉션)에 정리한 오픈 라이선스 출처만으로 구성됩니다.
+> **데이터 스냅샷:** 아래 프롬프트 건수는 MotionPrompt 공개 카탈로그 매니페스트(`https://dxstudio.dev/prompts/data/manifest.json`, 버전 `20261223a`)를 **2026-12-23 KST** 기준으로 확인한 값입니다. 카탈로그는 [커뮤니티 MIT 라이선스 오픈 컬렉션](#커뮤니티-mit-라이선스-오픈-컬렉션)에 정리한 오픈 라이선스 출처만으로 구성됩니다.
 
 ---
 
@@ -138,9 +140,17 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 
 ---
 
+## 가이드
+
+치트시트 너머로 들어가는 자체 실전 가이드:
+
+- **[카메라·물리 언어로 프롬프트 쓰기](guides/camera-physics-prompting.md)** — "영화 같은", "고급스러운", "초고화질" 같은 빈 수식어를 렌즈·조명·물리·속도 언어로 바꾸는 치환표, 4단계 복제 체크리스트(하드 스펙 측정 → 좌표·실제 결함 읽기 → 샷 타입별 템플릿 → 모델별 함정), EN·KO·JA·ZH 요약을 담았습니다. Inspired by Eric ([@LiEvancool](https://x.com/LiEvancool)).
+
+---
+
 ## 모델 비교 매트릭스
 
-프롬프트 건수는 **2026-12-23** 기준 MotionPrompt 공개 카탈로그(매니페스트 `20261221a`) 스냅샷입니다. 모델명은 출처 데이터셋 표기를 따릅니다.
+프롬프트 건수는 **2026-12-23** 기준 MotionPrompt 공개 카탈로그(매니페스트 `20261223a`) 스냅샷입니다. 모델명은 출처 데이터셋 표기를 따릅니다.
 
 | 모델 | 개발사 | 프롬프트 | 알아둘 점 | 공식 |
 |---|---|---:|---|---|
@@ -169,9 +179,10 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 | **Wan 2.6** | Alibaba | 218 | 멀티샷 스토리텔링, 최대 15초, 목소리 포함 reference-to-video | [Alibaba Cloud](https://www.alibabacloud.com/en/press-room/alibaba-unveils-wan2-6-series-enabling-everyone) |
 | **Muse Video** | Meta | 207 | Meta Superintelligence Labs의 네이티브 오디오 영상 모델. 9:16 실사 스마트폰 풍 사례가 많음 | [Meta AI](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Gemini Omni 1.0** | Google | 66 | Gemini Omni Flash: 영상 생성 + 대화식 영상 편집. Gemini 앱의 Veo를 대체 | [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/) |
+| **Muse Video 2** | Meta | 48 | 2026-12-17 공개된 2세대 Muse 영상 모델. 타임드 멀티샷 컷과 네이티브 오디오 | [research.meta.ai](https://research.meta.ai/blog/muse-video2-and-image2) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Muse Image** | Meta | 11 | Muse Video의 정지 이미지 모델(첫 프레임·참조 이미지용) | [fal.ai/muse-image](https://fal.ai/muse-image) |
 
-<sub>합계 **26개** 모델 · **21,234건**. 건수는 카탈로그가 갱신되면 달라지므로 최신 수치는 라이브 매니페스트나 갤러리에서 확인하세요.</sub>
+<sub>합계 **27개** 모델 · **21,282건**. 건수는 카탈로그가 갱신되면 달라지므로 최신 수치는 라이브 매니페스트나 갤러리에서 확인하세요.</sub>
 
 ---
 
@@ -262,8 +273,10 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
 | **awesome-muse-video-2-prompts** · ⭐ 47<br><sub>MIT 상위 저장소 7곳에서 모은 Muse Video 2 사례 1,530건(전문 프롬프트 695건), JSON + Markdown, 매일 자동 동기화</sub> | MIT(큐레이션, 프롬프트·영상 권리는 원작자에게) | xianyu110 | [github.com/xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts) |
 | **visual-skills** · ⭐ 995<br><sub>AI 영상 연출용 Claude Skill 2종: Seedance 2.5, Kling 3.0, Veo 3.1, Nano Banana 3, GPT Image 2.6의 영상·이미지 프롬프트 문법</sub> | CC BY 4.0(출처 표기 필수) | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
+| **china** · ⭐ 663<br><sub>코딩 에이전트로 만든 24초 오픈소스 단편 영화 — 코드·프롬프트·작업 기록</sub> | MIT | zahT3 | [github.com/zahT3/china](https://github.com/zahT3/china) |
+| **awesome-nano-banana-pro-prompts** · ⭐ 14k+<br><sub>Nano Banana Pro 이미지 프롬프트 모음. 각 프롬프트에 X 원작자 출처 표기</sub> | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts) |
 
-MotionPrompt의 21,234건 카탈로그는 이 오픈 라이선스 출처만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
+MotionPrompt의 21,282건 카탈로그는 이 오픈 라이선스 출처만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
 
 ---
 
@@ -273,7 +286,7 @@ MotionPrompt의 21,234건 카탈로그는 이 오픈 라이선스 출처만으�
 
 | 도구 | 기능 |
 |---|---|
-| `search_prompts` | 21,234건을 모델·카테고리·화면비·길이·키워드로 필터 |
+| `search_prompts` | 21,282건을 모델·카테고리·화면비·길이·키워드로 필터 |
 | `get_prompt` | 한 항목의 원문 프롬프트 텍스트와 출처 링크 반환 |
 | `list_models` | 모델명과 프롬프트 건수 |
 | `catalog_stats` | 카탈로그 합계와 스냅샷 버전 |
