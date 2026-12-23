@@ -6,7 +6,7 @@
  * MCP client (Claude Code, Cursor, Codex, ...) over stdio JSON-RPC 2.0.
  *
  * Tools
- *   search_prompts  filter 21,282 prompts by keyword / model / category / ratio / duration
+ *   search_prompts  filter 22,816 prompts by keyword / model / category / ratio / duration
  *   get_prompt      original prompt text + source link for one entry
  *   list_models     model names with prompt counts
  *   catalog_stats   catalog totals and snapshot version
@@ -274,7 +274,7 @@ const TOOLS = [
   {
     name: 'search_prompts',
     description:
-      "Search MotionPrompt's public catalog of 21,282 AI video prompts across 27 models. " +
+      "Search MotionPrompt's public catalog of 22,816 AI video prompts across 30 models. " +
       'Filter by keyword, model, category, aspect ratio, generation mode and clip duration. ' +
       'Each result includes an id for get_prompt and a one-click gallery URL (dxstudio.dev/prompts/).',
     inputSchema: {
@@ -329,7 +329,7 @@ async function handleMessage(msg) {
       capabilities: { tools: {} },
       serverInfo: SERVER_INFO,
       instructions:
-        'Public MotionPrompt catalog (dxstudio.dev/prompts): 21,282 AI video prompts across 27 models. ' +
+        'Public MotionPrompt catalog (dxstudio.dev/prompts): 22,816 AI video prompts across 30 models. ' +
         'Call list_models for model names, search_prompts to browse, get_prompt to read a prompt. ' +
         'Gallery: https://dxstudio.dev/prompts/ · Sponsor: https://dxstudio.dev/sponsor/',
     });

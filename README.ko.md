@@ -2,11 +2,11 @@
 
 # Awesome AI 영상 프롬프트
 
-**저작권 걱정 없는 AI 영상 프롬프트 엔지니어링 큐레이션 가이드 — 27개 모델, 치트시트 1장, 원문 무단 전재 0건.**
+**저작권 걱정 없는 AI 영상 프롬프트 엔지니어링 큐레이션 가이드 — 30개 모델, 치트시트 1장, 원문 무단 전재 0건.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Models](https://img.shields.io/badge/models-27-4f46e5.svg)](#모델-비교-매트릭스)
+[![Models](https://img.shields.io/badge/models-30-4f46e5.svg)](#모델-비교-매트릭스)
 [![Prompts](https://img.shields.io/badge/prompts-21%2C282-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
 [![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
@@ -20,7 +20,7 @@
 ## 스폰서
 
 > **Founding Sponsor — 1자리 한정, 월 $49.**
-> [MotionPrompt](https://dxstudio.dev/prompts/)(영상 프롬프트 21,282건)와 [Styles](https://dxstudio.dev/styles/)(DESIGN.md 752종)의 단독 배너에 AI 툴·모델 API·크리에이터 제품을 노출합니다. 기간 자유, 언제든 해지.
+> [MotionPrompt](https://dxstudio.dev/prompts/)(영상 프롬프트 22,816건)와 [Styles](https://dxstudio.dev/styles/)(DESIGN.md 752종)의 단독 배너에 AI 툴·모델 API·크리에이터 제품을 노출합니다. 기간 자유, 언제든 해지.
 > **→ [Founding Sponsor 자리 신청 — 월 $49](https://dxstudio.dev/sponsor/?lang=ko)**
 >
 > **MCP 실적:** MotionPrompt MCP는 **Serverdex AI & Agents 4,109개 중 #6**, **Official MCP Registry active 등록** — [레지스트리 항목](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dxstudiobiz-oss%2Fmotionprompt-mcp).
@@ -31,13 +31,13 @@
 
 직접 고른 큐레이션 리스트이며, **프롬프트 복사본 모음이 아닙니다**. 모든 프롬프트의 권리는 원작자에게 있습니다. 이 저장소는 타인의 결과물을 전재하지 않고 공식 문서, 오픈 라이선스 컬렉션, 라이브 검색으로 연결합니다.
 
-- **27개 모델 비교 매트릭스** — 실시간 프롬프트 건수 포함
+- **30개 모델 비교 매트릭스** — 실시간 프롬프트 건수 포함
 - **프롬프트 구조 치트시트**와 모델을 가리지 않고 통하는 8가지 원칙
 - **심화 가이드: [카메라·물리 언어로 프롬프트 쓰기](guides/camera-physics-prompting.md)** — 빈 수식어를 렌즈·조명·물리·속도 언어로 바꾸는 방법
 - **토픽 컬렉션** — 원클릭 필터: Fashion Close-Up, Selfie Vlog, Cinematic Story, Dance, Documentary, Transitions, Anime …
 - **공식 프롬프트 가이드 엄선** — OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, LTX, OpenMOSS, Character.AI, xAI
 - **커뮤니티 MIT / CC 라이선스 오픈 컬렉션** — 출처 표기와 링크만
-- **의존성 없는 MCP 서버** — 코딩 에이전트가 도구 호출 1번으로 21,282건을 검색
+- **의존성 없는 MCP 서버** — 코딩 에이전트가 도구 호출 1번으로 22,816건을 검색
 
 ### 목차
 
@@ -58,7 +58,7 @@
 
 ## 라이브 갤러리
 
-**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **27개 모델, 26개 카테고리, AI 영상과 원본 프롬프트 21,282건**. 무료, 로그인 불필요.
+**[MotionPrompt → dxstudio.dev/prompts/](https://dxstudio.dev/prompts/)** — **30개 모델, 26개 카테고리, AI 영상과 원본 프롬프트 22,816건**. 무료, 로그인 불필요.
 
 - **모델·길이·화면비·해상도·생성 방식**(텍스트→영상 / 이미지→영상)·**출처**로 필터
 - 같은 프롬프트를 다른 모델로 만든 결과를 **비교**
@@ -67,7 +67,7 @@
 - 지금 뜨는 모델 확인: **[Prompt Trend Radar → dxstudio.dev/radar/](https://dxstudio.dev/radar/)**
 - 영상과 함께 랜딩도 만든다면: **[Styles → dxstudio.dev/styles/](https://dxstudio.dev/styles/)** — 실제 웹 디자인 752종의 `DESIGN.md`(라이트 535·다크 217)를 Cursor·Claude Code·Codex에 붙여넣기
 
-> **데이터 스냅샷:** 아래 프롬프트 건수는 MotionPrompt 공개 카탈로그 매니페스트(`https://dxstudio.dev/prompts/data/manifest.json`, 버전 `20261223a`)를 **2026-12-23 KST** 기준으로 확인한 값입니다. 카탈로그는 [커뮤니티 MIT 라이선스 오픈 컬렉션](#커뮤니티-mit-라이선스-오픈-컬렉션)에 정리한 오픈 라이선스 출처만으로 구성됩니다.
+> **데이터 스냅샷:** 아래 프롬프트 건수는 MotionPrompt 공개 카탈로그 매니페스트(`https://dxstudio.dev/prompts/data/manifest.json`, 버전 `20261224a`)를 **2026-12-24 KST** 기준으로 확인한 값입니다. 카탈로그는 [커뮤니티 MIT 라이선스 오픈 컬렉션](#커뮤니티-mit-라이선스-오픈-컬렉션)에 정리한 오픈 라이선스 출처만으로 구성됩니다.
 
 ---
 
@@ -77,18 +77,18 @@
 
 | 토픽 컬렉션 | 이런 걸 찾습니다 | MotionPrompt (원클릭 필터) | 라이브 트렌드 |
 |---|---|---|---|
-| **Fashion Close-Up** | 뷰티·스킨케어·에디토리얼 얼굴 클로즈업 | [얼굴 클로즈업 · 36](https://dxstudio.dev/prompts/?collection=face-closeup) · [인물 · 297](https://dxstudio.dev/prompts/?category=portrait) · [실사 여성 · 59](https://dxstudio.dev/prompts/?collection=realistic-women) | [Radar →](https://dxstudio.dev/radar/) |
-| **Selfie Vlog** | 스마트폰 셀피, POV 브이로그, 여자친구 POV | [스마트폰 촬영 · 76](https://dxstudio.dev/prompts/?collection=smartphone) · [브이로그 · 270](https://dxstudio.dev/prompts/?category=vlog) · [여자친구 POV · 31](https://dxstudio.dev/prompts/?collection=girlfriend-pov) | [Radar →](https://dxstudio.dev/radar/) |
-| **Cinematic Story** | 필름 룩, 원테이크, 예고편 | [시네마틱 · 5,953](https://dxstudio.dev/prompts/?category=cinematic) · [영화 예고편 · 260](https://dxstudio.dev/prompts/?category=movie_trailer) · [원테이크 · 74](https://dxstudio.dev/prompts/?collection=one-take) | [Radar →](https://dxstudio.dev/radar/) |
-| **Dance** | 안무, 신체 움직임, 비트 동기화 컷 | [댄스 · 293](https://dxstudio.dev/prompts/?category=dance) · [뮤직비디오 · 147](https://dxstudio.dev/prompts/?category=music) | [Radar →](https://dxstudio.dev/radar/) |
-| **Documentary** | 자연스럽고 관찰적인 다큐멘터리 영상 | [다큐멘터리 · 79](https://dxstudio.dev/prompts/?category=documentary) · [뉴스 · 258](https://dxstudio.dev/prompts/?category=news) | [Radar →](https://dxstudio.dev/radar/) |
-| **Transitions** | 매치 컷, 모프, VFX 전환 | [전환 효과 · 225](https://dxstudio.dev/prompts/?category=effects) | [Radar →](https://dxstudio.dev/radar/) |
-| **Anime** | 애니메이션, 2D 셀, 3D 애니, 양식화된 움직임 | [애니메이션 · 3,875](https://dxstudio.dev/prompts/?category=animation) | [Radar →](https://dxstudio.dev/radar/) |
-| **Action** | 추격전, 스턴트, 물리에 기반한 타격 | [액션 · 1,905](https://dxstudio.dev/prompts/?category=action) | [Radar →](https://dxstudio.dev/radar/) |
-| **Fantasy** | 크리처, 마법, 이세계 | [판타지 · 2,265](https://dxstudio.dev/prompts/?category=fantasy) | [Radar →](https://dxstudio.dev/radar/) |
-| **ASMR** | 매크로 질감과 레이어드 사운드 | [ASMR · 304](https://dxstudio.dev/prompts/?category=asmr) | [Radar →](https://dxstudio.dev/radar/) |
-| **Ads & Products** | 제품 히어로 샷, 브랜드 스팟 | [광고·제품 · 1,101](https://dxstudio.dev/prompts/?category=ads) | [Radar →](https://dxstudio.dev/radar/) |
-| **Animals** | 야생동물, 반려동물, 미세 행동 | [동물 · 619](https://dxstudio.dev/prompts/?category=animals) | [Radar →](https://dxstudio.dev/radar/) |
+| **Fashion Close-Up** | 뷰티·스킨케어·에디토리얼 얼굴 클로즈업 | [얼굴 클로즈업 · 36](https://dxstudio.dev/prompts/?collection=face-closeup) · [인물 · 351](https://dxstudio.dev/prompts/?category=portrait) · [실사 여성 · 59](https://dxstudio.dev/prompts/?collection=realistic-women) | [Radar →](https://dxstudio.dev/radar/) |
+| **Selfie Vlog** | 스마트폰 셀피, POV 브이로그, 여자친구 POV | [스마트폰 촬영 · 76](https://dxstudio.dev/prompts/?collection=smartphone) · [브이로그 · 421](https://dxstudio.dev/prompts/?category=vlog) · [여자친구 POV · 31](https://dxstudio.dev/prompts/?collection=girlfriend-pov) | [Radar →](https://dxstudio.dev/radar/) |
+| **Cinematic Story** | 필름 룩, 원테이크, 예고편 | [시네마틱 · 6,408](https://dxstudio.dev/prompts/?category=cinematic) · [영화 예고편 · 264](https://dxstudio.dev/prompts/?category=movie_trailer) · [원테이크 · 74](https://dxstudio.dev/prompts/?collection=one-take) | [Radar →](https://dxstudio.dev/radar/) |
+| **Dance** | 안무, 신체 움직임, 비트 동기화 컷 | [댄스 · 307](https://dxstudio.dev/prompts/?category=dance) · [뮤직비디오 · 180](https://dxstudio.dev/prompts/?category=music) | [Radar →](https://dxstudio.dev/radar/) |
+| **Documentary** | 자연스럽고 관찰적인 다큐멘터리 영상 | [다큐멘터리 · 79](https://dxstudio.dev/prompts/?category=documentary) · [뉴스 · 261](https://dxstudio.dev/prompts/?category=news) | [Radar →](https://dxstudio.dev/radar/) |
+| **Transitions** | 매치 컷, 모프, VFX 전환 | [전환 효과 · 300](https://dxstudio.dev/prompts/?category=effects) | [Radar →](https://dxstudio.dev/radar/) |
+| **Anime** | 애니메이션, 2D 셀, 3D 애니, 양식화된 움직임 | [애니메이션 · 4,057](https://dxstudio.dev/prompts/?category=animation) | [Radar →](https://dxstudio.dev/radar/) |
+| **Action** | 추격전, 스턴트, 물리에 기반한 타격 | [액션 · 2,173](https://dxstudio.dev/prompts/?category=action) | [Radar →](https://dxstudio.dev/radar/) |
+| **Fantasy** | 크리처, 마법, 이세계 | [판타지 · 2,321](https://dxstudio.dev/prompts/?category=fantasy) | [Radar →](https://dxstudio.dev/radar/) |
+| **ASMR** | 매크로 질감과 레이어드 사운드 | [ASMR · 305](https://dxstudio.dev/prompts/?category=asmr) | [Radar →](https://dxstudio.dev/radar/) |
+| **Ads & Products** | 제품 히어로 샷, 브랜드 스팟 | [광고·제품 · 1,245](https://dxstudio.dev/prompts/?category=ads) | [Radar →](https://dxstudio.dev/radar/) |
+| **Animals** | 야생동물, 반려동물, 미세 행동 | [동물 · 639](https://dxstudio.dev/prompts/?category=animals) | [Radar →](https://dxstudio.dev/radar/) |
 
 팁: 필터는 URL에 담겨 있습니다(`?category=…`, `?collection=…`, `?model=…`). 북마크·공유가 가능하고, 키워드 검색은 갤러리 안의 검색창을 쓰세요.
 
@@ -153,11 +153,12 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 
 ## 모델 비교 매트릭스
 
-프롬프트 건수는 **2026-12-23** 기준 MotionPrompt 공개 카탈로그(매니페스트 `20261223a`) 스냅샷입니다. 모델명은 출처 데이터셋 표기를 따릅니다.
+프롬프트 건수는 **2026-12-24** 기준 MotionPrompt 공개 카탈로그(매니페스트 `20261224a`) 스냅샷입니다. 모델명은 출처 데이터셋 표기를 따릅니다.
 
 | 모델 | 개발사 | 프롬프트 | 알아둘 점 | 공식 |
 |---|---|---:|---|---|
-| **Seedance 2.0** | ByteDance | 7,845 | 통합 멀티모달 오디오·비디오 모델. 최대 15초 멀티샷, 텍스트+최대 이미지 9장·영상 3개·오디오 3개 참조, 2채널 오디오 | [seed.bytedance.com](https://seed.bytedance.com/en/seedance2_0) |
+| **Seedance 2.0** | ByteDance | 8,200 | 통합 멀티모달 오디오·비디오 모델. 최대 15초 멀티샷, 텍스트+최대 이미지 9장·영상 3개·오디오 3개 참조, 2채널 오디오 | [seed.bytedance.com](https://seed.bytedance.com/en/seedance2_0) |
+| **Seedance 2.5** | ByteDance | 860 | 4~30초, 최대 1080p, 참조 자산 최대 50개, 부분 편집, 동기화 오디오 — APIModels 764건 + Ofox 106건 | [seed.bytedance.com](https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5) |
 | **HappyHorse 1.0** | Alibaba | 1,840 | T2V / I2V / reference-to-video, 3~15초, 720p·1080p | [happyhorse.com](https://www.happyhorse.com/) |
 | **Seedance 1.0** | ByteDance | 1,543 | 1세대 Seedance. 짧은 시네마틱 영상 | [Dreamina](https://dreamina.capcut.com/tools/seedance-2-0) |
 | **Grok Imagine Video** | xAI | 1,242 | 텍스트·이미지→영상, 네이티브 오디오, 1~15초, grok-imagine-video-1.5 최대 1080p | [grok.com/imagine](https://grok.com/imagine) |
@@ -168,6 +169,7 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 | **Kling 3.0** | Kuaishou | 515 | 15초, 스토리보드 멀티샷, 네이티브 오디오(표준 티어) | [kling.ai](https://kling.ai/) |
 | **Vidu Q3 Pro** | Shengshu | 515 | 1~16초, 오디오 동기화, 지능형 샷 전환, 최대 1080p | [Vidu 모델 맵](https://platform.vidu.com/docs/model-map) |
 | **Hailuo 2.3** | MiniMax | 515 | 768p 6/10초, 1080p 6초, `[camera]` 명령 문법, 미세 표정에 강함 | [MiniMax](https://www.minimax.io/news/minimax-hailuo-23) |
+| **Hailuo 3** (MiniMax H3) | MiniMax | 180 | 텍스트·이미지·참조→영상, 네이티브 오디오, 최대 15초 — Ofox 사례 | [MiniMax H3 모델 카드](https://huggingface.co/MiniMaxAI/MiniMax-H3) |
 | **Ovi 11** | Character.AI (오픈소스) | 235 | 영상+오디오 동시 생성, 960×960 10초, Apache-2.0 가중치 | [github.com/Character-AI/Ovi](https://github.com/Character-AI/Ovi) |
 | **Wan 2.2 + Foley** | Alibaba | 235 | 모델이 생성한 폴리 효과음을 얹은 Wan 클립 | [wan.video](https://wan.video/) |
 | **LTX-2.3** | Lightricks | 235 | 오픈 가중치, 최대 4K, 6~20초(fast 티어), 네이티브 세로·오디오 | [docs.ltx.io](https://docs.ltx.io/models/ltx-2-3/) |
@@ -180,33 +182,34 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 | **Kling 2.6** | Kuaishou | 227 | 이전 세대 Kling. Kling 3.0으로 업그레이드 | [kling.ai](https://kling.ai/) |
 | **Sora 2** | OpenAI | 219 | 동기화된 대사·효과음, 물리 표현에 강점. ⚠️ **서비스 종료** — 앱 2026-04-26, API 2026-09-24. 프롬프트는 참고 자료로 유용 | [OpenAI Sora 2](https://openai.com/index/sora-2/) |
 | **Wan 2.6** | Alibaba | 218 | 멀티샷 스토리텔링, 최대 15초, 목소리 포함 reference-to-video | [Alibaba Cloud](https://www.alibabacloud.com/en/press-room/alibaba-unveils-wan2-6-series-enabling-everyone) |
+| **Wan 3.0** | Alibaba | 139 | 2~30초, 최대 1080p, 참조·첫/마지막 프레임·편집·연장 워크플로 — Ofox 사례 | [Wan 3.0 쇼케이스](https://www.aliyun.com/benefit/scene/wan) |
 | **Muse Video** | Meta | 207 | Meta Superintelligence Labs의 네이티브 오디오 영상 모델. 9:16 실사 스마트폰 풍 사례가 많음 | [Meta AI](https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Gemini Omni 1.0** | Google | 66 | Gemini Omni Flash: 영상 생성 + 대화식 영상 편집. Gemini 앱의 Veo를 대체 | [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/) |
 | **Muse Video 2** | Meta | 48 | 2026-12-17 공개된 2세대 Muse 영상 모델. 타임드 멀티샷 컷과 네이티브 오디오 | [research.meta.ai](https://research.meta.ai/blog/muse-video2-and-image2) · [fal.ai](https://fal.ai/muse-video-2) |
 | **Muse Image** | Meta | 11 | Muse Video의 정지 이미지 모델(첫 프레임·참조 이미지용) | [fal.ai/muse-image](https://fal.ai/muse-image) |
 
-<sub>합계 **27개** 모델 · **21,282건**. 건수는 카탈로그가 갱신되면 달라지므로 최신 수치는 라이브 매니페스트나 갤러리에서 확인하세요.</sub>
+<sub>합계 **30개** 모델 · **22,816건**. 건수는 카탈로그가 갱신되면 달라지므로 최신 수치는 라이브 매니페스트나 갤러리에서 확인하세요.</sub>
 
 ---
 
 ## 카테고리별 프롬프트 레시피
 
-MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적으로 어떻게 쓰이는지 (카테고리 건수는 같은 2026-12-23 기준).
+MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적으로 어떻게 쓰이는지 (카테고리 건수는 같은 2026-12-24 기준).
 
 | 카테고리 | 건수 | 레시피 |
 |---|---:|---|
-| **시네마틱** | 5,953 | 포맷과 렌즈로 시작(`anamorphic 2.39:1, 24 mm wide`), 동기가 분명한 카메라 무빙 하나, 실제 광원 하나를 지목하고 `no text, no watermark`로 마무리. |
-| **애니메이션** | 3,875 | 매체를 명시(2D 셀, 3D 렌더, 스톱모션, 애니). 모든 샷에 같은 캐릭터 묘사를 반복하고 과장된 타이밍을 요청. |
-| **판타지** | 2,265 | 크리처·소재의 물리를 묘사(`translucent wings catch rim light`), 익숙한 물체로 스케일 제시. |
-| **액션** | 1,905 | 한 클립에 한 박자: 예비동작 → 충격 → 후속 동작. 파편·먼지·반응 컷으로 무게감. |
-| **광고·제품** | 1,101 | 히어로 샷, 3점 조명, 매크로 디테일. 화면 속 텍스트는 생성에 맡기지 말고(글자가 뭉개짐) 후합성. |
-| **코미디** | 743 | 데드팬 연기 + 리액션 클로즈업. 대사는 화자와 함께 따옴표로, 펀치 타이밍 지정. |
-| **동물** | 619 | 종 + 털 + 구체적 미세 행동(`ears flick, paws knead`). 망원 야생 다큐멘터리 룩. |
-| **스포츠** | 603 | 연속 액션 샷. 몸의 역학과 장비 접촉을 묘사하고 임팩트 순간 슬로모션 요청. |
-| **요리** | 396 | 질감과 소리를 겹치기(`wet sizzle, crust crack`). 탑뷰 또는 45° 매크로 + 따뜻한 실사 조명. |
-| **ASMR** | 304 | 초근접 매크로, 질감 중심 동작 하나, 모든 소리 레이어를 명시적으로 나열. |
-| **공포·스릴러** | 302 | 여백과 깜빡이는 실사 조명, 반전은 마지막 1초까지 끌기. |
-| **인물** | 297 | 얼굴 클로즈업. 피부 질감과 미세 표정 요청(`no beauty filter, no soft focus`), 부드러운 키 라이트. |
+| **시네마틱** | 6,408 | 포맷과 렌즈로 시작(`anamorphic 2.39:1, 24 mm wide`), 동기가 분명한 카메라 무빙 하나, 실제 광원 하나를 지목하고 `no text, no watermark`로 마무리. |
+| **애니메이션** | 4,057 | 매체를 명시(2D 셀, 3D 렌더, 스톱모션, 애니). 모든 샷에 같은 캐릭터 묘사를 반복하고 과장된 타이밍을 요청. |
+| **판타지** | 2,321 | 크리처·소재의 물리를 묘사(`translucent wings catch rim light`), 익숙한 물체로 스케일 제시. |
+| **액션** | 2,173 | 한 클립에 한 박자: 예비동작 → 충격 → 후속 동작. 파편·먼지·반응 컷으로 무게감. |
+| **광고·제품** | 1,245 | 히어로 샷, 3점 조명, 매크로 디테일. 화면 속 텍스트는 생성에 맡기지 말고(글자가 뭉개짐) 후합성. |
+| **코미디** | 752 | 데드팬 연기 + 리액션 클로즈업. 대사는 화자와 함께 따옴표로, 펀치 타이밍 지정. |
+| **동물** | 639 | 종 + 털 + 구체적 미세 행동(`ears flick, paws knead`). 망원 야생 다큐멘터리 룩. |
+| **스포츠** | 616 | 연속 액션 샷. 몸의 역학과 장비 접촉을 묘사하고 임팩트 순간 슬로모션 요청. |
+| **요리** | 408 | 질감과 소리를 겹치기(`wet sizzle, crust crack`). 탑뷰 또는 45° 매크로 + 따뜻한 실사 조명. |
+| **ASMR** | 305 | 초근접 매크로, 질감 중심 동작 하나, 모든 소리 레이어를 명시적으로 나열. |
+| **공포·스릴러** | 308 | 여백과 깜빡이는 실사 조명, 반전은 마지막 1초까지 끌기. |
+| **인물** | 351 | 얼굴 클로즈업. 피부 질감과 미세 표정 요청(`no beauty filter, no soft focus`), 부드러운 키 라이트. |
 
 ---
 
@@ -274,6 +277,11 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 | **Microsoft AVGen-Bench** | MIT | Microsoft AVGen-Bench contributors | [huggingface.co/datasets/microsoft/AVGen-Bench](https://huggingface.co/datasets/microsoft/AVGen-Bench) |
 | **Goku OpenLab Seedance 2 prompts** | CC BY 4.0 | Goku OpenLab | [huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets](https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets) |
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
+| **awesome-seedance2.5-prompts** (apimodels) · <sub>MotionPrompt에 편입한 Seedance 2.5 프롬프트 764건 — X·Civitai 원작자 189명, 원본 게시물 링크 포함. reconstructed 6건과 재생 불가·중복 항목 제외</sub> | CC BY 4.0(데이터, 프롬프트는 출처 표기 인용) · MIT(코드) | APIModels (apimodels.app) | [github.com/apimodels/awesome-seedance2.5-prompts](https://github.com/apimodels/awesome-seedance2.5-prompts) |
+| **awesome-ai-video-prompts** (ofoxai) · <sub>Seedance 2.5·Hailuo 3·Wan 3.0 사례 425건 편입 — 영상·미리보기 프레임은 ofox.ai 제공</sub> | CC0 1.0(큐레이션, 프롬프트·미디어 권리는 원작자) | Ofox (ofox.ai) | [github.com/ofoxai/awesome-ai-video-prompts](https://github.com/ofoxai/awesome-ai-video-prompts) |
+| **lemgen-trending-prompts** · <sub>Seedance 2.0 영상 프롬프트 355건 편입(영상 항목 1,736건 확인: 1,353건은 이미 MotionPrompt에 있고 28건 제외)</sub> | MIT(데이터셋, 미디어 권리 유보) | LemGen · C Dance AI | [github.com/aithink001/lemgen-trending-prompts](https://github.com/aithink001/lemgen-trending-prompts) |
+| **awesome-happy-horse-1-prompts** · <sub>링크만 연결 — 저장소 README는 905건을 적었지만 실제 스냅샷은 138건이고, 전부 "Atlas Cloud Prompt Library"로만 귀속되며 원작자 링크·영상 출력이 없어 MotionPrompt에 편입하지 않음</sub> | MIT | Toolcentral-ai / Image Prompt Gallery | [github.com/Toolcentral-ai/awesome-happy-horse-1-prompts](https://github.com/Toolcentral-ai/awesome-happy-horse-1-prompts) |
+| **awesome-ai-video-benchmarks** · <sub>링크만 연결 — Seedance 2.5·Kling 4.0·Veo 3.1·Runway Gen-4.5용 표준 벤치마크 프롬프트 50건(영상 30·이미지 20). 생성 영상이 없는 프롬프트 전용이라 영상 갤러리에는 편입하지 않음</sub> | MIT | Wery AI | [github.com/WeryAI-Developer/awesome-ai-video-benchmarks](https://github.com/WeryAI-Developer/awesome-ai-video-benchmarks) |
 | **awesome-muse-video-2-prompts** · ⭐ 47<br><sub>MIT 상위 저장소 7곳에서 모은 Muse Video 2 사례 1,530건(전문 프롬프트 695건), JSON + Markdown, 매일 자동 동기화</sub> | MIT(큐레이션, 프롬프트·영상 권리는 원작자에게) | xianyu110 | [github.com/xianyu110/awesome-muse-video-2-prompts](https://github.com/xianyu110/awesome-muse-video-2-prompts) |
 | **visual-skills** · ⭐ 995<br><sub>AI 영상 연출용 Claude Skill 2종: Seedance 2.5, Kling 3.0, Veo 3.1, Nano Banana 3, GPT Image 2.6의 영상·이미지 프롬프트 문법</sub> | CC BY 4.0(출처 표기 필수) | Serge Shima | [github.com/smixs/visual-skills](https://github.com/smixs/visual-skills) |
 | **china** · ⭐ 663<br><sub>코딩 에이전트로 만든 24초 오픈소스 단편 영화 — 코드·프롬프트·작업 기록</sub> | MIT | zahT3 | [github.com/zahT3/china](https://github.com/zahT3/china) |
@@ -282,7 +290,7 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 | **awesome-seedance-prompts** (opensource-works) · ⭐ 1<br><sub>X에 올라오는 Seedance 영상을 원본 프롬프트·작성자 출처·원문 링크와 함께 모은 인덱스 — 아웃바운드 링크만 걸며 항목을 복사하지 않습니다</sub> | MIT(코드·큐레이션만, 수록된 X 게시물·프롬프트·영상 권리는 원작자에게) | opensource-works | [github.com/opensource-works/awesome-seedance-prompts](https://github.com/opensource-works/awesome-seedance-prompts) |
 | **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>three.js 코드로 만든 3D 카메라로 Seedance 2.5 카메라 무빙을 연출하는 137개 시네마틱 카메라 무빙·템플릿 — 템플릿마다 줄무늬 필(pill) 3D 참조 영상(`pill.mp4`), 프롬프트, 결과물을 담고 Tein MCP·API 설정 포함</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
-MotionPrompt의 21,282건 카탈로그는 이 오픈 라이선스 출처만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
+MotionPrompt의 22,816건 카탈로그는 이 오픈 라이선스 출처 13곳만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
 
 ---
 
@@ -292,7 +300,7 @@ MotionPrompt의 21,282건 카탈로그는 이 오픈 라이선스 출처만으�
 
 | 도구 | 기능 |
 |---|---|
-| `search_prompts` | 21,282건을 모델·카테고리·화면비·길이·키워드로 필터 |
+| `search_prompts` | 22,816건을 모델·카테고리·화면비·길이·키워드로 필터 |
 | `get_prompt` | 한 항목의 원문 프롬프트 텍스트와 출처 링크 반환 |
 | `list_models` | 모델명과 프롬프트 건수 |
 | `catalog_stats` | 카탈로그 합계와 스냅샷 버전 |
