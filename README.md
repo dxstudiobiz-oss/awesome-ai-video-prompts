@@ -10,6 +10,7 @@
 [![Prompts](https://img.shields.io/badge/prompts-21%2C282-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
 [![motionprompt-mcp MCP server](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts/badges/score.svg)](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts)
+[![MotionPrompt — AI Video Prompt Library — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp?utm_source=badge)
 [![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
 
 [Live gallery](https://dxstudio.dev/prompts/) · [Trend Radar](https://dxstudio.dev/radar/) · [Model guides](https://dxstudio.dev/prompts/models/) · [Design styles](https://dxstudio.dev/styles/) · [日本語](README.ja.md) · [한국어](README.ko.md)
@@ -316,6 +317,8 @@ On the listing you can:
 
 - browse the server's tools and check its quality score
 - test the server online with [Glama MCP Inspector](https://glama.ai/mcp/inspector) — no install needed
+
+Also listed on Serverdex: **[motionprompt-mcp → serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp](https://serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp?utm_source=readme)**
 
 A `Dockerfile` is included at the repository root for container builds (`docker build -t motionprompt-mcp .`).
 
