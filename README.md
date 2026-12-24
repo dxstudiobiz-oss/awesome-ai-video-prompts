@@ -305,6 +305,7 @@ Free resources from the AI filmmaking community, credited to their authors. We l
 | Resource | Credit | Link |
 |---|---|---|
 | **Debayo AI Film Skills** — 28 free AI filmmaking skills for Claude & ChatGPT: prompting, voiceover and direction (8 original + 20 curated from AI directors) | Debayo ([@debayo_xx](https://x.com/debayo_xx)) · [original post](https://x.com/debayo_xx/status/2135299326226124868) | [claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7](https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7) |
+| **Awesome UI Motion** — 100 zero-dependency CSS/HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts ([live preview](https://dxstudio.dev/motion/)) | DX STUDIO | [github.com/dxstudiobiz-oss/awesome-ui-motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) |
 
 ---
 

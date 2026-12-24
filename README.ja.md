@@ -303,6 +303,7 @@ AI 映像制作コミュニティの無料リソースを原作者のクレジ�
 | リソース | クレジット | リンク |
 |---|---|---|
 | **Debayo AI Film Skills** — Claude・ChatGPT 向けの無料 AI 映像制作スキル 28 種：プロンプティング、ボイスオーバー、演出（オリジナル 8 種 + AI 監督による厳選 20 種） | Debayo ([@debayo_xx](https://x.com/debayo_xx)) · [元ポスト](https://x.com/debayo_xx/status/2135299326226124868) | [claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7](https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7) |
+| **Awesome UI Motion** — 正確なタイミングトークンとコピーするだけの AI 移植プロンプト付き、依存ゼロの CSS/HTML UI モーションプリセット100種（[ライブプレビュー](https://dxstudio.dev/motion/)） | DX STUDIO | [github.com/dxstudiobiz-oss/awesome-ui-motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) |
 
 ---
 

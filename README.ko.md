@@ -303,6 +303,7 @@ AI 영상 제작 커뮤니티의 무료 리소스를 원작자 표기와 함께 
 | 리소스 | 출처 | 링크 |
 |---|---|---|
 | **Debayo AI Film Skills** — Claude·ChatGPT용 무료 AI 영상 제작 스킬 28종: 프롬프팅·보이스오버·연출(독자 제작 8종 + AI 감독 스킬 20종 큐레이션) | Debayo ([@debayo_xx](https://x.com/debayo_xx)) · [원글](https://x.com/debayo_xx/status/2135299326226124868) | [claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7](https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7) |
+| **Awesome UI Motion** — 정확한 타이밍 토큰과 바로 붙여 넣는 AI 이식 프롬프트가 포함된 의존성 0개의 CSS/HTML UI 모션 프리셋 100종 ([라이브 미리보기](https://dxstudio.dev/motion/)) | DX STUDIO | [github.com/dxstudiobiz-oss/awesome-ui-motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) |
 
 ---
 
