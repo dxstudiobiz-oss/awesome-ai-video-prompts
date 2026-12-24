@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Models](https://img.shields.io/badge/models-30-4f46e5.svg)](#モデル比較マトリクス)
-[![Prompts](https://img.shields.io/badge/prompts-21%2C282-f97316.svg)](https://dxstudio.dev/prompts/)
+[![Prompts](https://img.shields.io/badge/prompts-22%2C816-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
 [![GitHub stars](https://img.shields.io/github/stars/dxstudiobiz-oss/awesome-ai-video-prompts?style=social)](https://github.com/dxstudiobiz-oss/awesome-ai-video-prompts/stargazers)
 

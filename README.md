@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Models](https://img.shields.io/badge/models-30-4f46e5.svg)](#model-comparison-matrix)
-[![Prompts](https://img.shields.io/badge/prompts-21%2C282-f97316.svg)](https://dxstudio.dev/prompts/)
+[![Prompts](https://img.shields.io/badge/prompts-22%2C816-f97316.svg)](https://dxstudio.dev/prompts/)
 [![MCP server](https://img.shields.io/badge/MCP-server-111827.svg)](mcp/README.md)
 [![motionprompt-mcp MCP server](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts/badges/score.svg)](https://glama.ai/mcp/servers/dxstudiobiz-oss/awesome-ai-video-prompts)
 [![MotionPrompt — AI Video Prompt Library — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp?utm_source=badge)
