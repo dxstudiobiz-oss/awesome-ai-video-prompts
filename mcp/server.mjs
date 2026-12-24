@@ -61,11 +61,35 @@ function parsePayload(buf) {
   return JSON.parse(raw.toString('utf8'));
 }
 
+const FETCH_RETRIES = 3;
+const FETCH_BACKOFF_MS = 400;
+
+// Cloudflare가 간헐적으로 403(challenge)·429·5xx를 돌려줄 때를 대비해 최대 3회, 백오프를 늘려가며 다시 받습니다.
+async function fetchWithRetry(url, headers) {
+  let lastErr;
+  for (let attempt = 1; attempt <= FETCH_RETRIES; attempt++) {
+    try {
+      const res = await fetch(url, { headers });
+      if (res.ok) return res;
+      const err = new Error(`HTTP ${res.status} for ${url}`);
+      err.retryable = res.status === 403 || res.status === 429 || res.status >= 500;
+      if (!err.retryable) throw err;
+      lastErr = err;
+    } catch (e) {
+      if (e && e.retryable === false) throw e;
+      lastErr = e;
+    }
+    if (attempt < FETCH_RETRIES) {
+      await new Promise((resolve) => setTimeout(resolve, FETCH_BACKOFF_MS * attempt));
+    }
+  }
+  throw lastErr;
+}
+
 async function fetchBuffer(path) {
-  const res = await fetch(`${BASE_URL}/${path}`, {
-    headers: { 'User-Agent': USER_AGENT, 'Accept': '*/*' },
+  const res = await fetchWithRetry(`${BASE_URL}/${path}`, {
+    'User-Agent': USER_AGENT, 'Accept': '*/*',
   });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${path}`);
   return Buffer.from(await res.arrayBuffer());
 }
 
@@ -85,10 +109,9 @@ function rowsFromPayload(payload) {
 async function loadCatalog() {
   if (cache && Date.now() - cache.loadedAt < CATALOG_TTL_MS) return cache;
 
-  const manifestRes = await fetch(`${BASE_URL}/data/manifest.json`, {
-    headers: { 'User-Agent': USER_AGENT, 'Accept': 'application/json' },
+  const manifestRes = await fetchWithRetry(`${BASE_URL}/data/manifest.json`, {
+    'User-Agent': USER_AGENT, 'Accept': 'application/json',
   });
-  if (!manifestRes.ok) throw new Error(`HTTP ${manifestRes.status} for data/manifest.json`);
   const manifest = await manifestRes.json();
 
   // The base catalog is split into fixed-size gzip chunks that form one stream.
@@ -302,7 +325,7 @@ const TOOLS = [
   },
   {
     name: 'list_models',
-    description: 'List the 27 AI video models in the MotionPrompt catalog with their prompt counts.',
+    description: 'List the 30 AI video models in the MotionPrompt catalog with their prompt counts.',
     inputSchema: { type: 'object', properties: {} },
   },
   {
