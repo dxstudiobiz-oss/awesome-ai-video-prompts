@@ -149,6 +149,7 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 
 - **[카메라·물리 언어로 프롬프트 쓰기](guides/camera-physics-prompting.md)** — "영화 같은", "고급스러운", "초고화질" 같은 빈 수식어를 렌즈·조명·물리·속도 언어로 바꾸는 치환표, 4단계 복제 체크리스트(하드 스펙 측정 → 좌표·실제 결함 읽기 → 샷 타입별 템플릿 → 모델별 함정), EN·KO·JA·ZH 요약을 담았습니다. Inspired by Eric ([@LiEvancool](https://x.com/LiEvancool)).
 - **[모델별 프롬프트 문법: 크로스 모델 신택스](guides/cross-model-syntax.md)** — 한 장면을 8가지 프롬프트 형식 패밀리(Kling 라벨 블록, Wan 4블록, Veo 문단+오디오, Seedance 8요소 문단, HappyHorse 압축 문단, Hailuo 짧은 문장, Gemini Omni 지시문, Runway 편집 동사)로 바꿔 쓰는 방법. 라벨 대응표, 길이·오디오 규칙, 5개 형식으로 쓴 같은 장면 예시, 안전한 변환 절차, 공식 확인을 거친 Sora 2 API 종료 안내, EN·KO·JA·ZH 요약 수록. MIT 라이선스 [manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts)를 바탕으로 자체 문장으로 다시 썼습니다.
+- **[15초 타임코드 POV 연출 가이드](guides/timecode-pov-directing.md)** — 0.00~15.00초를 일곱 타임코드 비트로 나눠 컷 없는 1인칭 POV 한 테이크로 연출하는 템플릿. 호흡·망설임·정지·미세 후퇴라는 카메라의 신체 연기, 복선 마이크로텔과 BGM 없는 정적, 현장 오디오 설계, 빛과 그림자 연속성, 바로 복사해 쓰는 빈칸 템플릿과 카페 주문 예시, 체크리스트, 한국어 요약 수록.
 
 ---
 

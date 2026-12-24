@@ -149,6 +149,7 @@ Medium two-shot, 40 mm, handheld: two cooks in a narrow midnight kitchen plate n
 
 - **[カメラと物理で書くプロンプティング](guides/camera-physics-prompting.md)** — 「映画的」「高級感」「超高画質」のような空っぽの褒め言葉を、レンズ・照明・物理・速度の指令に置き換える方法。置換表、4ステップの再現チェックリスト（ハードスペック実測 → 座標と本物の瑕疵の読み取り → ショット別テンプレート → モデル別の落とし穴）、EN・KO・JA・ZH の要約つき。Inspired by Eric（[@LiEvancool](https://x.com/LiEvancool)）。
 - **[モデル別プロンプト構文：クロスモデル・シンタックス](guides/cross-model-syntax.md)** — 1 つの場面を 8 つのプロンプト形式ファミリー（Kling のラベルブロック、Wan の 4 ブロック、Veo の段落＋音声、Seedance の 8 要素段落、HappyHorse の圧縮散文、Hailuo の短い文、Gemini Omni の指示文、Runway の編集動詞）へ書き直す方法。ラベル対応表、長さと音声のルール、5 つの方言で書いた同一場面の例、安全な移行手順、公式確認済みの Sora 2 API 終了の注記、EN・KO・JA・ZH 要約つき。MIT ライセンスの [manallen/awesome-ai-video-prompts](https://github.com/manallen/awesome-ai-video-prompts) を土台に独自の文章で書き直しました。
+- **[15秒タイムコード POV 演出ガイド](guides/timecode-pov-directing.md)** — 0.00〜15.00 秒を7つのタイムコード・ビートに分け、カットなしの一人称 POV ワンテイクで演出するテンプレート。呼吸・ためらい・停止・わずかな後退というカメラ自身の身体演技、伏線のマイクロテルと BGM なしの静寂、現場音の設計、光と影の連続性、コピペ用の空欄テンプレートとカフェ注文の作例、チェックリスト、韓国語要約を収録。
 
 ---
 

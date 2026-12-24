@@ -18,6 +18,7 @@
 7. [One-page checklist](#7-one-page-checklist)
 8. [Summaries — 한국어 · 日本語 · 中文](#8-summaries)
 9. [Sources and attribution](#9-sources-and-attribution)
+10. [Related guides](#related-guides)
 
 ---
 
@@ -272,3 +273,10 @@ The prompt is only half the job. The other half is the model's engineering limit
 - **AI filmmaking camera control with Seedance 2.5 — the pill pipeline** — [sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) (MIT, ⭐ 840): 137 camera moves and templates for Seedance 2.5, with a 3D camera written in three.js and striped-pill reference videos (`pill.mp4`).
 
 > This document is released under the repository's **MIT License** (see [LICENSE](../LICENSE)). It is an independent write-up: no third-party prompt text, image or video is reproduced here. The original method credit belongs to Eric (@LiEvancool).
+
+---
+
+## Related guides
+
+- **[Timecode POV Directing](timecode-pov-directing.md)** — a 15-second first-person template that splits 0.00–15.00 s into seven timestamped beats (Setup → Subtle Cue → Approach → Turning Point → Silent Beat → Reaction → Closing Loop) and makes the camera itself act through breath, hesitation and micro-retreat, with location audio, micro-tells, clean silence, shadow continuity and a copy-paste blank skeleton.
+- **[Cross-Model Prompt Syntax](cross-model-syntax.md)** — how to reshape one prompt for eight prompt format families.
