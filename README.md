@@ -52,6 +52,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - [Prompt recipes by category](#prompt-recipes-by-category)
 - [Official prompting guides](#official-prompting-guides)
 - [Community MIT-licensed open collections](#community-mit-licensed-open-collections)
+- [Related open resources](#related-open-resources)
 - [MCP server](#mcp-server)
 - [Contributing](#contributing)
 - [License and copyright](#license-and-copyright)
@@ -293,6 +294,16 @@ Other open collections this list points to. A license covers the **curation / da
 | **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>137 cinematic camera moves and templates for Seedance 2.5, directed by a 3D camera written in three.js — each with a template, a striped-pill reference video (`pill.mp4`), prompts and results, plus Tein MCP and API setup</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
 MotionPrompt's 22,816-entry catalog is assembled exclusively from these 13 open-license sources, with attribution and license files kept alongside the data.
+
+---
+
+## Related open resources
+
+Free resources from the AI filmmaking community, credited to their authors. We link out only — their contents are not copied or redistributed here, and each author's own terms apply.
+
+| Resource | Credit | Link |
+|---|---|---|
+| **Debayo AI Film Skills** — 28 free AI filmmaking skills for Claude & ChatGPT: prompting, voiceover and direction (8 original + 20 curated from AI directors) | Debayo ([@debayo_xx](https://x.com/debayo_xx)) · [original post](https://x.com/debayo_xx/status/2135299326226124868) | [claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7](https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7) |
 
 ---
 

@@ -50,6 +50,7 @@
 - [카테고리별 프롬프트 레시피](#카테고리별-프롬프트-레시피)
 - [공식 프롬프트 가이드](#공식-프롬프트-가이드)
 - [커뮤니티 MIT 라이선스 오픈 컬렉션](#커뮤니티-mit-라이선스-오픈-컬렉션)
+- [관련 오픈 리소스](#관련-오픈-리소스)
 - [MCP 서버](#mcp-서버)
 - [기여하기](#기여하기)
 - [라이선스와 저작권](#라이선스와-저작권)
@@ -291,6 +292,16 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 | **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>three.js 코드로 만든 3D 카메라로 Seedance 2.5 카메라 무빙을 연출하는 137개 시네마틱 카메라 무빙·템플릿 — 템플릿마다 줄무늬 필(pill) 3D 참조 영상(`pill.mp4`), 프롬프트, 결과물을 담고 Tein MCP·API 설정 포함</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
 MotionPrompt의 22,816건 카탈로그는 이 오픈 라이선스 출처 13곳만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
+
+---
+
+## 관련 오픈 리소스
+
+AI 영상 제작 커뮤니티의 무료 리소스를 원작자 표기와 함께 소개합니다. 이 저장소는 링크만 걸며 내용은 복사·재배포하지 않으며, 이용 조건은 각 원작자의 것을 따릅니다.
+
+| 리소스 | 출처 | 링크 |
+|---|---|---|
+| **Debayo AI Film Skills** — Claude·ChatGPT용 무료 AI 영상 제작 스킬 28종: 프롬프팅·보이스오버·연출(독자 제작 8종 + AI 감독 스킬 20종 큐레이션) | Debayo ([@debayo_xx](https://x.com/debayo_xx)) · [원글](https://x.com/debayo_xx/status/2135299326226124868) | [claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7](https://claude.ai/artifact/9bCCBMHrpoZHvwuzfrmPB7) |
 
 ---
 
