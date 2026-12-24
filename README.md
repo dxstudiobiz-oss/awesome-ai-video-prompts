@@ -341,7 +341,7 @@ On the listing you can:
 - browse the server's tools and check its quality score
 - test the server online with [Glama MCP Inspector](https://glama.ai/mcp/inspector) — no install needed
 
-Also listed on Serverdex: **[motionprompt-mcp → serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp](https://serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp?utm_source=readme)** — ranked **#6 of 4,109 in AI & Agents** and **active in the Official MCP Registry** (`io.github.dxstudiobiz-oss/motionprompt-mcp`, v1.0.0).
+Also listed on Serverdex: **[motionprompt-mcp → serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp](https://serverdex.io/server/io-github-dxstudiobiz-oss-motionprompt-mcp?utm_source=readme)** — ranked **#6 of 4,109 in AI & Agents** and **active in the Official MCP Registry** (`io.github.dxstudiobiz-oss/motionprompt-mcp`, v1.1.0).
 
 A `Dockerfile` is included at the repository root for container builds (`docker build -t motionprompt-mcp .`).
 

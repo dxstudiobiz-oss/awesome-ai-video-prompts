@@ -22,8 +22,8 @@ import { createInterface } from 'node:readline';
 import { gunzipSync } from 'node:zlib';
 
 const BASE_URL = (process.env.MOTIONPROMPT_BASE_URL || 'https://dxstudio.dev/prompts').replace(/\/+$/, '');
-const USER_AGENT = 'MotionPrompt-MCP/1.0 (+https://dxstudio.dev/prompts/)';
-const SERVER_INFO = { name: 'motionprompt-mcp', version: '1.0.0' };
+const USER_AGENT = 'MotionPrompt-MCP/1.1 (+https://dxstudio.dev/prompts/)';
+const SERVER_INFO = { name: 'motionprompt-mcp', version: '1.1.0' };
 const CATALOG_TTL_MS = 10 * 60 * 1000;
 
 // Short, one-line pointers appended to every tool result (structured, so clients keep them out of the text).
