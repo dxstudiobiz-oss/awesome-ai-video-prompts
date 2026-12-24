@@ -22,7 +22,8 @@ Every tool result also carries a short `links` object at the end — `gallery` (
 **Filter hints** — `model` accepts substrings (`"Seedance 2.0"`, `"Kling"`, `"Veo 3.1"`, `"Muse Video"`).
 `category` accepts keys or labels (`cinematic`, `animation`, `fantasy`, `action`, `ads`, `comedy`, `animals`,
 `sports`, `cooking`, `asmr`, `horror`, `portrait`, `dance`, `vlog`, `effects` = Transitions, `movie_trailer`,
-`music`, `news`, `documentary`, `retro`, `gameplays`, `physical_experiment`, `chemical_reaction`, `education`).
+`music`, `news`, `documentary`, `retro`, `gameplays`, `physical_experiment`, `chemical_reaction`, `education`,
+`musical_instrument_tutorial` = Music tutorials, `other`).
 `ratio` is an exact aspect ratio (`16:9`, `9:16`, `1:1`, `4:3`, `21:9`). `mode` is `text-to-video` or `image-to-video`.
 
 ## Setup
