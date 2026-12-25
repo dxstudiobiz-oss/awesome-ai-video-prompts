@@ -1,0 +1,1123 @@
+{
+  "builtAt": "2026-12-26",
+  "repository": "dxstudiobiz-oss/awesome-ai-video-prompts",
+  "catalogSnapshot": {
+    "version": "20261224a",
+    "count": 22816,
+    "checked": "2026-12-24 KST"
+  },
+  "funnel": {
+    "sourceTotal": 337,
+    "sourceTotalByRepo": {
+      "apimodels/muse-video-prompts": 205,
+      "museaigen/awesome-muse-prompts": 132
+    },
+    "excludedSfwSuggestive": 16,
+    "excludedCrossSourceDuplicates": 17,
+    "dedupedAgainstCatalog": 227,
+    "alreadyInCatalog": 210,
+    "absorbed": 94,
+    "absorbedByRepo": {
+      "apimodels/muse-video-prompts": 89,
+      "museaigen/awesome-muse-prompts": 5
+    }
+  },
+  "sources": [
+    {
+      "repo": "apimodels/muse-video-prompts",
+      "url": "https://github.com/apimodels/muse-video-prompts",
+      "stars": 1230,
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "commit": "50529619391dc575fecd7ea5e4263ee179c703dc",
+      "commitDate": "2026-12-13",
+      "sourcePrompts": 205,
+      "absorbed": 89,
+      "file": "muse/apimodels-muse-video-prompts.json"
+    },
+    {
+      "repo": "museaigen/awesome-muse-prompts",
+      "url": "https://github.com/museaigen/awesome-muse-prompts",
+      "stars": 1717,
+      "license": "MIT",
+      "licenseUrl": "https://opensource.org/licenses/MIT",
+      "commit": "cbd4c448810a842ac4a53b82ef4d82ea5e1816de",
+      "commitDate": "2026-12-22",
+      "sourcePrompts": 132,
+      "absorbed": 5,
+      "file": "muse/awesome-muse-prompts.json"
+    }
+  ],
+  "filters": {
+    "sfw": "Removed swimsuit, lingerie/underwear, nudity, bath/shower, bedroom-intimacy and seductive entries. No paid promotion, affiliate/referral links, API keys or leaked prompts were found in either source.",
+    "dedupe": "Removed (a) museaigen copies of apimodels prompts (same original X post or same prompt text), then (b) prompts already in the MotionPrompt catalog snapshot 20261224a (apimodels: muse-apimodels-mvNNN ids or same original post; museaigen: same original post or same title).",
+    "crossSourceRule": "When both repos carry the same prompt, the apimodels/muse-video-prompts copy (creator handle + original post link on every entry) is the one kept in the absorbed set."
+  },
+  "excluded": {
+    "sfwSuggestive": [
+      {
+        "id": "MV015",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Industrial building, black bodysuit, 8 shots",
+        "reason": "Tight black bodysuit with semi-sheer thigh-high stockings, low-angle framing (revealing)"
+      },
+      {
+        "id": "MV025",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Western cowgirl at a dusk campsite",
+        "reason": "Denim tube top + micro miniskirt, low-angle framing (revealing)"
+      },
+      {
+        "id": "MV032",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Waiting for you at the door",
+        "reason": "Seductive \"waiting at the door\" POV — shirt slipping off the shoulder, teasing (suggestive)"
+      },
+      {
+        "id": "MV036",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Your shirt (episode 5)",
+        "reason": "Post-shower oversized shirt POV with \"tonight you are not sleeping on the sofa\" (suggestive)"
+      },
+      {
+        "id": "MV057",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Wedding night",
+        "reason": "Wedding-night qipao with slit, \"sexy\" alluring posing (suggestive)"
+      },
+      {
+        "id": "MV066",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Teasing in the bedroom in the morning",
+        "reason": "Morning bedroom teasing with explicit innuendo (adult)"
+      },
+      {
+        "id": "MV072",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Wet hair at the bathroom door",
+        "reason": "Wet hair at the bathroom door, slip dress, after-shower framing (suggestive)"
+      },
+      {
+        "id": "MV073",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Wet hair, pink slip dress, warm version",
+        "reason": "Wet hair at the bathroom door, slip dress, after-shower framing (suggestive)"
+      },
+      {
+        "id": "MV077",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Wet hair, pink slip dress, rewritten",
+        "reason": "Wet hair at the bathroom door, slip dress, after-shower framing (suggestive)"
+      },
+      {
+        "id": "MV082",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "Pushing the door open, chestnut updo",
+        "reason": "Backless halter top, bare back and shoulders, close POV (revealing)"
+      },
+      {
+        "id": "MV092",
+        "repo": "apimodels/muse-video-prompts",
+        "title": "White-wall selfie, close to the lens on the beat",
+        "reason": "Deep U-neck top with chest/cleavage framing and alluring selfie angles (suggestive)"
+      },
+      {
+        "id": "overhead-leather-sofa-tattooed-woman-portrait",
+        "repo": "museaigen/awesome-muse-prompts",
+        "title": "Overhead Portrait of Tattooed Woman on Leather Sofa",
+        "reason": "Black bra and lace panties (lingerie)"
+      },
+      {
+        "id": "maid-twintail-bathtub-wink-video",
+        "repo": "museaigen/awesome-muse-prompts",
+        "title": "Maid Twintail Bathtub Wink Video",
+        "reason": "Bathtub, maid dress and thigh-high stockings (suggestive)"
+      },
+      {
+        "id": "evening-bedroom-japanese-ccd-retro-portrait",
+        "repo": "museaigen/awesome-muse-prompts",
+        "title": "Evening Bedroom Japanese CCD Retro Portrait",
+        "reason": "One-piece swimsuit (swimsuit)"
+      },
+      {
+        "id": "candlelit-hotel-bed-lazy-gaze",
+        "repo": "museaigen/awesome-muse-prompts",
+        "title": "Lazy Candlelit Gaze on Hotel Bed",
+        "reason": "Hotel bed, strapless satin dress, half-prone posing (suggestive)"
+      },
+      {
+        "id": "shy-rhythm",
+        "repo": "museaigen/awesome-muse-prompts",
+        "title": "Shy Rhythm",
+        "reason": "Deep U-neck top with chest framing and \"shyness and allure\" selfie beats (suggestive)"
+      }
+    ],
+    "crossSourceDuplicates": [
+      {
+        "dropped": "red-lit-kitchen-makeover-transition",
+        "droppedTitle": "Red-Lit Kitchen Makeover Transition",
+        "duplicateOf": "MV127",
+        "duplicateOfTitle": "Phone makeover transition with a hidden cut",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "subway-car-realistic-storyboard-short",
+        "droppedTitle": "Realistic Subway Car Storyboard Short",
+        "duplicateOf": "MV012",
+        "duplicateOfTitle": "Subway carriage",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "warm-sun-heart-toast-beat-sync",
+        "droppedTitle": "Warm Sun Heart Toast Beat Sync",
+        "duplicateOf": "MV001",
+        "duplicateOfTitle": "Afternoon at home: floor mirror and black cat",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "tibetan-old-town-stone-path-black-yak",
+        "droppedTitle": "Tibetan Old Town Stone Path and Black Yak",
+        "duplicateOf": "MV170",
+        "duplicateOfTitle": "Herder driving sheep on the northwest plateau",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "girl-herding-buffalo-in-rain",
+        "droppedTitle": "Girl Herding Buffalo in the Rain",
+        "duplicateOf": "MV166",
+        "duplicateOfTitle": "Fields in the drizzle, southern countryside",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "overpass-whip-pan-transition-street-style",
+        "droppedTitle": "Whip-Pan Transition Street Style Under the Overpass",
+        "duplicateOf": "MV002",
+        "duplicateOfTitle": "Golden hour under an overpass",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "ferry-cabin-plaid-scarf-close-up-gaze",
+        "droppedTitle": "Ferry Cabin Plaid Scarf Over-Shoulder Gaze",
+        "duplicateOf": "MV120",
+        "duplicateOfTitle": "Beige trench coat on a ferry",
+        "matchedBy": "promptText"
+      },
+      {
+        "dropped": "night-sidewalk-playful-hand-gesture-routine",
+        "droppedTitle": "Night Sidewalk Playful Hand Gesture Routine",
+        "duplicateOf": "MV123",
+        "duplicateOfTitle": "Hand-gesture portrait on a night street",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "night-road-handheld-cardigan-portrait",
+        "droppedTitle": "Night Street Handheld Cardigan Portrait",
+        "duplicateOf": "MV124",
+        "duplicateOfTitle": "Night-street portrait, close candid",
+        "matchedBy": "promptText"
+      },
+      {
+        "dropped": "auto-show-flash-close-up-fashion-portrait",
+        "droppedTitle": "Fashion Event Flash Extreme Close-Up",
+        "duplicateOf": "MV113",
+        "duplicateOfTitle": "Fashion portrait at a car show",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "windy-rooftop-sunset-promise-pov",
+        "droppedTitle": "Windy Rooftop Sunset Promise POV",
+        "duplicateOf": "MV052",
+        "duplicateOfTitle": "Evening wind on the rooftop",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "rooftop-sunset-back-hug-pov",
+        "droppedTitle": "Rooftop Sunset Back Hug Boyfriend POV",
+        "duplicateOf": "MV049",
+        "duplicateOfTitle": "Rooftop sunset",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "living-room-doodle-pouty-cheeks-pov",
+        "droppedTitle": "Living Room Doodle Pouty Cheeks POV",
+        "duplicateOf": "MV056",
+        "duplicateOfTitle": "Art portrait",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "beach-sunset-white-dress-lookback-pov",
+        "droppedTitle": "Beach Sunset White Dress Lookback POV",
+        "duplicateOf": "MV055",
+        "duplicateOfTitle": "Looking back at the beach",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "late-night-rock-paper-scissors-pov",
+        "droppedTitle": "Late Night Rock Paper Scissors POV",
+        "duplicateOf": "MV034",
+        "duplicateOfTitle": "Best of three after a late snack",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "new-dress-playful-wink-chase-pov",
+        "droppedTitle": "New Dress Playful Wink Chase POV",
+        "duplicateOf": "MV054",
+        "duplicateOfTitle": "One look",
+        "matchedBy": "sourceUrl"
+      },
+      {
+        "dropped": "riverside-evening-breeze-pov-lean",
+        "droppedTitle": "Riverside Breeze Boyfriend POV Shoulder Lean",
+        "duplicateOf": "MV045",
+        "duplicateOfTitle": "Evening breeze by the river (episode 94)",
+        "matchedBy": "sourceUrl"
+      }
+    ],
+    "alreadyInCatalog": {
+      "apimodels/muse-video-prompts": [
+        {
+          "id": "MV001",
+          "catalogId": "muse-e7e4891011b5dc"
+        },
+        {
+          "id": "MV002",
+          "catalogId": "muse-e9cef4cd10b7d4"
+        },
+        {
+          "id": "MV003",
+          "catalogId": "muse-apimodels-mv003"
+        },
+        {
+          "id": "MV004",
+          "catalogId": "muse-apimodels-mv004"
+        },
+        {
+          "id": "MV005",
+          "catalogId": "muse-apimodels-mv005"
+        },
+        {
+          "id": "MV006",
+          "catalogId": "muse-apimodels-mv006"
+        },
+        {
+          "id": "MV007",
+          "catalogId": "muse-apimodels-mv007"
+        },
+        {
+          "id": "MV008",
+          "catalogId": "muse-apimodels-mv008"
+        },
+        {
+          "id": "MV010",
+          "catalogId": "muse-apimodels-mv010"
+        },
+        {
+          "id": "MV012",
+          "catalogId": "muse-b47b828924c0ad"
+        },
+        {
+          "id": "MV014",
+          "catalogId": "muse-apimodels-mv014"
+        },
+        {
+          "id": "MV017",
+          "catalogId": "muse-apimodels-mv017"
+        },
+        {
+          "id": "MV018",
+          "catalogId": "muse-apimodels-mv018"
+        },
+        {
+          "id": "MV019",
+          "catalogId": "muse-apimodels-mv019"
+        },
+        {
+          "id": "MV020",
+          "catalogId": "muse-apimodels-mv020"
+        },
+        {
+          "id": "MV022",
+          "catalogId": "muse-apimodels-mv022"
+        },
+        {
+          "id": "MV023",
+          "catalogId": "muse-apimodels-mv023"
+        },
+        {
+          "id": "MV024",
+          "catalogId": "muse-apimodels-mv024"
+        },
+        {
+          "id": "MV028",
+          "catalogId": "muse-apimodels-mv028"
+        },
+        {
+          "id": "MV029",
+          "catalogId": "muse-apimodels-mv029"
+        },
+        {
+          "id": "MV030",
+          "catalogId": "muse-apimodels-mv030"
+        },
+        {
+          "id": "MV031",
+          "catalogId": "muse-apimodels-mv031"
+        },
+        {
+          "id": "MV033",
+          "catalogId": "muse-apimodels-mv033"
+        },
+        {
+          "id": "MV034",
+          "catalogId": "muse-3a2e24f87efd24"
+        },
+        {
+          "id": "MV038",
+          "catalogId": "muse-apimodels-mv038"
+        },
+        {
+          "id": "MV039",
+          "catalogId": "muse-apimodels-mv039"
+        },
+        {
+          "id": "MV040",
+          "catalogId": "muse-apimodels-mv040"
+        },
+        {
+          "id": "MV041",
+          "catalogId": "muse-apimodels-mv041"
+        },
+        {
+          "id": "MV042",
+          "catalogId": "muse-apimodels-mv042"
+        },
+        {
+          "id": "MV043",
+          "catalogId": "muse-apimodels-mv043"
+        },
+        {
+          "id": "MV044",
+          "catalogId": "muse-apimodels-mv044"
+        },
+        {
+          "id": "MV045",
+          "catalogId": "muse-d1184b1f613753"
+        },
+        {
+          "id": "MV046",
+          "catalogId": "muse-apimodels-mv046"
+        },
+        {
+          "id": "MV047",
+          "catalogId": "muse-apimodels-mv047"
+        },
+        {
+          "id": "MV048",
+          "catalogId": "muse-apimodels-mv048"
+        },
+        {
+          "id": "MV049",
+          "catalogId": "muse-ae6fc30f26b7dc"
+        },
+        {
+          "id": "MV050",
+          "catalogId": "muse-apimodels-mv050"
+        },
+        {
+          "id": "MV051",
+          "catalogId": "muse-apimodels-mv051"
+        },
+        {
+          "id": "MV052",
+          "catalogId": "muse-5b9aa8d1e909e9"
+        },
+        {
+          "id": "MV053",
+          "catalogId": "muse-apimodels-mv053"
+        },
+        {
+          "id": "MV054",
+          "catalogId": "muse-6065db3daff692"
+        },
+        {
+          "id": "MV055",
+          "catalogId": "muse-b6e42a3a36ca5d"
+        },
+        {
+          "id": "MV056",
+          "catalogId": "muse-01101607660782"
+        },
+        {
+          "id": "MV058",
+          "catalogId": "muse-apimodels-mv058"
+        },
+        {
+          "id": "MV070",
+          "catalogId": "muse-apimodels-mv070"
+        },
+        {
+          "id": "MV075",
+          "catalogId": "muse-apimodels-mv075"
+        },
+        {
+          "id": "MV081",
+          "catalogId": "muse-apimodels-mv081"
+        },
+        {
+          "id": "MV083",
+          "catalogId": "muse-apimodels-mv083"
+        },
+        {
+          "id": "MV086",
+          "catalogId": "muse-apimodels-mv086"
+        },
+        {
+          "id": "MV091",
+          "catalogId": "muse-apimodels-mv091"
+        },
+        {
+          "id": "MV093",
+          "catalogId": "muse-apimodels-mv093"
+        },
+        {
+          "id": "MV099",
+          "catalogId": "muse-apimodels-mv099"
+        },
+        {
+          "id": "MV100",
+          "catalogId": "muse-apimodels-mv100"
+        },
+        {
+          "id": "MV101",
+          "catalogId": "muse-apimodels-mv101"
+        },
+        {
+          "id": "MV103",
+          "catalogId": "muse-apimodels-mv103"
+        },
+        {
+          "id": "MV113",
+          "catalogId": "muse-765c70ebb39434"
+        },
+        {
+          "id": "MV115",
+          "catalogId": "muse-apimodels-mv115"
+        },
+        {
+          "id": "MV123",
+          "catalogId": "muse-417afdfdf5f85a"
+        },
+        {
+          "id": "MV124",
+          "catalogId": "muse-apimodels-mv124"
+        },
+        {
+          "id": "MV125",
+          "catalogId": "muse-apimodels-mv125"
+        },
+        {
+          "id": "MV127",
+          "catalogId": "muse-ce74f5fa2182ac"
+        },
+        {
+          "id": "MV128",
+          "catalogId": "muse-apimodels-mv128"
+        },
+        {
+          "id": "MV129",
+          "catalogId": "muse-apimodels-mv129"
+        },
+        {
+          "id": "MV130",
+          "catalogId": "muse-apimodels-mv130"
+        },
+        {
+          "id": "MV131",
+          "catalogId": "muse-apimodels-mv131"
+        },
+        {
+          "id": "MV132",
+          "catalogId": "muse-apimodels-mv132"
+        },
+        {
+          "id": "MV134",
+          "catalogId": "muse-apimodels-mv134"
+        },
+        {
+          "id": "MV135",
+          "catalogId": "muse-apimodels-mv135"
+        },
+        {
+          "id": "MV138",
+          "catalogId": "muse-apimodels-mv138"
+        },
+        {
+          "id": "MV139",
+          "catalogId": "muse-apimodels-mv139"
+        },
+        {
+          "id": "MV140",
+          "catalogId": "muse-apimodels-mv140"
+        },
+        {
+          "id": "MV141",
+          "catalogId": "muse-apimodels-mv141"
+        },
+        {
+          "id": "MV142",
+          "catalogId": "muse-apimodels-mv142"
+        },
+        {
+          "id": "MV143",
+          "catalogId": "muse-apimodels-mv143"
+        },
+        {
+          "id": "MV144",
+          "catalogId": "muse-apimodels-mv144"
+        },
+        {
+          "id": "MV145",
+          "catalogId": "muse-apimodels-mv145"
+        },
+        {
+          "id": "MV146",
+          "catalogId": "muse-apimodels-mv146"
+        },
+        {
+          "id": "MV149",
+          "catalogId": "muse-apimodels-mv149"
+        },
+        {
+          "id": "MV152",
+          "catalogId": "muse-apimodels-mv152"
+        },
+        {
+          "id": "MV154",
+          "catalogId": "muse-apimodels-mv154"
+        },
+        {
+          "id": "MV157",
+          "catalogId": "muse-apimodels-mv157"
+        },
+        {
+          "id": "MV159",
+          "catalogId": "muse-apimodels-mv159"
+        },
+        {
+          "id": "MV166",
+          "catalogId": "muse-d052132a91c1d4"
+        },
+        {
+          "id": "MV167",
+          "catalogId": "muse-apimodels-mv167"
+        },
+        {
+          "id": "MV169",
+          "catalogId": "muse-6e5472b31f8b0c"
+        },
+        {
+          "id": "MV170",
+          "catalogId": "muse-6e5472b31f8b0c"
+        },
+        {
+          "id": "MV172",
+          "catalogId": "muse-apimodels-mv172"
+        },
+        {
+          "id": "MV175",
+          "catalogId": "muse-apimodels-mv175"
+        },
+        {
+          "id": "MV176",
+          "catalogId": "muse-apimodels-mv176"
+        },
+        {
+          "id": "MV180",
+          "catalogId": "muse-apimodels-mv180"
+        },
+        {
+          "id": "MV182",
+          "catalogId": "muse-apimodels-mv182"
+        },
+        {
+          "id": "MV188",
+          "catalogId": "muse-apimodels-mv188"
+        },
+        {
+          "id": "MV190",
+          "catalogId": "muse-apimodels-mv190"
+        },
+        {
+          "id": "MV193",
+          "catalogId": "muse-apimodels-mv193"
+        },
+        {
+          "id": "MV194",
+          "catalogId": "muse-apimodels-mv194"
+        },
+        {
+          "id": "MV195",
+          "catalogId": "muse-apimodels-mv195"
+        },
+        {
+          "id": "MV197",
+          "catalogId": "muse-apimodels-mv197"
+        },
+        {
+          "id": "MV198",
+          "catalogId": "muse-apimodels-mv198"
+        },
+        {
+          "id": "MV199",
+          "catalogId": "muse-apimodels-mv199"
+        },
+        {
+          "id": "MV200",
+          "catalogId": "muse-apimodels-mv200"
+        },
+        {
+          "id": "MV201",
+          "catalogId": "muse-apimodels-mv201"
+        },
+        {
+          "id": "MV202",
+          "catalogId": "muse-apimodels-mv202"
+        },
+        {
+          "id": "MV203",
+          "catalogId": "muse-apimodels-mv203"
+        },
+        {
+          "id": "MV204",
+          "catalogId": "muse-apimodels-mv204"
+        },
+        {
+          "id": "MV205",
+          "catalogId": "muse-apimodels-mv205"
+        }
+      ],
+      "museaigen/awesome-muse-prompts": [
+        {
+          "id": "pajamas-to-black-dress-hard-cut-outfit-change",
+          "catalogId": "muse-0d3b613709ec5b"
+        },
+        {
+          "id": "cozy-sofa-lazy-selfie-closeup",
+          "catalogId": "muse-a10285efa123f8"
+        },
+        {
+          "id": "china-in-a-drop-of-ink",
+          "catalogId": "muse-1fcfd310c40a1f"
+        },
+        {
+          "id": "luxury-closet-mirror-selfie",
+          "catalogId": "muse-2724e6da1e1055"
+        },
+        {
+          "id": "rooftop-acappella-snap-to-sunrise",
+          "catalogId": "muse-9c0940f5115fb8"
+        },
+        {
+          "id": "christmas-car-toe-tap-fashion-video",
+          "catalogId": "muse-9d50cd726df316"
+        },
+        {
+          "id": "chaka-salt-lake-fpv-red-train-chase",
+          "catalogId": "muse-b946436e209933"
+        },
+        {
+          "id": "winter-fitting-room-mirror-selfie",
+          "catalogId": "muse-cf7d939f0d02fa"
+        },
+        {
+          "id": "dim-room-handheld-selfie-timeline",
+          "catalogId": "muse-675e8cb7dc3a00"
+        },
+        {
+          "id": "japanese-short-hair-window-selfie-vlog",
+          "catalogId": "muse-c2b65c56272b3c"
+        },
+        {
+          "id": "carpet-selfie-peace-gesture-closeup",
+          "catalogId": "muse-c00b055a42aca7"
+        },
+        {
+          "id": "overhead-chin-rest-selfie-micro-expression-closeup",
+          "catalogId": "muse-befe996d5114ee"
+        },
+        {
+          "id": "cafe-selfie-iced-latte",
+          "catalogId": "muse-b5eefa9dea8ca9"
+        },
+        {
+          "id": "snowfield-white-hat-rack-focus-turn",
+          "catalogId": "muse-063a0cda782871"
+        },
+        {
+          "id": "kamakura-seaside-tram-station-girl-glances-back",
+          "catalogId": "muse-5b80634f804f62"
+        },
+        {
+          "id": "swiss-snowy-night-drive-pov",
+          "catalogId": "muse-c7223679f2b2fa"
+        },
+        {
+          "id": "heiress-white-gown-try-on",
+          "catalogId": "muse-b6b8982a487f6c"
+        },
+        {
+          "id": "rug-side-lying-peace-sign-selfie-closeup",
+          "catalogId": "muse-f5f219922f88ad"
+        },
+        {
+          "id": "side-lying-carpet-peace-sign-selfie-video",
+          "catalogId": "muse-781c870f329edc"
+        },
+        {
+          "id": "cyber-girlfriend-night-walk-pov",
+          "catalogId": "muse-99cbae7cf97b92"
+        },
+        {
+          "id": "snowy-mountain-pine-breezy-handheld-portrait",
+          "catalogId": "muse-c258af115ac0e5"
+        },
+        {
+          "id": "late-night-bedtime-selfie",
+          "catalogId": "muse-1a8631098e446c"
+        },
+        {
+          "id": "seoul-first-snow-night-selfie-vlog",
+          "catalogId": "muse-72e5ffd31d17aa"
+        },
+        {
+          "id": "late-night-convenience-store-selfie-vlog",
+          "catalogId": "muse-ab9e0f85238539"
+        },
+        {
+          "id": "seoul-restaurant-candlelight-selfie-vlog",
+          "catalogId": "muse-dddd055257bea3"
+        },
+        {
+          "id": "mall-bestie-mirror-selfie-vlog",
+          "catalogId": "muse-9e7bd8d83ee88a"
+        },
+        {
+          "id": "cold-vibe-midnight-selfie-vlog",
+          "catalogId": "muse-22ea54443ef083"
+        },
+        {
+          "id": "beach-selfie-vlog-reveal",
+          "catalogId": "muse-ba480ec332fd89"
+        },
+        {
+          "id": "windblown-lolita-closeup-fairground-streetlamp",
+          "catalogId": "muse-8f48bbb8875bd7"
+        },
+        {
+          "id": "neon-street-tweed-selfie-video",
+          "catalogId": "muse-776533aa8937bc"
+        },
+        {
+          "id": "cool-toned-dreamcore-girl-portrait",
+          "catalogId": "muse-2ec8c517e3c7de"
+        },
+        {
+          "id": "underground-garage-preppy-hiphop-dance",
+          "catalogId": "muse-e00a1d81d483c3"
+        },
+        {
+          "id": "midnight-apartment-cold-selfie-vlog",
+          "catalogId": "muse-56a4495bf2cd57"
+        },
+        {
+          "id": "golden-hour-hillside-walking-selfie-vlog",
+          "catalogId": "muse-294df020750ac3"
+        },
+        {
+          "id": "cinematic-single-tear-snow-closeup",
+          "catalogId": "muse-1819c99a6ef412"
+        },
+        {
+          "id": "nine-tailed-white-fox-red-clad-swordswoman",
+          "catalogId": "muse-4a0d62905057b4"
+        },
+        {
+          "id": "blonde-updo-sequin-dress-kpop-dance",
+          "catalogId": "muse-52648a1852bdc9"
+        },
+        {
+          "id": "blue-hour-snow-mountain-cinematic-portrait",
+          "catalogId": "muse-307eda8cc06ed2"
+        },
+        {
+          "id": "ferris-wheel-couple-selfie",
+          "catalogId": "muse-6ab01391fa0931"
+        },
+        {
+          "id": "vietnamese-drum-beat-upper-body-dance",
+          "catalogId": "muse-007bef4bc9018c"
+        },
+        {
+          "id": "mori-retro-ccd-girl-portrait",
+          "catalogId": "muse-73542e35e29628"
+        },
+        {
+          "id": "sanya-beach-white-dress-youth-film",
+          "catalogId": "muse-0591e4b4385fb0"
+        },
+        {
+          "id": "seaside-denim-girl-handheld-selfie-one-take",
+          "catalogId": "muse-a81ec2516060eb"
+        },
+        {
+          "id": "warm-smile-by-breezy-white-curtains",
+          "catalogId": "muse-516e13178b77d0"
+        },
+        {
+          "id": "black-top-girl-window-phone-selfie-one-take",
+          "catalogId": "muse-4e662aaf8b0652"
+        },
+        {
+          "id": "golden-hour-car-selfie-portrait",
+          "catalogId": "muse-15056525f3633a"
+        },
+        {
+          "id": "hair-flip-outfit-change-seaside-red-dress",
+          "catalogId": "muse-4e10175e5ede3d"
+        },
+        {
+          "id": "night-street-selfie-handheld-move",
+          "catalogId": "muse-e7db7617b41003"
+        },
+        {
+          "id": "african-elder-documentary-portrait",
+          "catalogId": "muse-dac51884bad572"
+        },
+        {
+          "id": "late-autumn-ginkgo-avenue-cycling",
+          "catalogId": "muse-859d871d749095"
+        },
+        {
+          "id": "boyfriend-pov-amusement-park-campus-date",
+          "catalogId": "muse-9ccaf1b25f0244"
+        },
+        {
+          "id": "southern-old-fishing-harbor-summer-stroll",
+          "catalogId": "muse-2d95adb8fbbf20"
+        },
+        {
+          "id": "gallery-milk-tea-face-lock-selfie",
+          "catalogId": "muse-a6907ec24bf212"
+        },
+        {
+          "id": "mall-pizza-girlfriend-vertical-pov",
+          "catalogId": "muse-4e6037eaa25186"
+        },
+        {
+          "id": "forest-breeze-two-glances",
+          "catalogId": "muse-78d01a0eaad4d4"
+        },
+        {
+          "id": "handheld-forest-selfie-waist-orbit",
+          "catalogId": "muse-aa86863da3f3c6"
+        },
+        {
+          "id": "handheld-selfie-beige-trench-dress-waist-transition",
+          "catalogId": "muse-a95b0fee9eb1b3"
+        },
+        {
+          "id": "white-wall-selfie-extreme-close-up",
+          "catalogId": "muse-46ccca35e6042b"
+        },
+        {
+          "id": "warm-light-kneeling-selfie-video",
+          "catalogId": "muse-e7297719c261ed"
+        },
+        {
+          "id": "glasses-girl-head-tilt-wink",
+          "catalogId": "muse-16ef46f33d9d4c"
+        },
+        {
+          "id": "night-car-selfie-closeup-expressions",
+          "catalogId": "muse-adb80f96ef88b9"
+        },
+        {
+          "id": "snowfield-white-beret-slow-glance-back",
+          "catalogId": "muse-6ff30dacdf0295"
+        },
+        {
+          "id": "white-sweater-twin-tails-wardrobe-hand-dance",
+          "catalogId": "muse-a0f9f645b537e6"
+        },
+        {
+          "id": "snow-town-hat-woman-gentle-eyes-closed",
+          "catalogId": "muse-4263fb85e1db6a"
+        },
+        {
+          "id": "night-street-phone-face-reveal-video",
+          "catalogId": "muse-99c96b4fb0b945"
+        },
+        {
+          "id": "window-light-extreme-closeup-gaze-and-blinks",
+          "catalogId": "muse-35ba2b1cc65797"
+        },
+        {
+          "id": "car-backseat-selfie-lean-in-shy-laugh",
+          "catalogId": "muse-1ac7e8677fcb1b"
+        },
+        {
+          "id": "twilight-rack-focus-scarf-portrait-turn-away",
+          "catalogId": "muse-59785299ce7ba7"
+        },
+        {
+          "id": "windswept-beach-white-scarf-hair-tuck",
+          "catalogId": "muse-1c52c91d040bcd"
+        },
+        {
+          "id": "hong-kong-night-market-step-printed-escape",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "close-up-elongated-face-deadpan-stare",
+          "catalogId": "muse-01e5b118caf647"
+        },
+        {
+          "id": "macro-beauty-eye-to-red-lips",
+          "catalogId": "muse-31aa500fb68cb4"
+        },
+        {
+          "id": "sea-cliff-sunset-white-hat-hair-tuck",
+          "catalogId": "muse-e32e90d653ea06"
+        },
+        {
+          "id": "night-terrace-knit-sweater-playful-selfie",
+          "catalogId": "muse-a6f29bda252cec"
+        },
+        {
+          "id": "blue-hour-white-suit-snowboarder-carve-jump",
+          "catalogId": "muse-58d675725bbb78"
+        },
+        {
+          "id": "retro-ferry-porthole-pink-hair-breeze-cinematic",
+          "catalogId": "muse-a43b4a82235a76"
+        },
+        {
+          "id": "night-snow-street-blonde-hair-toss-follow-cam",
+          "catalogId": "muse-d9f5d4adcd7d81"
+        },
+        {
+          "id": "hotel-room-leaf-green-top-hand-gesture-selfie",
+          "catalogId": "muse-bf61fb38077d82"
+        },
+        {
+          "id": "city-park-stroll-front-camera-selfie",
+          "catalogId": "muse-e4fedb25df5de0"
+        },
+        {
+          "id": "playful-girlfriend-handheld-pov",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1994-summer-night-crt-tv-electric-fan",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1996-dusk-corner-grocery-store",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1990s-winter-night-coal-stove-tangerines",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1995-courtyard-well-chilled-watermelon",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1999-summer-blackout-candlelight-homework",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1994-tuning-black-and-white-tv-antenna",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1995-father-bicycle-backseat-dusk",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1997-classroom-coal-stove-recess",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "2001-town-cassette-record-shop",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "2004-night-study-shared-mp3-earbuds",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "2002-retro-internet-cafe-night",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "1998-frosty-morning-walk-to-school",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "2000-boy-umbrella-snowy-schoolyard",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "2000-rural-school-snow-sweeping",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "veiled-on-the-clouds",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "vertical-poster-concept",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "old-master-portrait-look",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "renaissance-portrait",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "claymation-character",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "photo-with-my-future-self",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "phone-on-table-pov",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "boyfriend-pov",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "ferry-window-light",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "close-up-chat",
+          "catalogId": "muse-04f13166077710"
+        },
+        {
+          "id": "lipstick-e-commerce",
+          "catalogId": "muse-04f13166077710"
+        }
+      ]
+    }
+  }
+}

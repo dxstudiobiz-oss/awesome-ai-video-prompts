@@ -2,7 +2,7 @@
 
 # Awesome AI 영상 프롬프트
 
-**저작권 걱정 없는 AI 영상 프롬프트 엔지니어링 큐레이션 가이드 — 30개 모델, 치트시트 1장, 원문 무단 전재 0건.**
+**저작권 걱정 없는 AI 영상 프롬프트 엔지니어링 큐레이션 가이드 — 30개 모델, 치트시트 1장, 라이선스 검증 Muse 프롬프트 94건(출처 표기 완비).**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -29,7 +29,7 @@
 
 ## 무엇인가요?
 
-직접 고른 큐레이션 리스트이며, **프롬프트 복사본 모음이 아닙니다**. 모든 프롬프트의 권리는 원작자에게 있습니다. 이 저장소는 타인의 결과물을 전재하지 않고 공식 문서, 오픈 라이선스 컬렉션, 라이브 검색으로 연결합니다.
+직접 고른 큐레이션 리스트이며, **프롬프트 복사본 모음이 아닙니다**. 모든 프롬프트의 권리는 원작자에게 있습니다. 이 저장소는 공식 문서, 오픈 라이선스 컬렉션, 라이브 검색으로 연결하고, [muse/](muse/)에 있는 MIT / CC BY 4.0 Muse 부분집합만 원작자·원문 링크·라이선스 표기와 함께 원문 그대로 수록합니다.
 
 - **30개 모델 비교 매트릭스** — 실시간 프롬프트 건수 포함
 - **프롬프트 구조 치트시트**와 모델을 가리지 않고 통하는 8가지 원칙
@@ -37,6 +37,7 @@
 - **토픽 컬렉션** — 원클릭 필터: Fashion Close-Up, Selfie Vlog, Cinematic Story, Dance, Documentary, Transitions, Anime …
 - **공식 프롬프트 가이드 엄선** — OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, LTX, OpenMOSS, Character.AI, xAI
 - **커뮤니티 MIT / CC 라이선스 오픈 컬렉션** — 출처 표기와 링크만
+- **흡수한 Muse 프롬프트 데이터셋** — Muse 프롬프트 94건(CC BY 4.0 89 + MIT 5), 항목마다 원작자·원문 링크·라이선스 표기 — [muse/](muse/)
 - **의존성 없는 MCP 서버** — 코딩 에이전트가 도구 호출 1번으로 22,816건을 검색
 
 ### 목차
@@ -50,6 +51,7 @@
 - [카테고리별 프롬프트 레시피](#카테고리별-프롬프트-레시피)
 - [공식 프롬프트 가이드](#공식-프롬프트-가이드)
 - [커뮤니티 MIT 라이선스 오픈 컬렉션](#커뮤니티-mit-라이선스-오픈-컬렉션)
+- [흡수한 Muse 프롬프트 데이터셋](#흡수한-muse-프롬프트-데이터셋)
 - [관련 오픈 리소스](#관련-오픈-리소스)
 - [MCP 서버](#mcp-서버)
 - [기여하기](#기여하기)
@@ -264,18 +266,18 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 
 ## 커뮤니티 MIT 라이선스 오픈 컬렉션
 
-> **주목할 MIT 컬렉션 — [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · ⭐ 1,474 · **MIT License**
-> 시각적 미리보기, 출처, 구조화된 JSON 데이터셋, 온라인 생성 원클릭까지 갖춘 Muse Image & Muse Video 프롬프트 컬렉션. Muse AI Generator가 운영합니다. 이 저장소는 공식 출처로 링크만 하며 내용을 전재하지 않습니다.
+> **주목할 MIT 컬렉션 — [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · ⭐ 1,717 · **MIT License**
+> 시각적 미리보기, 출처, 구조화된 JSON 데이터셋, 온라인 생성 원클릭까지 갖춘 Muse Image & Muse Video 프롬프트 컬렉션. Muse AI Generator가 운영합니다. 공식 출처로 표기하고, 새로 더할 5건을 출처 표기와 함께 [muse/](muse/)에 흡수합니다(MIT).
 
 이 목록이 연결하는 다른 오픈 컬렉션입니다. 라이선스는 **큐레이션/데이터셋 메타데이터**에 적용되고, 각 프롬프트와 영상의 권리는 원작자에게 있습니다. 상업 이용 전에 출처의 조건을 확인하세요.
 
 | 컬렉션 | 라이선스 | 출처 | 링크 |
 |---|---|---|---|
-| **awesome-muse-prompts** | MIT | Muse AI Generator | [github.com/museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) |
+| **awesome-muse-prompts** · <sub>[muse/](muse/)에 새 프롬프트 5건 흡수(MIT, 출처 표기)</sub> | MIT | Muse AI Generator | [github.com/museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) |
 | **awesome-seedance-2-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) |
 | **awesome-grok-imagine-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-grok-imagine-prompts](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) |
 | **awesome-muse-video-2-videos** | MIT(큐레이션, 미디어 권리 유보) | mofa-si | [github.com/mofa-si/awesome-muse-video-2-videos](https://github.com/mofa-si/awesome-muse-video-2-videos) |
-| **APIModels Muse Prompts** | CC BY 4.0(큐레이션 데이터) | apimodels.app | [github.com/apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) |
+| **APIModels Muse Prompts** · <sub>[muse/](muse/)에 새 프롬프트 89건 흡수(CC BY 4.0, 출처 표기)</sub> | CC BY 4.0(큐레이션 데이터) | apimodels.app | [github.com/apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) |
 | **Microsoft AVGen-Bench** | MIT | Microsoft AVGen-Bench contributors | [huggingface.co/datasets/microsoft/AVGen-Bench](https://huggingface.co/datasets/microsoft/AVGen-Bench) |
 | **Goku OpenLab Seedance 2 prompts** | CC BY 4.0 | Goku OpenLab | [huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets](https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets) |
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
@@ -293,6 +295,19 @@ MotionPrompt 각 카테고리에서 결과가 좋은 프롬프트가 공통적�
 | **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>three.js 코드로 만든 3D 카메라로 Seedance 2.5 카메라 무빙을 연출하는 137개 시네마틱 카메라 무빙·템플릿 — 템플릿마다 줄무늬 필(pill) 3D 참조 영상(`pill.mp4`), 프롬프트, 결과물을 담고 Tein MCP·API 설정 포함</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
 MotionPrompt의 22,816건 카탈로그는 이 오픈 라이선스 출처 13곳만으로 구성되며, 출처 표기와 라이선스 파일을 데이터와 함께 보관합니다.
+
+---
+
+## 흡수한 Muse 프롬프트 데이터셋
+
+라이선스를 검증한 오픈 컬렉션 2곳의 SFW Muse 프롬프트 94건을 [muse/](muse/)에 바로 쓸 수 있는 JSON으로 보관합니다 — MotionPrompt 카탈로그 스냅샷 `20261224a`에 **아직 없는** 항목만입니다. 모든 항목에 원작자, 원문 게시물 링크, 출처 저장소, 라이선스가 붙습니다.
+
+| 데이터셋 | 라이선스 | 프롬프트 | 파일 |
+|---|---|---:|---|
+| APIModels Muse Video Prompts — 새 항목 부분집합 | CC BY 4.0 | 89 | [muse/apimodels-muse-video-prompts.json](muse/apimodels-muse-video-prompts.json) |
+| awesome-muse-prompts — 새 항목 부분집합 | MIT | 5 | [muse/awesome-muse-prompts.json](muse/awesome-muse-prompts.json) |
+
+선별: 원본 337건(205 + 132) → −16 NSFW / 수영복·노출 항목 → −17 두 저장소 간 중복 → −210 MotionPrompt 카탈로그 기존재 → **새 항목 94건**. 프롬프트 원문은 그대로 두고 부분집합 선별과 메타데이터만 정리했습니다. 필터·중복 제거 대장: [muse/manifest.json](muse/manifest.json) · 폴더 안내: [muse/README.md](muse/README.md) · 출처 표기와 라이선스 전문: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 
@@ -342,7 +357,7 @@ Pull Request와 제안을 환영합니다 — **[프롬프트 제출](https://gi
 ## 라이선스와 저작권
 
 - 이 저장소의 자체 글·표·코드는 **MIT License**로 배포합니다 — [LICENSE](LICENSE) 참고.
-- 이 저장소는 제3자의 프롬프트나 이미지를 호스팅하거나 전재하지 **않습니다**. 링크는 공식 문서와 오픈 라이선스 출처를 가리키며, 프롬프트와 미디어의 권리는 모두 원작자에게 있습니다.
+- 이 저장소는 제3자의 프롬프트나 이미지를 호스팅하거나 전재하지 **않습니다**. 단 하나의 예외는 [muse/](muse/) 아래의 CC BY 4.0·MIT Muse 프롬프트 부분집합으로, 원작자 표기와 라이선스와 함께 원문 그대로 수록합니다 — [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 참고. 그 밖의 링크는 공식 문서와 오픈 라이선스 출처를 가리키며, 프롬프트와 미디어의 권리는 모두 원작자에게 있습니다.
 - 모델 이름·로고·상표는 각 소유자에게 있습니다. 이 목록은 독립적이며 OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, Lightricks, Character.AI, xAI, MOSS와 제휴 관계가 아닙니다.
 
 ---

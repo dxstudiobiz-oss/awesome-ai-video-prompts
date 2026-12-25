@@ -2,7 +2,7 @@
 
 # Awesome AI 動画プロンプト
 
-**著作権セーフな AI 動画プロンプトエンジニアリングのキュレーションガイド — 30モデル、チートシート1枚、無断転載ゼロ。**
+**著作権セーフな AI 動画プロンプトエンジニアリングのキュレーションガイド — 30モデル、チートシート1枚、ライセンス検証済み Muse プロンプト 94 件（クレジット完全）。**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -29,7 +29,7 @@
 
 ## これは何？
 
-手仕事でキュレーションしたリストであり、**プロンプトの転載集ではありません**。プロンプトの権利はすべて原作者に帰属します。本リポジトリは他者の成果物を転載せず、公式ドキュメント・オープンライセンスのコレクション・ライブ検索へリンクします。
+手仕事でキュレーションしたリストであり、**プロンプトの転載集ではありません**。プロンプトの権利はすべて原作者に帰属します。本リポジトリは公式ドキュメント・オープンライセンスのコレクション・ライブ検索へリンクし、[muse/](muse/) にある MIT / CC BY 4.0 の Muse 部分集合だけを、原作者・元ポストへのリンク・ライセンス表示つきで原文どおり収録します。
 
 - **30モデル比較マトリクス**（ライブのプロンプト件数つき）
 - **プロンプト構造チートシート**と、モデルを問わず通用する8つの原則
@@ -37,6 +37,7 @@
 - **トピックコレクション**（ワンクリックフィルター：Fashion Close-Up、Selfie Vlog、Cinematic Story、Dance、Documentary、Transitions、Anime …）
 - **厳選した公式プロンプティングガイド** — OpenAI、Google、Kuaishou、ByteDance、Meta、MiniMax、Alibaba、Vidu、LTX、OpenMOSS、Character.AI、xAI
 - **コミュニティの MIT / CC ライセンス・オープンコレクション**（クレジットとリンクつき）
+- **取り込み済み Muse プロンプトデータセット** — Muse プロンプト 94 件（CC BY 4.0 89 + MIT 5）、各項目に原作者・元ポスト・ライセンス — [muse/](muse/)
 - **依存ゼロの MCP サーバー** — コーディングエージェントから 22,816 件のプロンプトを1回のツール呼び出しで検索
 
 ### 目次
@@ -50,6 +51,7 @@
 - [カテゴリー別プロンプトレシピ](#カテゴリー別プロンプトレシピ)
 - [公式プロンプティングガイド](#公式プロンプティングガイド)
 - [コミュニティの MIT ライセンス・オープンコレクション](#コミュニティの-mit-ライセンスオープンコレクション)
+- [取り込み済み Muse プロンプトデータセット](#取り込み済み-muse-プロンプトデータセット)
 - [関連オープンリソース](#関連オープンリソース)
 - [MCP サーバー](#mcp-サーバー)
 - [コントリビュート](#コントリビュート)
@@ -264,18 +266,18 @@ MotionPrompt の各カテゴリーで、強いプロンプトが共通してど�
 
 ## コミュニティの MIT ライセンス・オープンコレクション
 
-> **注目の MIT コレクション — [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · ⭐ 1,474 · **MIT License**
-> ビジュアルプレビュー、出典、構造化 JSON データ、オンライン生成ワンクリック付きの Muse Image & Muse Video プロンプト集。Muse AI Generator が運営。本リポジトリは公式出典としてリンクするだけで、内容は転載しません。
+> **注目の MIT コレクション — [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · ⭐ 1,717 · **MIT License**
+> ビジュアルプレビュー、出典、構造化 JSON データ、オンライン生成ワンクリック付きの Muse Image & Muse Video プロンプト集。Muse AI Generator が運営。公式出典としてクレジットし、新規の 5 件をクレジットつきで [muse/](muse/) に取り込んでいます（MIT）。
 
 本リストが参照するその他のオープンコレクション。ライセンスは**キュレーション／データセットのメタデータ**に適用され、各プロンプトと動画の権利は原作者に残ります。商用利用の前に出典の条件を確認してください。
 
 | コレクション | ライセンス | クレジット | リンク |
 |---|---|---|---|
-| **awesome-muse-prompts** | MIT | Muse AI Generator | [github.com/museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) |
+| **awesome-muse-prompts** · <sub>[muse/](muse/) に新規 5 件を取り込み（MIT、クレジットつき）</sub> | MIT | Muse AI Generator | [github.com/museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) |
 | **awesome-seedance-2-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) |
 | **awesome-grok-imagine-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-grok-imagine-prompts](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) |
 | **awesome-muse-video-2-videos** | MIT（キュレーション。メディアの権利は留保） | mofa-si | [github.com/mofa-si/awesome-muse-video-2-videos](https://github.com/mofa-si/awesome-muse-video-2-videos) |
-| **APIModels Muse Prompts** | CC BY 4.0（キュレーションデータ） | apimodels.app | [github.com/apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) |
+| **APIModels Muse Prompts** · <sub>[muse/](muse/) に新規 89 件を取り込み（CC BY 4.0、クレジットつき）</sub> | CC BY 4.0（キュレーションデータ） | apimodels.app | [github.com/apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) |
 | **Microsoft AVGen-Bench** | MIT | Microsoft AVGen-Bench contributors | [huggingface.co/datasets/microsoft/AVGen-Bench](https://huggingface.co/datasets/microsoft/AVGen-Bench) |
 | **Goku OpenLab Seedance 2 prompts** | CC BY 4.0 | Goku OpenLab | [huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets](https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets) |
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
@@ -293,6 +295,19 @@ MotionPrompt の各カテゴリーで、強いプロンプトが共通してど�
 | **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>three.js のコードで書いた 3D カメラで Seedance 2.5 のカメラワークを演出する 137 のシネマティック・カメラムーブとテンプレート — テンプレートごとにストライプのピルによる 3D 参照動画（`pill.mp4`）、プロンプト、結果を収録し、Tein MCP・API 設定付き</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
 MotionPrompt の 22,816 件のカタログは、これら13のオープンライセンス出典のみで構成され、クレジットとライセンスファイルをデータと一緒に保持しています。
+
+---
+
+## 取り込み済み Muse プロンプトデータセット
+
+ライセンスを確認したオープンコレクション 2 本の SFW な Muse プロンプト 94 件を、すぐ使える JSON として [muse/](muse/) に保管しています — MotionPrompt カタログのスナップショット `20261224a` に **まだ入っていない**項目だけです。各項目に原作者、元ポストへのリンク、出典リポジトリ、ライセンスを付記しています。
+
+| データセット | ライセンス | プロンプト | ファイル |
+|---|---|---:|---|
+| APIModels Muse Video Prompts — 新規部分集合 | CC BY 4.0 | 89 | [muse/apimodels-muse-video-prompts.json](muse/apimodels-muse-video-prompts.json) |
+| awesome-muse-prompts — 新規部分集合 | MIT | 5 | [muse/awesome-muse-prompts.json](muse/awesome-muse-prompts.json) |
+
+選抜: 原本 337 件（205 + 132）→ −16 NSFW・水着・露出系 → −17 2 リポジトリ間の重複 → −210 MotionPrompt カタログに既存 → **新規 94 件**。プロンプト原文はそのまま、部分集合の選別とメタデータのみ整備しました。フィルターと重複除去の台帳: [muse/manifest.json](muse/manifest.json) · フォルダガイド: [muse/README.md](muse/README.md) · クレジットとライセンス全文: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ---
 
@@ -342,7 +357,7 @@ Pull Request と提案を歓迎します — **[プロンプトを投稿する](
 ## ライセンスと著作権
 
 - 本リポジトリのオリジナルの文章・表・コードは **MIT License** で公開しています — [LICENSE](LICENSE) を参照。
-- 本リポジトリは第三者のプロンプトや画像をホスト・転載**しません**。リンクは公式ドキュメントとオープンライセンスの出典を指し、プロンプトとメディアの権利はすべて原作者に帰属します。
+- 本リポジトリは第三者のプロンプトや画像をホスト・転載**しません**。唯一の例外は [muse/](muse/) 配下の CC BY 4.0・MIT の Muse プロンプト部分集合で、原作者クレジットとライセンスつきで原文どおり収録しています — [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 参照。それ以外のリンクは公式ドキュメントとオープンライセンスの出典を指し、プロンプトとメディアの権利はすべて原作者に帰属します。
 - モデル名・ロゴ・商標は各所有者に帰属します。本リストは独立したもので、OpenAI、Google、Kuaishou、ByteDance、Meta、MiniMax、Alibaba、Vidu、Lightricks、Character.AI、xAI、MOSS とは提携していません。
 
 ---

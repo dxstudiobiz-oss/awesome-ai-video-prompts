@@ -2,7 +2,7 @@
 
 # Awesome AI Video Prompts
 
-**A curated, copyright-safe guide to AI video prompt engineering — 30 models, one cheat sheet, and zero copied prompts.**
+**A curated, copyright-safe guide to AI video prompt engineering — 30 models, one cheat sheet, and 94 license-verified Muse prompts with full attribution.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
@@ -31,7 +31,7 @@
 
 ## What is this?
 
-A hand-curated list — **not a prompt dump**. Every prompt stays with its original author: this repository links to official docs, open-license collections, and live search instead of reprinting other people's work.
+A hand-curated list — **not a prompt dump**. Every prompt stays with its original author: this repository links to official docs, open-license collections, and live search, and reprints only the MIT / CC BY 4.0 Muse subsets in [muse/](muse/) — every entry carrying its creator, original post link and license.
 
 - **30-model comparison matrix** with live prompt counts
 - **Prompt anatomy cheat sheet** and 8 prompting rules that hold across models
@@ -39,6 +39,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - **Topic collections** with one-click filters (Fashion close-up, Selfie vlog, Cinematic story, Dance, Documentary, Transitions, Anime …)
 - **Vetted official prompting guides** from OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, LTX, OpenMOSS, Character.AI and xAI
 - **Community MIT / CC-licensed open collections**, credited and linked
+- **Absorbed Muse prompt datasets** — 94 net-new Muse prompts (89 CC BY 4.0 + 5 MIT) with creator, original post and license on every entry — see [muse/](muse/)
 - **A zero-dependency MCP server** so your coding agent can search 22,816 prompts with one tool call
 
 ### Contents
@@ -52,6 +53,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - [Prompt recipes by category](#prompt-recipes-by-category)
 - [Official prompting guides](#official-prompting-guides)
 - [Community MIT-licensed open collections](#community-mit-licensed-open-collections)
+- [Muse prompt datasets absorbed](#muse-prompt-datasets-absorbed)
 - [Related open resources](#related-open-resources)
 - [MCP server](#mcp-server)
 - [Contributing](#contributing)
@@ -266,18 +268,18 @@ First-party guides and documentation from the labs. Always re-check the model pa
 
 ## Community MIT-licensed open collections
 
-> **Featured MIT collection — [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · ⭐ 1,474 · **MIT License**
-> Curated Muse Image & Muse Video prompts with visual previews, sources, a structured JSON dataset and one-click online generation. Maintained by Muse AI Generator. We link to it as an official source and never copy its contents.
+> **Featured MIT collection — [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)** · ⭐ 1,717 · **MIT License**
+> Curated Muse Image & Muse Video prompts with visual previews, sources, a structured JSON dataset and one-click online generation. Maintained by Muse AI Generator. We credit it as an official source and absorb its 5 net-new prompts with attribution in [muse/](muse/) (MIT).
 
 Other open collections this list points to. A license covers the **curation / dataset metadata**; each prompt and video remains with its original creator — read the source's terms before commercial use.
 
 | Collection | License | Credit | Link |
 |---|---|---|---|
-| **awesome-muse-prompts** | MIT | Muse AI Generator | [github.com/museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) |
+| **awesome-muse-prompts** · <sub>5 net-new prompts absorbed in [muse/](muse/) (MIT, attributed)</sub> | MIT | Muse AI Generator | [github.com/museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts) |
 | **awesome-seedance-2-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-seedance-2-prompts](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) |
 | **awesome-grok-imagine-prompts** | CC BY 4.0 | YouMind OpenLab | [github.com/YouMind-OpenLab/awesome-grok-imagine-prompts](https://github.com/YouMind-OpenLab/awesome-grok-imagine-prompts) |
 | **awesome-muse-video-2-videos** | MIT (curation; media rights reserved) | mofa-si | [github.com/mofa-si/awesome-muse-video-2-videos](https://github.com/mofa-si/awesome-muse-video-2-videos) |
-| **APIModels Muse Prompts** | CC BY 4.0 (curated data) | apimodels.app | [github.com/apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) |
+| **APIModels Muse Prompts** · <sub>89 net-new prompts absorbed in [muse/](muse/) (CC BY 4.0, attributed)</sub> | CC BY 4.0 (curated data) | apimodels.app | [github.com/apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts) |
 | **Microsoft AVGen-Bench** | MIT | Microsoft AVGen-Bench contributors | [huggingface.co/datasets/microsoft/AVGen-Bench](https://huggingface.co/datasets/microsoft/AVGen-Bench) |
 | **Goku OpenLab Seedance 2 prompts** | CC BY 4.0 | Goku OpenLab | [huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets](https://huggingface.co/datasets/GokuScraper/seedance-2-prompts-datasets) |
 | **FilmBench** | Apache-2.0 | FilmBench contributors | [huggingface.co/datasets/skylenage/FilmBench](https://huggingface.co/datasets/skylenage/FilmBench) |
@@ -295,6 +297,19 @@ Other open collections this list points to. A license covers the **curation / da
 | **ai-filmmaking-camera-control-seedance-2-5** · ⭐ 840<br><sub>137 cinematic camera moves and templates for Seedance 2.5, directed by a 3D camera written in three.js — each with a template, a striped-pill reference video (`pill.mp4`), prompts and results, plus Tein MCP and API setup</sub> | MIT | Sirio Berati (TEIN AI) | [github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5](https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5) |
 
 MotionPrompt's 22,816-entry catalog is assembled exclusively from these 13 open-license sources, with attribution and license files kept alongside the data.
+
+---
+
+## Muse prompt datasets absorbed
+
+94 SFW Muse prompts from two license-verified open collections are kept in [muse/](muse/) as ready-to-use JSON — the ones **not yet in the MotionPrompt catalog snapshot `20261224a`**. Every entry carries its creator, original post link, source repository and license.
+
+| Dataset | License | Prompts | File |
+|---|---|---:|---|
+| APIModels Muse Video Prompts — net-new subset | CC BY 4.0 | 89 | [muse/apimodels-muse-video-prompts.json](muse/apimodels-muse-video-prompts.json) |
+| awesome-muse-prompts — net-new subset | MIT | 5 | [muse/awesome-muse-prompts.json](muse/awesome-muse-prompts.json) |
+
+Selection: 337 source prompts (205 + 132) → −16 NSFW / swimsuit / revealing entries → −17 duplicates between the two repositories → −210 already in the MotionPrompt catalog → **94 net-new**. Prompt text is reproduced verbatim; only the subset and metadata changed. Filter and dedupe ledger: [muse/manifest.json](muse/manifest.json) · folder guide: [muse/README.md](muse/README.md) · attribution and full license texts: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 
@@ -357,7 +372,7 @@ Pull requests and suggestions are welcome — open a **[Submit a prompt](https:/
 ## License and copyright
 
 - The original text, tables and code in this repository are released under the **MIT License** — see [LICENSE](LICENSE).
-- This repository does **not** host or reprint third-party prompts or images. Links point to official documentation and open-license sources; all prompt and media rights stay with their original creators.
+- This repository does **not** host or reprint third-party prompts or images, with one exception: the CC BY 4.0 and MIT Muse prompt subsets under [muse/](muse/), reprinted verbatim with creator credit and license — see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). All other links point to official documentation and open-license sources; prompt and media rights stay with their original creators.
 - Model names, logos and trademarks belong to their respective owners. This list is independent and not affiliated with OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, Lightricks, Character.AI, xAI or MOSS.
 
 ---
