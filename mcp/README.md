@@ -1,5 +1,7 @@
 # MotionPrompt MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dxstudiobiz-oss-awesome-ai-video-prompts-723bbe6e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dxstudiobiz-oss-awesome-ai-video-prompts-723bbe6e)
+
 A zero-dependency, read-only **Model Context Protocol (MCP)** server that exposes the public
 [MotionPrompt](https://dxstudio.dev/prompts/) catalog — **22,816 AI video prompts across 30 models** — to
 Claude Code, Cursor, Codex and any other MCP client.
