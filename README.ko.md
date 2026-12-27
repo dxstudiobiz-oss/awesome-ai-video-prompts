@@ -38,6 +38,7 @@
 - **공식 프롬프트 가이드 엄선** — OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, LTX, OpenMOSS, Character.AI, xAI
 - **커뮤니티 MIT / CC 라이선스 오픈 컬렉션** — 출처 표기와 링크만
 - **흡수한 Muse 프롬프트 데이터셋** — Muse 프롬프트 94건(CC BY 4.0 89 + MIT 5), 항목마다 원작자·원문 링크·라이선스 표기 — [muse/](muse/)
+- **흡수한 코드 영상 스타일·에이전트 스킬** — 비디오 스타일 834종(MIT · Apache-2.0) [video-styles/](video-styles/), 애니메이션·영상 스킬 37종 [animation-skills/](animation-skills/)
 - **의존성 없는 MCP 서버** — 코딩 에이전트가 도구 호출 1번으로 22,816건을 검색
 
 ### 목차
@@ -308,6 +309,19 @@ MotionPrompt의 22,816건 카탈로그는 이 오픈 라이선스 출처 13곳�
 | awesome-muse-prompts — 새 항목 부분집합 | MIT | 5 | [muse/awesome-muse-prompts.json](muse/awesome-muse-prompts.json) |
 
 선별: 원본 337건(205 + 132) → −16 NSFW / 수영복·노출 항목 → −17 두 저장소 간 중복 → −210 MotionPrompt 카탈로그 기존재 → **새 항목 94건**. 프롬프트 원문은 그대로 두고 부분집합 선별과 메타데이터만 정리했습니다. 필터·중복 제거 대장: [muse/manifest.json](muse/manifest.json) · 폴더 안내: [muse/README.md](muse/README.md) · 출처 표기와 라이선스 전문: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+---
+
+## 흡수한 코드 영상 스타일·애니메이션 스킬
+
+라이선스를 확인한 두 오픈소스 컬렉션을 **텍스트만 원문 그대로** 흡수했습니다(코드·렌더·미디어 없음). 모두 MIT 또는 Apache-2.0이고, 각 폴더 옆에 라이선스 원문이 있습니다.
+
+| 컬렉션 | 라이선스 | 항목 | 폴더 |
+|---|---|---:|---|
+| **비디오 스타일** — explainer-video 133 · cinecode 58 · cpp-3d-styles 630 · HyperFrames 프레임 프리셋 13 | MIT · Apache-2.0 | 834 | [video-styles/](video-styles/) |
+| **애니메이션·영상 에이전트 스킬** — claude-animation-skills 16 · shorts-studio-skills 4 · papercraft · line-art-animation · rea-video · HyperFrames 14 | MIT · Apache-2.0 | 37 | [animation-skills/](animation-skills/) |
+
+검색 가능한 라이브 사전: [비디오 스타일 →](https://dxstudio.dev/styles/video-styles/) · [영상 스킬 →](https://dxstudio.dev/agents/video-skills/). 출처·커밋·범위는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §4–12 참고.
 
 ---
 

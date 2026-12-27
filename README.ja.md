@@ -38,6 +38,7 @@
 - **厳選した公式プロンプティングガイド** — OpenAI、Google、Kuaishou、ByteDance、Meta、MiniMax、Alibaba、Vidu、LTX、OpenMOSS、Character.AI、xAI
 - **コミュニティの MIT / CC ライセンス・オープンコレクション**（クレジットとリンクつき）
 - **取り込み済み Muse プロンプトデータセット** — Muse プロンプト 94 件（CC BY 4.0 89 + MIT 5）、各項目に原作者・元ポスト・ライセンス — [muse/](muse/)
+- **取り込んだコード動画スタイル・エージェントスキル** — ビデオスタイル 834 種（MIT・Apache-2.0）[video-styles/](video-styles/)、アニメーション・動画スキル 37 種 [animation-skills/](animation-skills/)
 - **依存ゼロの MCP サーバー** — コーディングエージェントから 22,816 件のプロンプトを1回のツール呼び出しで検索
 
 ### 目次
@@ -308,6 +309,19 @@ MotionPrompt の 22,816 件のカタログは、これら13のオープンライ
 | awesome-muse-prompts — 新規部分集合 | MIT | 5 | [muse/awesome-muse-prompts.json](muse/awesome-muse-prompts.json) |
 
 選抜: 原本 337 件（205 + 132）→ −16 NSFW・水着・露出系 → −17 2 リポジトリ間の重複 → −210 MotionPrompt カタログに既存 → **新規 94 件**。プロンプト原文はそのまま、部分集合の選別とメタデータのみ整備しました。フィルターと重複除去の台帳: [muse/manifest.json](muse/manifest.json) · フォルダガイド: [muse/README.md](muse/README.md) · クレジットとライセンス全文: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+---
+
+## 取り込んだコード動画スタイル・アニメーションスキル
+
+ライセンスを確認した2つのオープンソースコレクションを、**テキストのみ原文のまま**収録しました（コード・レンダー・メディアは含みません）。すべて MIT または Apache-2.0 で、各フォルダの隣にライセンス全文があります。
+
+| コレクション | ライセンス | 件数 | フォルダ |
+|---|---|---:|---|
+| **ビデオスタイル** — explainer-video 133 · cinecode 58 · cpp-3d-styles 630 · HyperFrames フレームプリセット 13 | MIT · Apache-2.0 | 834 | [video-styles/](video-styles/) |
+| **アニメーション・動画エージェントスキル** — claude-animation-skills 16 · shorts-studio-skills 4 · papercraft · line-art-animation · rea-video · HyperFrames 14 | MIT · Apache-2.0 | 37 | [animation-skills/](animation-skills/) |
+
+検索できるライブカタログ：[ビデオスタイル →](https://dxstudio.dev/styles/video-styles/) · [動画スキル →](https://dxstudio.dev/agents/video-skills/)。出典・コミット・範囲は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §4–12 を参照。
 
 ---
 

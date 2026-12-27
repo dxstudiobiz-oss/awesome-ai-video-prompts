@@ -40,6 +40,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - **Vetted official prompting guides** from OpenAI, Google, Kuaishou, ByteDance, Meta, MiniMax, Alibaba, Vidu, LTX, OpenMOSS, Character.AI and xAI
 - **Community MIT / CC-licensed open collections**, credited and linked
 - **Absorbed Muse prompt datasets** — 94 net-new Muse prompts (89 CC BY 4.0 + 5 MIT) with creator, original post and license on every entry — see [muse/](muse/)
+- **Absorbed code-video styles & agent skills** — 834 video styles (MIT · Apache-2.0) in [video-styles/](video-styles/) and 37 animation/video skills in [animation-skills/](animation-skills/)
 - **A zero-dependency MCP server** so your coding agent can search 22,816 prompts with one tool call
 
 ### Contents
@@ -310,6 +311,19 @@ MotionPrompt's 22,816-entry catalog is assembled exclusively from these 13 open-
 | awesome-muse-prompts — net-new subset | MIT | 5 | [muse/awesome-muse-prompts.json](muse/awesome-muse-prompts.json) |
 
 Selection: 337 source prompts (205 + 132) → −16 NSFW / swimsuit / revealing entries → −17 duplicates between the two repositories → −210 already in the MotionPrompt catalog → **94 net-new**. Prompt text is reproduced verbatim; only the subset and metadata changed. Filter and dedupe ledger: [muse/manifest.json](muse/manifest.json) · folder guide: [muse/README.md](muse/README.md) · attribution and full license texts: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+---
+
+## Absorbed video styles & animation skills
+
+Two license-verified collections are kept verbatim as **text only** (no code, renders or media) for coding agents that build video in code — all MIT or Apache-2.0, with every license file beside its folder:
+
+| Collection | License | Entries | Folder |
+|---|---|---:|---|
+| **Video styles** — explainer-video 133 · cinecode 58 · cpp-3d-styles 630 · HyperFrames frame presets 13 | MIT · Apache-2.0 | 834 | [video-styles/](video-styles/) |
+| **Animation & video agent skills** — claude-animation-skills 16 · shorts-studio-skills 4 · papercraft · line-art-animation · rea-video · HyperFrames 14 | MIT · Apache-2.0 | 37 | [animation-skills/](animation-skills/) |
+
+Live, searchable catalog: [Video Styles →](https://dxstudio.dev/styles/video-styles/) · [Video Skills →](https://dxstudio.dev/agents/video-skills/). Attribution, upstream commits and scope notes: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §4–12.
 
 ---
 

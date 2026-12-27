@@ -458,3 +458,78 @@ SOFTWARE.
 - All other third-party names and links in the READMEs are referenced by link only and are not copied into this repository.
 - Clips, posters and thumbnail URLs in `muse/*.json` point to the original creators/platforms; no media file is rehosted here.
 
+
+---
+
+## 4. doorlessai/explainer-video — MIT
+
+- **Source:** https://github.com/doorlessai/explainer-video (commit `59c67820c7d50dedc981f2fb9fe688d1c129d707`, 2026-12-27) · ★ 6,785
+- **Copyright:** © 2026 Crazy Mei (@CrazyKaomei)
+- **License:** MIT — full text in [`video-styles/LICENSE-explainer-video.txt`](video-styles/LICENSE-explainer-video.txt)
+- **Copied:** `styles/<slug>/STYLE.md` and `styles/<slug>/style.json` for all 133 styles → [`video-styles/explainer-video/`](video-styles/explainer-video/)
+- **Not copied:** demo code, renders, thumbnails, docs site (stay upstream)
+- **Changes:** path reorganisation only; file contents verbatim
+
+## 5. sarpstar/cinecode — MIT (style recipes © LemoLab)
+
+- **Source:** https://github.com/sarpstar/cinecode (commit `610a8504f8348475ba788082deb576d3ea28348b`, 2026-12-27) · ★ 3,651
+- **Copyright:** © 2026 Sarp Yıldız (@sarpstar); style recipes © 2026 LemoLab (https://github.com/lemomo-ai/lemo-opuscar, MIT)
+- **License:** MIT — [`video-styles/LICENSE-cinecode.txt`](video-styles/LICENSE-cinecode.txt), [`video-styles/LICENSE-lemo-opuscar.txt`](video-styles/LICENSE-lemo-opuscar.txt)
+- **Copied:** 58 `styles/<slug>.md`, `index.json`, `aliases.json` → [`video-styles/cinecode/`](video-styles/cinecode/)
+- **Not copied:** engine kit, scripts, templates, tests
+
+## 6. petergpt/cpp-3d-styles — MIT
+
+- **Source:** https://github.com/petergpt/cpp-3d-styles (commit `21d98c164488e72c8a36d21b4824247d39ea9118`, 2026-12-27) · ★ 3,057
+- **Copyright:** © 2026 petergpt and contributors
+- **License:** MIT — [`video-styles/LICENSE-cpp-3d-styles.txt`](video-styles/LICENSE-cpp-3d-styles.txt)
+- **Copied:** 630 recipe JSON files from `skills/code-to-video-cpp/library/recipes/` → [`video-styles/cpp-3d-styles/recipes/`](video-styles/cpp-3d-styles/recipes/)
+- **Not copied:** C++ sources, stills, films, index sqlite, viewer
+
+## 7. heygen-com/hyperframes — Apache-2.0 (frame presets + 14 skills)
+
+- **Source:** https://github.com/heygen-com/hyperframes (commit `d35a7e66fc89d3d61a0960bd7ae4586b5e067a7f`, 2026-12-27) · ★ 114,468
+- **Copyright:** © HeyGen
+- **License:** Apache License 2.0 — [`video-styles/LICENSE-hyperframes.txt`](video-styles/LICENSE-hyperframes.txt), [`animation-skills/LICENSE-hyperframes.txt`](animation-skills/LICENSE-hyperframes.txt)
+- **Copied:** 13 frame presets `skills/hyperframes/assets/frame-presets/<slug>/FRAME.md` → [`video-styles/hyperframes-frame-presets/`](video-styles/hyperframes-frame-presets/); 14 skills (`skills/<name>/SKILL.md` + `references/*.md` for 9, `.claude/skills/<name>/SKILL.md` for 5 craft skills) → [`animation-skills/hyperframes-skills/`](animation-skills/hyperframes-skills/)
+- **Not copied:** engine, CLI, studio, registry blocks/components, releases, docs
+
+## 8. artemnovitckii/claude-animation-skills — MIT
+
+- **Source:** https://github.com/artemnovitckii/claude-animation-skills (commit `e225238a715e5533c0c8f1579eb159a2b849760a`, 2026-12-27) · ★ 4,055
+- **Copyright:** © 2026 Artem Novitckii
+- **License:** MIT — [`animation-skills/LICENSE-claude-animation-skills.txt`](animation-skills/LICENSE-claude-animation-skills.txt)
+- **Copied:** 16 `skills/<name>/SKILL.md` → [`animation-skills/claude-animation-skills/`](animation-skills/claude-animation-skills/)
+- **Not copied:** templates, kit, fonts, engine scripts
+
+## 9. fahniazz/shorts-studio-skills — MIT
+
+- **Source:** https://github.com/fahniazz/shorts-studio-skills (commit `63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee`, 2026-12-27) · ★ 1,159
+- **Copyright:** © 2026 Fahni; `skills/cartoon-3d-short` © 2026 Mr omi
+- **License:** MIT — [`animation-skills/LICENSE-shorts-studio-skills.txt`](animation-skills/LICENSE-shorts-studio-skills.txt), [`animation-skills/LICENSE-shorts-cartoon-3d-short.txt`](animation-skills/LICENSE-shorts-cartoon-3d-short.txt)
+- **Copied:** 4 `skills/<name>/SKILL.md` → [`animation-skills/shorts-studio-skills/`](animation-skills/shorts-studio-skills/)
+- **Not copied:** engines, references, templates, scripts
+
+## 10. xikhar/papercraft — MIT
+
+- **Source:** https://github.com/xikhar/papercraft (commit `d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b`, 2026-12-27) · ★ 5,308
+- **Copyright:** © 2026 Shikhar
+- **License:** MIT — [`animation-skills/LICENSE-papercraft.txt`](animation-skills/LICENSE-papercraft.txt)
+- **Copied:** `skills/papercraft/SKILL.md` + 17 `references/*.md` → [`animation-skills/papercraft/`](animation-skills/papercraft/)
+- **Not copied:** assets, scripts, gallery media
+
+## 11. JDhruv14/line-art-animation — MIT
+
+- **Source:** https://github.com/JDhruv14/line-art-animation (commit `f9be468823ce9efa763be038dca1a90077d2404e`, 2026-12-27) · ★ 1,775
+- **Copyright:** © 2026 JDhruv14
+- **License:** MIT — [`animation-skills/LICENSE-line-art-animation.txt`](animation-skills/LICENSE-line-art-animation.txt)
+- **Copied:** `skills/line-art-animation/SKILL.md` + 6 `references/*.md` → [`animation-skills/line-art-animation/`](animation-skills/line-art-animation/)
+- **Not copied:** lib, examples, scripts, media
+
+## 12. JuneYaooo/rea-video — Apache-2.0
+
+- **Source:** https://github.com/JuneYaooo/rea-video (commit `45b788fa480f45681f06043e887c795c120e3b2b`, 2026-12-27) · ★ 22,096
+- **Copyright:** © 2026 JuneYaooo
+- **License:** Apache License 2.0 — [`animation-skills/LICENSE-rea-video.txt`](animation-skills/LICENSE-rea-video.txt), [`animation-skills/NOTICE-rea-video.txt`](animation-skills/NOTICE-rea-video.txt)
+- **Copied:** `skills/rea-video/SKILL.md` + 14 `references/*.md` → [`animation-skills/rea-video/`](animation-skills/rea-video/)
+- **Not copied:** Python package, case reports (third-party video stills), docs media
