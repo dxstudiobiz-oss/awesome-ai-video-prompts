@@ -39,6 +39,7 @@
 - **コミュニティの MIT / CC ライセンス・オープンコレクション**（クレジットとリンクつき）
 - **取り込み済み Muse プロンプトデータセット** — Muse プロンプト 94 件（CC BY 4.0 89 + MIT 5）、各項目に原作者・元ポスト・ライセンス — [muse/](muse/)
 - **取り込んだコード動画スタイル・エージェントスキル** — ビデオスタイル 834 種（MIT・Apache-2.0）[video-styles/](video-styles/)、アニメーション・動画スキル 37 種 [animation-skills/](animation-skills/)
+- **取り込んだゲーム開発エージェント・スキル・ガイド** — Claude-Code-Game-Studios エージェント 49 種 + スラッシュコマンド 78 種（MIT）、godogen エンジン・アセットスキル 2 種（MIT）、OpenGame ジャンル設計ガイド 8 編（Apache-2.0）[game-dev-skills/](game-dev-skills/)
 - **依存ゼロの MCP サーバー** — コーディングエージェントから 22,816 件のプロンプトを1回のツール呼び出しで検索
 
 ### 目次
@@ -53,6 +54,7 @@
 - [公式プロンプティングガイド](#公式プロンプティングガイド)
 - [コミュニティの MIT ライセンス・オープンコレクション](#コミュニティの-mit-ライセンスオープンコレクション)
 - [取り込み済み Muse プロンプトデータセット](#取り込み済み-muse-プロンプトデータセット)
+- [取り込んだゲーム開発エージェント・スキル・ガイド](#取り込んだゲーム開発エージェントスキルガイド)
 - [関連オープンリソース](#関連オープンリソース)
 - [MCP サーバー](#mcp-サーバー)
 - [コントリビュート](#コントリビュート)
@@ -322,6 +324,20 @@ MotionPrompt の 22,816 件のカタログは、これら13のオープンライ
 | **アニメーション・動画エージェントスキル** — claude-animation-skills 16 · shorts-studio-skills 4 · papercraft · line-art-animation · rea-video · HyperFrames 14 | MIT · Apache-2.0 | 37 | [animation-skills/](animation-skills/) |
 
 検索できるライブカタログ：[ビデオスタイル →](https://dxstudio.dev/styles/video-styles/) · [動画スキル →](https://dxstudio.dev/agents/video-skills/)。出典・コミット・範囲は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §4–12 を参照。
+
+---
+
+## 取り込んだゲーム開発エージェント・スキル・ガイド
+
+ライセンスを確認したゲーム開発オープンソース3コレクションを、**Markdown のみ原文のまま**収録しました（フック・スクリプト・テンプレート・エンジン・アセット・メディアは含みません）。すべて MIT または Apache-2.0 で、各フォルダの隣にライセンス全文があります。
+
+| コレクション | ライセンス | 件数 | フォルダ |
+|---|---|---:|---|
+| **Claude-Code-Game-Studios** — エージェント 49 種（リーダー 3・部門リード 8・スペシャリスト 23・エンジン別 15）+ スラッシュコマンドスキル 78 種（Markdown 209 件） | MIT | 127 | [game-dev-skills/claude-code-game-studios/](game-dev-skills/claude-code-game-studios/) |
+| **godogen** — engine-guide（エンジン文書 7 篇）+ asset-gen（api + motion） | MIT | 2 | [game-dev-skills/godogen/](game-dev-skills/godogen/) |
+| **OpenGame** — GDD コアルール、アセットプロトコル、デバッグプロトコル + ジャンル設計ガイド 5 篇 | Apache-2.0 | 8 | [game-dev-skills/opengame/](game-dev-skills/opengame/) |
+
+検索できるライブカタログ（カードごとにやさしい用途 1 行 + すぐ貼れる例コマンド）：[ゲーム開発スキル →](https://dxstudio.dev/agents/game-dev-skills/)。出典・コミット・範囲は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §13–15 · [game-dev-skills/README.md](game-dev-skills/README.md) を参照。
 
 ---
 

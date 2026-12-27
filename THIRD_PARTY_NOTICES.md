@@ -533,3 +533,28 @@ SOFTWARE.
 - **License:** Apache License 2.0 — [`animation-skills/LICENSE-rea-video.txt`](animation-skills/LICENSE-rea-video.txt), [`animation-skills/NOTICE-rea-video.txt`](animation-skills/NOTICE-rea-video.txt)
 - **Copied:** `skills/rea-video/SKILL.md` + 14 `references/*.md` → [`animation-skills/rea-video/`](animation-skills/rea-video/)
 - **Not copied:** Python package, case reports (third-party video stills), docs media
+
+## 13. Donchitos/Claude-Code-Game-Studios — MIT
+
+- **Source:** https://github.com/Donchitos/Claude-Code-Game-Studios (commit `abc0de79d6ceb0b5d7aa693945849b3937afbe6a`, 2026-11-09) · ★ 44,621
+- **Copyright:** © 2026 Donchitos
+- **License:** MIT — [`game-dev-skills/LICENSE-claude-code-game-studios.txt`](game-dev-skills/LICENSE-claude-code-game-studios.txt)
+- **Copied:** 49 `.claude/agents/*.md` → [`game-dev-skills/claude-code-game-studios/agents/`](game-dev-skills/claude-code-game-studios/agents/); 78 skills (`.claude/skills/<name>/SKILL.md` + `references/*.md` + `CONTRACT.md`, 209 Markdown files) → [`game-dev-skills/claude-code-game-studios/skills/`](game-dev-skills/claude-code-game-studios/skills/)
+- **Not copied:** hooks, scripts, rules, genres, engines, docs, `CLAUDE.md`, `project.yaml`, src, production, tests
+- **Modifications:** none — original files verbatim
+
+## 14. htdt/godogen — MIT
+
+- **Source:** https://github.com/htdt/godogen (commit `07eaa1d11e82dc15bfdee1fcda994ec09cb6d965`, 2026-11-21) · ★ 7,929
+- **Copyright:** © 2026 Alex Ermolov
+- **License:** MIT — [`game-dev-skills/LICENSE-godogen.txt`](game-dev-skills/LICENSE-godogen.txt)
+- **Copied:** 2 skills, Markdown only — `skills/engine-guide/` (`SKILL.md` + 7 engine guides) and `skills/asset-gen/` (`SKILL.md`, `api.md`, `motion.md`) → [`game-dev-skills/godogen/`](game-dev-skills/godogen/)
+- **Not copied:** `skills/asset-gen/scripts/*.py` and `requirements.txt`
+
+## 15. leigest519/OpenGame — Apache-2.0
+
+- **Source:** https://github.com/leigest519/OpenGame (commit `c9bea37786af524bf3bbe802f2b67d23816fa5c0`, 2026-09-03) · ★ 3,739
+- **Copyright:** © 2025 Google LLC, © 2025 Qwen, © 2026 OpenGame contributors
+- **License:** Apache License 2.0 — [`game-dev-skills/LICENSE-opengame.txt`](game-dev-skills/LICENSE-opengame.txt), [`game-dev-skills/NOTICE-opengame.txt`](game-dev-skills/NOTICE-opengame.txt)
+- **Copied:** 8 Markdown guides from `agent-test/docs/` — `gdd/core.md`, `asset_protocol.md`, `debug_protocol.md`, and `modules/{platformer,top_down,tower_defense,grid_logic,ui_heavy}/design_rules.md` → [`game-dev-skills/opengame/docs/`](game-dev-skills/opengame/docs/)
+- **Not copied:** framework code, packages, templates, `template_api.md`, implementation manuals, assets, docs-site

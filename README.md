@@ -41,6 +41,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - **Community MIT / CC-licensed open collections**, credited and linked
 - **Absorbed Muse prompt datasets** — 94 net-new Muse prompts (89 CC BY 4.0 + 5 MIT) with creator, original post and license on every entry — see [muse/](muse/)
 - **Absorbed code-video styles & agent skills** — 834 video styles (MIT · Apache-2.0) in [video-styles/](video-styles/) and 37 animation/video skills in [animation-skills/](animation-skills/)
+- **Absorbed game-development agents, skills & guides** — 49 studio-role agents + 78 slash-command skills (Claude-Code-Game-Studios, MIT), 2 engine/asset skills (godogen, MIT) and 8 genre design guides (OpenGame, Apache-2.0) in [game-dev-skills/](game-dev-skills/)
 - **A zero-dependency MCP server** so your coding agent can search 22,816 prompts with one tool call
 
 ### Contents
@@ -55,6 +56,7 @@ A hand-curated list — **not a prompt dump**. Every prompt stays with its origi
 - [Official prompting guides](#official-prompting-guides)
 - [Community MIT-licensed open collections](#community-mit-licensed-open-collections)
 - [Muse prompt datasets absorbed](#muse-prompt-datasets-absorbed)
+- [Absorbed game-development agents, skills and guides](#absorbed-game-development-agents-skills-and-guides)
 - [Related open resources](#related-open-resources)
 - [MCP server](#mcp-server)
 - [Contributing](#contributing)
@@ -324,6 +326,20 @@ Two license-verified collections are kept verbatim as **text only** (no code, re
 | **Animation & video agent skills** — claude-animation-skills 16 · shorts-studio-skills 4 · papercraft · line-art-animation · rea-video · HyperFrames 14 | MIT · Apache-2.0 | 37 | [animation-skills/](animation-skills/) |
 
 Live, searchable catalog: [Video Styles →](https://dxstudio.dev/styles/video-styles/) · [Video Skills →](https://dxstudio.dev/agents/video-skills/). Attribution, upstream commits and scope notes: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §4–12.
+
+---
+
+## Absorbed game-development agents, skills and guides
+
+Three license-verified game-development collections are kept verbatim as **Markdown only** (no hooks, scripts, templates, engines, assets or media) — MIT or Apache-2.0, with every license file beside its folder:
+
+| Collection | License | Entries | Folder |
+|---|---|---:|---|
+| **Claude-Code-Game-Studios** — 49 agents (leadership 3 · department leads 8 · specialists 23 · engine specialists 15) + 78 slash-command skills (209 Markdown files) | MIT | 127 | [game-dev-skills/claude-code-game-studios/](game-dev-skills/claude-code-game-studios/) |
+| **godogen** — engine-guide (7 engine docs) + asset-gen (api + motion) | MIT | 2 | [game-dev-skills/godogen/](game-dev-skills/godogen/) |
+| **OpenGame** — GDD core, asset protocol, debug protocol + 5 genre design guides | Apache-2.0 | 8 | [game-dev-skills/opengame/](game-dev-skills/opengame/) |
+
+Live, searchable catalog (one-line use + copy-ready example command per card): [Game Dev Skills →](https://dxstudio.dev/agents/game-dev-skills/). Attribution, upstream commits and scope notes: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §13–15 · [game-dev-skills/README.md](game-dev-skills/README.md).
 
 ---
 

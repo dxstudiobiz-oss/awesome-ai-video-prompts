@@ -1,0 +1,10 @@
+OpenGame — Open Agentic Coding for Games
+https://github.com/leigest519/OpenGame (commit c9bea37786af524bf3bbe802f2b67d23816fa5c0)
+
+Copyright 2025 Google LLC
+Copyright 2025 Qwen
+Copyright 2026 OpenGame contributors
+
+The documents in this folder (agent-test/docs/*.md, 8 files) are from the OpenGame repository
+and are licensed under the Apache License, Version 2.0 — see LICENSE-opengame.txt.
+Only the Markdown guides were copied; no source code, templates, assets or models.

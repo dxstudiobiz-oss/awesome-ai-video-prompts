@@ -39,6 +39,7 @@
 - **커뮤니티 MIT / CC 라이선스 오픈 컬렉션** — 출처 표기와 링크만
 - **흡수한 Muse 프롬프트 데이터셋** — Muse 프롬프트 94건(CC BY 4.0 89 + MIT 5), 항목마다 원작자·원문 링크·라이선스 표기 — [muse/](muse/)
 - **흡수한 코드 영상 스타일·에이전트 스킬** — 비디오 스타일 834종(MIT · Apache-2.0) [video-styles/](video-styles/), 애니메이션·영상 스킬 37종 [animation-skills/](animation-skills/)
+- **흡수한 게임 개발 에이전트·스킬·지침서** — Claude-Code-Game-Studios 에이전트 49종 + 슬래시 명령 78종(MIT), godogen 엔진·에셋 스킬 2종(MIT), OpenGame 장르 설계 지침서 8편(Apache-2.0) [game-dev-skills/](game-dev-skills/)
 - **의존성 없는 MCP 서버** — 코딩 에이전트가 도구 호출 1번으로 22,816건을 검색
 
 ### 목차
@@ -53,6 +54,7 @@
 - [공식 프롬프트 가이드](#공식-프롬프트-가이드)
 - [커뮤니티 MIT 라이선스 오픈 컬렉션](#커뮤니티-mit-라이선스-오픈-컬렉션)
 - [흡수한 Muse 프롬프트 데이터셋](#흡수한-muse-프롬프트-데이터셋)
+- [흡수한 게임 개발 에이전트·스킬·지침서](#흡수한-게임-개발-에이전트스킬지침서)
 - [관련 오픈 리소스](#관련-오픈-리소스)
 - [MCP 서버](#mcp-서버)
 - [기여하기](#기여하기)
@@ -322,6 +324,20 @@ MotionPrompt의 22,816건 카탈로그는 이 오픈 라이선스 출처 13곳�
 | **애니메이션·영상 에이전트 스킬** — claude-animation-skills 16 · shorts-studio-skills 4 · papercraft · line-art-animation · rea-video · HyperFrames 14 | MIT · Apache-2.0 | 37 | [animation-skills/](animation-skills/) |
 
 검색 가능한 라이브 사전: [비디오 스타일 →](https://dxstudio.dev/styles/video-styles/) · [영상 스킬 →](https://dxstudio.dev/agents/video-skills/). 출처·커밋·범위는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §4–12 참고.
+
+---
+
+## 흡수한 게임 개발 에이전트·스킬·지침서
+
+라이선스를 확인한 게임 개발 오픈소스 컬렉션 3곳을 **마크다운 원문만** 흡수했습니다(훅·스크립트·템플릿·엔진·에셋·미디어 없음). 모두 MIT 또는 Apache-2.0이고, 각 폴더 옆에 라이선스 원문이 있습니다.
+
+| 컬렉션 | 라이선스 | 항목 | 폴더 |
+|---|---|---:|---|
+| **Claude-Code-Game-Studios** — 에이전트 49종(리더십 3 · 부서장 8 · 전문가 23 · 엔진별 15) + 슬래시 명령 스킬 78종(마크다운 209개) | MIT | 127 | [game-dev-skills/claude-code-game-studios/](game-dev-skills/claude-code-game-studios/) |
+| **godogen** — engine-guide(엔진 문서 7편) + asset-gen(api + motion) | MIT | 2 | [game-dev-skills/godogen/](game-dev-skills/godogen/) |
+| **OpenGame** — GDD 핵심 규칙, 에셋 프로토콜, 디버그 프로토콜 + 장르 설계 가이드 5편 | Apache-2.0 | 8 | [game-dev-skills/opengame/](game-dev-skills/opengame/) |
+
+검색 가능한 라이브 사전(카드마다 쉬운 용도 한 줄 + 복붙용 예시 명령): [게임 개발 스킬 →](https://dxstudio.dev/agents/game-dev-skills/). 출처·커밋·범위는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) §13–15 · [game-dev-skills/README.md](game-dev-skills/README.md) 참고.
 
 ---
 
