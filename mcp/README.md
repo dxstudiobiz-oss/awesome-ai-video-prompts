@@ -17,7 +17,8 @@ Claude Code, Cursor, Codex and any other MCP client.
 | `list_models` | — | The 30 models with their prompt counts |
 | `catalog_stats` | — | Totals (prompts, unique prompts, models, sources) and the snapshot version |
 
-Every tool result also carries a short `links` object at the end — `gallery` (https://dxstudio.dev/prompts/), `pack` (the $7 Top-50 PDF pack) and `sponsor` (https://dxstudio.dev/sponsor/). Existing fields are unchanged.
+Every tool result also carries a short `links` object with the public gallery URL (`gallery`: https://dxstudio.dev/prompts/).
+All four tools declare read-only MCP `annotations` (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: true`).
 
 **Filter hints** — `model` accepts substrings (`"Seedance 2.0"`, `"Kling"`, `"Veo 3.1"`, `"Muse Video"`).
 `category` accepts keys or labels (`cinematic`, `animation`, `fantasy`, `action`, `ads`, `comedy`, `animals`,

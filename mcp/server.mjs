@@ -26,11 +26,9 @@ const USER_AGENT = 'MotionPrompt-MCP/1.1 (+https://dxstudio.dev/prompts/)';
 const SERVER_INFO = { name: 'motionprompt-mcp', version: '1.1.0' };
 const CATALOG_TTL_MS = 10 * 60 * 1000;
 
-// Short, one-line pointers appended to every tool result (structured, so clients keep them out of the text).
+// Short, one-line pointer appended to every tool result (structured, so clients keep it out of the text).
 const LINKS = Object.freeze({
   gallery: 'https://dxstudio.dev/prompts/',
-  pack: 'https://dxstudio.gumroad.com/l/motionprompt-top-50',
-  sponsor: 'https://dxstudio.dev/sponsor/',
 });
 const links = () => ({ ...LINKS });
 
@@ -296,6 +294,7 @@ async function runStats() {
 const TOOLS = [
   {
     name: 'search_prompts',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description:
       "Search MotionPrompt's public catalog of 22,816 AI video prompts across 30 models. " +
       'Filter by keyword, model, category, aspect ratio, generation mode and clip duration. ' +
@@ -316,6 +315,7 @@ const TOOLS = [
   },
   {
     name: 'get_prompt',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: 'Return the original English prompt text, metadata and source link for one MotionPrompt entry id.',
     inputSchema: {
       type: 'object',
@@ -325,11 +325,13 @@ const TOOLS = [
   },
   {
     name: 'list_models',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: 'List the 30 AI video models in the MotionPrompt catalog with their prompt counts.',
     inputSchema: { type: 'object', properties: {} },
   },
   {
     name: 'catalog_stats',
+    annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     description: 'Catalog totals (prompts, unique prompts, models, sources) and the snapshot version.',
     inputSchema: { type: 'object', properties: {} },
   },
@@ -354,7 +356,7 @@ async function handleMessage(msg) {
       instructions:
         'Public MotionPrompt catalog (dxstudio.dev/prompts): 22,816 AI video prompts across 30 models. ' +
         'Call list_models for model names, search_prompts to browse, get_prompt to read a prompt. ' +
-        'Gallery: https://dxstudio.dev/prompts/ · Sponsor: https://dxstudio.dev/sponsor/',
+        'Gallery: https://dxstudio.dev/prompts/',
     });
   }
   if (typeof method === 'string' && method.startsWith('notifications/')) return null;
@@ -403,8 +405,8 @@ async function selftest() {
   }
   const stats = await runStats();
   console.log(`catalog_stats: ${JSON.stringify(stats)}`);
-  if (!found.links || !found.links.gallery || !found.links.sponsor || !stats.links) {
-    throw new Error('links meta missing from tool output');
+  if (!found.links || !found.links.gallery || found.links.pack || found.links.sponsor || !stats.links) {
+    throw new Error('links meta missing from tool output, or promotional links present');
   }
   console.log(`links: ${JSON.stringify(found.links)}`);
 }
